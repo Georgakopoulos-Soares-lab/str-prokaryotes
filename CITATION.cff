@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper and this software.
+title: "Code for: Short tandem repeats concentrate in accessory genes and recurrently alter drug transport in bacterial pathogens"
+type: software
+version: 1.0.0
+authors:
+  - given-names: Nikol
+    family-names: Chantzi
+    affiliation: The University of Texas at Austin
+  - given-names: Ilias
+    family-names: Georgakopoulos-Soares
+    affiliation: The University of Texas at Austin
+keywords:
+  - short tandem repeats
+  - bacterial genomics
+  - phase variation
+  - antimicrobial resistance

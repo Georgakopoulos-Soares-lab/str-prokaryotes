@@ -1,0 +1,5 @@
+*.pkl binary
+*.npz binary
+*.gz binary
+*.png binary
+*.ipynb linguist-documentation

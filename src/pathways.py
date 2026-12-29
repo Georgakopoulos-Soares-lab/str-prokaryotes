@@ -1,0 +1,30 @@
+# broad pathways built from Gene Ontology process names; a gene can belong to several
+import re
+PATH=[('DNA restriction and modification',r'restriction-modification|^DNA modification$|DNA methylation'),
+('Lipopolysaccharide and O antigen',r'lipopolysaccharide|O antigen|lipid A biosyn|lipooligosacch|dTDP-rhamnose'),
+('Capsule and exopolysaccharide',r'^polysaccharide biosyn|capsule|exopolysacch|extracellular polysacch|cellulose biosyn|teichoic'),
+('Pilus assembly',r'pilus'),('Cell adhesion',r'adhesion'),
+('Flagellum assembly and motility',r'flagell'),('Chemotaxis',r'chemotaxis'),
+('Type II secretion',r'type II secretion'),('Type III secretion',r'type III secretion'),('Type VI secretion',r'type VI secretion'),
+('Two-component signaling',r'phosphorelay'),('Transcription regulation',r'^(negative |positive )?regulation of DNA-templated transcription$'),
+('Sec and Tat export',r'Sec complex|Tat complex|protein targeting|signal peptide|intracellular protein transport|protein insertion into membrane'),
+('Iron and siderophore uptake',r'siderophore|iron ion transport|heme transport'),
+('Peptidoglycan synthesis',r'peptidoglycan biosyn|peptidoglycan-protein|cell wall (organ|assembly)|regulation of cell shape'),
+('Cell division',r'cell division|cytokinesis|septum'),('Sporulation and germination',r'sporul|spore'),
+('DNA replication',r'DNA replication|DNA topological'),('Chromosome segregation',r'chromosome (segreg|condens|organ)'),
+('DNA repair',r'DNA repair|excision repair|SOS|mismatch repair|double-strand break|interstrand'),('DNA recombination',r'DNA recombination'),
+('Transposition and integration',r'transposition|DNA integration'),('CRISPR and phage defense',r'CRISPR|defense response'),('Virus-related',r'viral|virion|virus'),
+('Translation',r'^translation|translational|aminoacylation'),('Ribosome and rRNA',r'ribosom|rRNA'),('tRNA modification',r'tRNA (modif|process|thio|threon|wobble)|queuosine|pseudouridine'),
+('Protein folding and stress',r'folding|response to heat|protein repair'),('Proteolysis',r'proteolysis'),
+('Glycolysis and gluconeogenesis',r'glycoly|gluconeo'),('TCA cycle',r'tricarboxylic|glyoxylate cycle'),('Respiration and ATP synthesis',r'electron transport|ATP synthesis|respirat|cytochrome complex|proton transmembrane'),
+('Amino acid synthesis',r'(histidine|tryptophan|lysine|leucine|arginine|methionine|proline|threonine|serine|cysteine|glutam\w+|isoleucine|valine|ornithine|chorismate|aromatic amino acid|branched-chain amino acid|amino acid|asparagine|phenylalanine|tyrosine|glycine) biosyn'),
+('Nucleotide synthesis',r'(IMP|purine|pyrimidine|UMP|GMP|AMP|CTP|nucleotide|nucleobase|nucleoside|deoxyribonucleotide)\S*( \S+)? biosyn|nucleoside diphosphate'),
+('Cofactor and vitamin synthesis',r'(cobalamin|thiamine|NAD|molybdopterin\S*|cofactor|folate|folic\S*( compound)?|coenzyme A|pyridoxine|biotin|riboflavin|ubiquinone|menaquinone|heme|porphyrin\S*( compound)?|tetrapyrrole|pantothenate|siroheme|lipoate|tetrahydrofolate|iron-sulfur cluster)( \S+)? (biosyn|assembly)|iron-sulfur cluster assembly'),
+('Fatty acid and lipid synthesis',r'(fatty acid|phospholipid|lipid|isoprenoid|carotenoid|terpenoid|cardiolipin) biosyn'),
+('Antibiotic and secondary metabolites',r'antibiotic biosyn|secondary metabol|polyketide|nonribosomal|toxin biosyn|siderophore biosyn'),
+('Carbohydrate uptake and use',r'carbohydrate (trans|metab|catab)|phosphotransferase system|galactose|polysaccharide catab|glycogen'),
+('Amino acid uptake',r'amino acid transport|peptide transport|methionine transmembrane'),('Metal and ion transport',r'(metal|sodium|potassium|phosphate|magnesium|molybdate|zinc|copper|cation)\S*( ion)?( transmembrane)? transport'),
+('Drug and stress resistance',r'antibiotic$|xenobiotic|oxidative stress|arsenic|detox|toxic|superoxide'),('Aromatic and other catabolism',r'(phenylacetate|aromatic|phenylalanine|tyrosine|arginine|histidine|lipid|fatty acid\S*|urea|amino acid) (catab|beta-ox|metabolic process$)'),
+('Nitrogen and sulfur assimilation',r'nitrogen (fix|util)|nitrate|sulfate|ammoni|denitrif')]
+RX=[(n,re.compile(r)) for n,r in PATH]
+def groups(go): return [i for i,(n,r) in enumerate(RX) if r.search(go)]

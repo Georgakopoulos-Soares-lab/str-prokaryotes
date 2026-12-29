@@ -1,0 +1,14 @@
+# Supplementary Figure 9: arrays between strains, from isolate drafts
+import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
+from figkit import *
+globals().update(load('Supplementary_Figure_7_strain_variation'))
+# S6 strain variation in drafts
+fig=plt.figure(figsize=(nf.W,62*nf.MM)); g_=fig.add_gridspec(1,3,left=.075,right=.985,top=.86,bottom=.18,wspace=.45); a,b,c_=[fig.add_subplot(g_[i]) for i in range(3)]
+for k_ in (6,7,8,9): t_=DVt[(DVt.k==k_)&(DVt['size']>=30)]; ci=np.array([stats.binomtest(int(s_),int(n_)).proportion_ci(method='wilson') for s_,n_ in zip(t_['sum'],t_['size'])]); p_=t_['sum']/t_['size']; a.errorbar(t_.c,100*p_,yerr=[100*(p_-ci[:,0]),100*(ci[:,1]-p_)],fmt=UM[k_]+'-',color=UC[k_],ms=3,lw=.7,elinewidth=.6,label=f'{k_} bp')
+a.set_xticks([4,6,8,10,12],['4','6','8','10','≥12']); a.set_ylim(0,100); a.set_xlabel('Units in the common allele'); a.set_ylabel('Arrays that vary within species (%)'); a.legend(loc='lower left',bbox_to_anchor=(-.05,1.0),ncols=4,columnspacing=.8,handlelength=1.2)
+d=DV[(DV.maj>=6)&(DV.up+DV.down>0)]; d=d[d.up!=d.down]; d=d.assign(L=(d.up>d.down).astype(float)); rg=np.random.default_rng(1); rows=[]
+for k_ in (6,7,8,9,'all'): q=d if k_=='all' else d[d.k==k_]; gs2=q.groupby('s').L.agg(['sum','size']); bs=[(lambda w:w['sum'].sum()/w['size'].sum())(gs2.iloc[rg.integers(0,len(gs2),len(gs2))]) for _ in range(600)]; rows.append((k_,q.L.mean(),*np.percentile(bs,[2.5,97.5]),len(q),len(gs2)))
+DR=pd.DataFrame(rows,columns='k p lo hi n sp'.split()); print(DR.round(3).to_string()); y=np.arange(5)[::-1]; nf.forest(b,100*DR.p,100*DR.lo,100*DR.hi,y,'#444444'); b.axvline(50,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); b.set_yticks(y,[(f'{k_} bp units' if k_!='all' else 'All arrays')+f'\n(n = {n_:,})' for k_,n_ in zip(DR.k,DR.n)]); b.tick_params(axis='y',length=0); b.set_xlim(0,100); b.set_ylim(-.6,4.6); b.set_xlabel('Rare allele longer (%)')
+x=R0[R0.ok&(R0.type=='Isolate draft')&R0.sp.notna()].copy(); x['d']=x.arr/x.acgt*1e6; x['h']=np.random.default_rng(3).random(len(x))<.5; x=x[x.groupby('sp').d.transform('size')>=10]; hh=x.groupby(['sp','h']).d.mean().unstack(); q=hh[(hh>0).all(axis=1)]; c_.scatter(q[True],q[False],s=3.5,color=nf.ISO,alpha=.5,lw=0,rasterized=True); lm=[q.min().min()*.8,q.max().max()*1.3]; c_.plot(lm,lm,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); nf.logt(c_,'x',[.1,1,10,100]); nf.logt(c_,'y',[.1,1,10,100]); c_.set_xlim(lm); c_.set_ylim(lm); rr2=np.corrcoef(np.log(q[True]),np.log(q[False]))[0,1]; c_.text(.05,.96,f'r = {rr2:.3f}\nn = {len(q):,} species',transform=c_.transAxes,va='top',fontsize=6); c_.set_xlabel('STR arrays per Mb, half of the strains'); c_.set_ylabel('STR arrays per Mb, other half')
+for x_,l,dx in ((a,'a',-24),(b,'b',-48),(c_,'c',-24)): nf.letter(x_,l,dx=dx,dy=8)
+finish(fig,'Supplementary_Figure_9_strain_variation')
