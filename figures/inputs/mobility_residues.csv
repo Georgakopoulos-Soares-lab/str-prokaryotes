@@ -1,0 +1,37 @@
+model,solved_structure,column_28,column_68,column_78,column_80,column_92,column_96,column_25,column_54,column_65,column_67,column_71
+GxxExxY DDH964,Cas4 SSO0001 4ic1,E27:G62,D68:D103,E78:E117,K80:K119,Q92:Q135,Y96:Y139,,,,,
+GxxExxY DDH964,lambda exonuclease 3syy,E27:T65,D68:D102,E78:E112,K80:K114,Q92:Q137,Y96:Q141,,,,,
+GxxExxY DDH964,Holliday junction resolvase 2wcz,E27:-,D68:D41,E78:E54,K80:K56,Q92:Q72,Y96:F76,,,,,
+GxxExxY DDH964,Vsr 1vsr,E27:-,D68:D31,E78:F42,K80:H44,Q92:D80,Y96:L84,,,,,
+GxxExxY DDH964,I-Bth0305I homing nuclease 3r3p,E27:-,D68:A35,E78:E45,K80:N47,Q92:K64,Y96:L68,,,,,
+GxxExxY DDH964,DUF559 family 3hrl,E27:A7,D68:D37,E78:E48,K80:D50,Q92:A63,Y96:Y67,,,,,
+GxxExxY Flavobacterium,Cas4 SSO0001 4ic1,E30:G62,D70:D103,E80:E117,K82:K119,Q94:Q135,Y98:Y139,,,,,
+GxxExxY Flavobacterium,lambda exonuclease 3syy,E30:G64,D70:D102,E80:E112,K82:K114,Q94:Q137,Y98:Q141,,,,,
+GxxExxY Flavobacterium,Holliday junction resolvase 2wcz,E30:-,D70:D41,E80:E54,K82:K56,Q94:Q72,Y98:F76,,,,,
+GxxExxY Flavobacterium,Vsr 1vsr,E30:-,D70:D31,E80:F42,K82:H44,Q94:D80,Y98:L84,,,,,
+GxxExxY Flavobacterium,I-Bth0305I homing nuclease 3r3p,E30:-,D70:A35,E80:E45,K82:N47,Q94:K64,Y98:L68,,,,,
+GxxExxY Flavobacterium,DUF559 family 3hrl,E30:M4,D70:D37,E80:E48,K82:D50,Q94:R64,Y98:L68,,,,,
+GxxExxY Parabacteroides,Cas4 SSO0001 4ic1,E27:G62,D66:D103,E76:E117,K78:K119,Q90:Q135,Y94:Y139,,,,,
+GxxExxY Parabacteroides,lambda exonuclease 3syy,E27:G64,D66:D102,E76:E112,K78:K114,Q90:Q137,Y94:Q141,,,,,
+GxxExxY Parabacteroides,Holliday junction resolvase 2wcz,E27:-,D66:D41,E76:E54,K78:K56,Q90:E69,Y94:L73,,,,,
+GxxExxY Parabacteroides,Vsr 1vsr,E27:-,D66:D31,E76:F42,K78:H44,Q90:R79,Y94:R83,,,,,
+GxxExxY Parabacteroides,I-Bth0305I homing nuclease 3r3p,E27:-,D66:A35,E76:E45,K78:N47,Q90:K64,Y94:L68,,,,,
+GxxExxY Parabacteroides,DUF559 family 3hrl,E27:M4,D66:D37,E76:E48,K78:D50,Q90:A63,Y94:Y67,,,,,
+DUF559 Methylocaldum,Cas4 SSO0001 4ic1,,,,D69:H132,,,E16:H66,D45:D103,E56:E117,D58:K119,H62:K125
+DUF559 Methylocaldum,lambda exonuclease 3syy,,,,D69:I135,,,E16:E68,D45:D102,E56:E112,D58:K114,H62:T120
+DUF559 Methylocaldum,Holliday junction resolvase 2wcz,,,,D69:V70,,,E16:E12,D45:D41,E56:E54,D58:K56,H62:Y64
+DUF559 Methylocaldum,Vsr 1vsr,,,,D69:D77,,,E16:E5,D45:D31,E56:F42,D58:H44,H62:H50
+DUF559 Methylocaldum,I-Bth0305I homing nuclease 3r3p,,,,D69:D61,,,E16:E9,D45:A35,E56:E45,D58:N47,H62:-
+DUF559 Methylocaldum,DUF559 family 3hrl,,,,D69:D61,,,E16:E8,D45:D37,E56:E48,D58:D50,H62:-
+DUF559 Pontibacter,Cas4 SSO0001 4ic1,,,,D79:H132,,,E24:H66,D53:D103,E64:E117,D66:K119,H70:K125
+DUF559 Pontibacter,lambda exonuclease 3syy,,,,D79:Y134,,,E24:E68,D53:D102,E64:E112,D66:K114,H70:E123
+DUF559 Pontibacter,Holliday junction resolvase 2wcz,,,,D79:E69,,,E24:E12,D53:D41,E64:E54,D66:K56,H70:P62
+DUF559 Pontibacter,Vsr 1vsr,,,,D79:D77,,,E24:E5,D53:D31,E64:F42,D66:H44,H70:H52
+DUF559 Pontibacter,I-Bth0305I homing nuclease 3r3p,,,,D79:D61,,,E24:E9,D53:A35,E64:E45,D66:N47,H70:-
+DUF559 Pontibacter,DUF559 family 3hrl,,,,D79:D61,,,E24:E8,D53:D37,E64:E48,D66:D50,H70:-
+DUF559 Neorhizobium,Cas4 SSO0001 4ic1,,,,D80:Q135,,,E25:H66,D54:D103,E65:E117,D67:K119,H71:G126
+DUF559 Neorhizobium,lambda exonuclease 3syy,,,,D80:Y134,,,E25:E68,D54:D102,E65:E112,D67:K114,H71:E123
+DUF559 Neorhizobium,Holliday junction resolvase 2wcz,,,,D80:E69,,,E25:E12,D54:D41,E65:E54,D67:K56,H71:L63
+DUF559 Neorhizobium,Vsr 1vsr,,,,D80:D77,,,E25:E5,D54:D31,E65:F42,D67:H44,H71:H49
+DUF559 Neorhizobium,I-Bth0305I homing nuclease 3r3p,,,,D80:D61,,,E25:E9,D54:A35,E65:E45,D67:N47,H71:W51
+DUF559 Neorhizobium,DUF559 family 3hrl,,,,D80:D61,,,E25:E8,D54:D37,E65:E48,D67:D50,H71:-

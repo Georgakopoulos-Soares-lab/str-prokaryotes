@@ -11,5 +11,5 @@ for f in sorted(glob.glob(H+'/scripts/*.py')):
     if not ref: print('drawn  ',n,f'({time.time()-t:.0f} s)',flush=True); continue
     a,b=[np.asarray(Image.open(p).convert('RGB')).astype(int) for p in (f'{out}/{n}.png',f'{ref}/{n}.png')]
     if a.shape!=b.shape: bad+=1; print('SIZE   ',n,a.shape,b.shape); continue
-    d=100*(np.abs(a-b).max(2)>24).mean(); bad+=d>3; print('same   ' if d==0 else f'same drawing, letters rendered differently ({d:.1f}% of pixels)' if d<=3 else f'DIFFERS ({d:.1f}% of pixels)',n,f'({time.time()-t:.0f} s)',flush=True)
+    d=100*(np.abs(a-b).max(2)>24).mean(); bad+=int(d>3); print('same   ' if d==0 else f'same drawing, letters rendered differently ({d:.1f}% of pixels)' if d<=3 else f'DIFFERS ({d:.1f}% of pixels)',n,f'({time.time()-t:.0f} s)',flush=True)
 print(f'{bad} figures differ or failed' if bad else 'all figures agree with the published ones' if ref else f'all figures drawn in {out}'); sys.exit(bad>0)

@@ -1,0 +1,1311 @@
+locus_tag,product,group,native_5p_ends_at_stop,treated_5p_ends_at_stop,native_5p_ends_rest_of_gene,treated_5p_ends_rest_of_gene,log2_loss
+BT_RS00600,beta-ketoacyl-ACP synthase III,ordinary gene,53,31,1641,915,-0.06098940657332166
+BT_RS00745,DUF2007 domain-containing protein,ordinary gene,112,35,440,278,0.8388576022378029
+BT_RS00810,FKBP-type peptidyl-prolyl cis-trans isomerase,ordinary gene,50,31,184,86,-0.14424491022267377
+BT_RS00870,hypothetical protein,ordinary gene,118,47,2080,848,0.4937111710927593
+BT_RS00875,Yip1 family protein,ordinary gene,115,35,475,1292,0.8768254524368235
+BT_RS00880,SsrA-binding protein,ordinary gene,129,63,495,281,0.20294713143983578
+BT_RS00910,Dabb family protein,ordinary gene,140,48,331,254,0.7093370085592463
+BT_RS00985,ATP phosphoribosyltransferase,ordinary gene,112,40,1114,572,0.6487547188578602
+BT_RS00990,histidinol dehydrogenase,ordinary gene,70,136,1480,805,-1.7783822579956108
+BT_RS00995,histidinol-phosphate transaminase,ordinary gene,161,102,1112,620,-0.16926621428607314
+BT_RS01000,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,ordinary gene,51,23,1193,681,0.30673520603102894
+BT_RS01060,Fur family transcriptional regulator,ordinary gene,1632,885,2029,1141,0.057342310207326934
+BT_RS01180,DUF4369 domain-containing protein,ordinary gene,144,69,1197,647,0.23080814030261915
+BT_RS01190,DUF3244 domain-containing protein,ordinary gene,402,164,2061,1468,0.4657247297921857
+BT_RS01195,polysaccharide deacetylase,ordinary gene,688,185,2920,1576,1.0668609980396089
+BT_RS01205,exonuclease SbcCD subunit D,ordinary gene,82,36,871,545,0.35132118589124667
+BT_RS01490,efflux RND transporter periplasmic adaptor subunit,ordinary gene,98,34,1056,568,0.688350893203655
+BT_RS01495,efflux RND transporter permease subunit,ordinary gene,90,52,2510,1408,-0.03957610005746928
+BT_RS01500,efflux transporter outer membrane subunit,ordinary gene,49,32,953,495,-0.21818766242339702
+BT_RS01505,diphosphate--fructose-6-phosphate 1-phosphotransferase,ordinary gene,665,261,16258,6938,0.5224512501903984
+BT_RS01515,dihydrolipoyl dehydrogenase,ordinary gene,71,48,1835,1205,-0.2652179748832903
+BT_RS01525,dihydrolipoamide acetyltransferase family protein,ordinary gene,129,68,3212,2125,0.09359973525147508
+BT_RS01530,alpha-ketoacid dehydrogenase subunit alpha/beta,ordinary gene,526,293,4300,2395,0.01789655844111242
+BT_RS01545,hypothetical protein,ordinary gene,226,85,3722,2092,0.580338255685785
+BT_RS01550,OmpP1/FadL family transporter,ordinary gene,1224,149,4207,2231,2.208798914891321
+BT_RS01800,glycoside hydrolase family 43 protein,ordinary gene,50,9,20,15,1.5851074998336572
+BT_RS01995,SDR family NAD(P)-dependent oxidoreductase,ordinary gene,87,60,1483,2481,-0.2928285949168177
+BT_RS02000,SPOR domain-containing protein,ordinary gene,735,180,3098,1727,1.2015500348931072
+BT_RS02005,3'(2')%2C5'-bisphosphate nucleotidase CysQ,ordinary gene,60,33,887,1519,0.027597577342270026
+BT_RS02010,SLC13 family permease,ordinary gene,75,25,1029,534,0.7408029278790312
+BT_RS02015,adenylyl-sulfate kinase,ordinary gene,182,31,443,219,1.709296260792911
+BT_RS02020,sulfate adenylyltransferase subunit CysD,ordinary gene,85,27,984,541,0.8113163318866861
+BT_RS02025,sulfate adenylyltransferase subunit CysN,ordinary gene,118,66,1535,735,0.008284343922517486
+BT_RS02030,sulfotransferase family protein,ordinary gene,119,66,1000,785,0.020407903005006865
+BT_RS02040,OmpA family protein,ordinary gene,82,104,31894,14692,-1.166213387309619
+BT_RS02045,Holliday junction resolvase RuvX,ordinary gene,282,387,201,365,-1.281121912333602
+BT_RS02055,tetratricopeptide repeat protein,ordinary gene,81,18,2332,1262,1.3140983191275757
+BT_RS02060,threonine--tRNA ligase,ordinary gene,871,9232,8946,5398,-4.230325257441843
+BT_RS02065,translation initiation factor IF-3,ordinary gene,913,210,4279,2225,1.2924080260865403
+BT_RS02070,50S ribosomal protein L35,ordinary gene,1442,560,2136,949,0.5386085712528659
+BT_RS02075,50S ribosomal protein L20,ordinary gene,66,89,3299,1737,-1.2537098112376188
+BT_RS02250,beta-mannosidase,ordinary gene,59,15,571,341,1.1154449834465163
+BT_RS02255,glycoside hydrolase family 20 protein,ordinary gene,60,42,782,513,-0.31570416833765935
+BT_RS02375,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,40,41,643,428,-0.8603658979368521
+BT_RS02400,sugar kinase,ordinary gene,41,31,786,410,-0.42741696162754383
+BT_RS02405,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,ordinary gene,173,41,460,266,1.2385759517567838
+BT_RS02450,cation diffusion facilitator family transporter,ordinary gene,87,1044,177,111,-4.402562134709331
+BT_RS02470,hypothetical protein,ordinary gene,40,16,299,190,0.47027941405161927
+BT_RS24315,hypothetical protein,ordinary gene,109,46,141,81,0.41045177901858987
+BT_RS02630,iron-containing alcohol dehydrogenase,ordinary gene,151,62,2757,1590,0.4522132293363118
+BT_RS02655,HdeD family acid-resistance protein,ordinary gene,52,19,745,641,0.6036668293293224
+BT_RS02715,glutamine--fructose-6-phosphate transaminase (isomerizing),ordinary gene,188,66,1158,1099,0.6779618082929226
+BT_RS02720,amidophosphoribosyltransferase,ordinary gene,131,64,1624,840,0.2025152643944963
+BT_RS02725,glutamine-hydrolyzing carbamoyl-phosphate synthase small subunit,ordinary gene,94,26,1058,672,1.0091455001833214
+BT_RS02735,mannose-1-phosphate guanylyltransferase,ordinary gene,58,21,629,291,0.6189234954067544
+BT_RS02790,SGNH/GDSL hydrolase family protein,ordinary gene,41,28,322,182,-0.2830270522923689
+BT_RS02810,outer membrane protein assembly factor BamD,ordinary gene,978,228,1424,641,1.2732012160941821
+BT_RS02815,DNA-directed RNA polymerase subunit omega,ordinary gene,66,39,1325,692,-0.07367478215046533
+BT_RS02835,excinuclease ABC subunit UvrA,ordinary gene,40,18,1678,919,0.30522016778112276
+BT_RS02840,Cys-tRNA(Pro) deacylase,ordinary gene,67,404,166,76,-3.408356764853699
+BT_RS02855,PadR family transcriptional regulator,ordinary gene,64,28,164,110,0.3531607717839603
+BT_RS02865,MBL fold metallo-hydrolase,ordinary gene,406,184,643,426,0.3144580665400796
+BT_RS02875,hypothetical protein,ordinary gene,63,28,596,330,0.33061820313287205
+BT_RS02925,UpxY family transcription antiterminator,ordinary gene,111,49,1143,609,0.3463668103661432
+BT_RS02940,nucleotide sugar dehydrogenase,ordinary gene,75,42,1892,938,0.0038373337128250256
+BT_RS02945,NAD-dependent epimerase/dehydratase family protein,ordinary gene,73,33,873,440,0.30840668490403983
+BT_RS02950,non-hydrolyzing UDP-N-acetylglucosamine 2-epimerase,ordinary gene,322,114,2237,1252,0.6687750927391204
+BT_RS02955,nucleotide sugar dehydrogenase,ordinary gene,45,47,4115,1863,-0.8872374376068036
+BT_RS02960,polysaccharide pyruvyl transferase family protein,ordinary gene,67,38,919,469,-0.015147413118622468
+BT_RS02965,Coenzyme F420 hydrogenase/dehydrogenase%2C beta subunit C-terminal domain,ordinary gene,44,15,538,266,0.6963606511049706
+BT_RS02975,O-antigen ligase family protein,ordinary gene,58,26,374,210,0.3172677955456534
+BT_RS02980,serine O-acetyltransferase,ordinary gene,44,11,288,174,1.1269950054348326
+BT_RS02995,glycosyltransferase family 4 protein,ordinary gene,55,7,372,185,2.0623488012670355
+BT_RS03000,glycosyltransferase family 4 protein,ordinary gene,40,17,830,493,0.38539051646510625
+BT_RS03010,sugar transferase,ordinary gene,175,38,263,176,1.3633642101351073
+BT_RS03015,DegT/DnrJ/EryC1/StrS family aminotransferase,ordinary gene,90,34,1500,852,0.5661449608304843
+BT_RS03020,polysaccharide biosynthesis/export family protein,ordinary gene,53,40,856,388,-0.4235594859580297
+BT_RS03040,SoxR reducing system RseC family protein,ordinary gene,162,88,109,94,0.051513888358267396
+BT_RS03045,Fe-S cluster domain-containing protein,ordinary gene,49,24,524,310,0.18947030648984917
+BT_RS03050,electron transport complex subunit RsxC,ordinary gene,67,24,839,428,0.6369292834610707
+BT_RS03055,RnfABCDGE type electron transport complex subunit D,ordinary gene,57,26,553,265,0.2923931269066241
+BT_RS03060,RnfABCDGE type electron transport complex subunit G,ordinary gene,54,23,451,240,0.38841900362473675
+BT_RS03065,electron transport complex subunit RsxE,ordinary gene,42,24,395,364,-0.030495377452058617
+BT_RS03075,UDP-glucose 4-epimerase GalE,ordinary gene,15433,810,4175,1725,3.4259328070976403
+BT_RS03085,replicative DNA helicase,ordinary gene,70,23,1150,625,0.759786031246604
+BT_RS03090,phenylalanine--tRNA ligase subunit beta,ordinary gene,727,171,7333,3450,1.2595622021482817
+BT_RS03095,YebC/PmpR family DNA-binding transcriptional regulator,ordinary gene,470,241,4173,2079,0.1369950644182115
+BT_RS03105,Nramp family divalent metal transporter,ordinary gene,129,33,719,422,1.125542627754229
+BT_RS03110,exodeoxyribonuclease III,ordinary gene,134,66,652,461,0.19100345758088233
+BT_RS03125,translation elongation factor 4,ordinary gene,42,24,2935,1426,-0.030495377452058617
+BT_RS03130,hypothetical protein,ordinary gene,51,44,470,367,-0.6144093732577315
+BT_RS03250,ATP-dependent helicase,ordinary gene,122,222,1414,724,-1.6862000563257415
+BT_RS03270,hypothetical protein,ordinary gene,41,20,25,16,0.192310957254289
+BT_RS03340,carboxynorspermidine decarboxylase,ordinary gene,72,22,807,383,0.8628795242107077
+BT_RS03400,efflux RND transporter permease subunit,ordinary gene,295,63,1275,632,1.3931531639308143
+BT_RS03485,HAD family hydrolase,ordinary gene,214,53,818,387,1.1781903816238466
+BT_RS03490,3-methyl-2-oxobutanoate hydroxymethyltransferase,ordinary gene,235,53,1259,601,1.3129397937370841
+BT_RS03505,DUF4301 family protein,ordinary gene,58,33,2085,1068,-0.020900940348920007
+BT_RS03515,acyloxyacyl hydrolase,ordinary gene,299,3384,207,120,-4.323491278220212
+BT_RS03525,outer membrane beta-barrel protein,ordinary gene,42,16,402,234,0.5398203473046963
+BT_RS03560,F0F1 ATP synthase subunit beta,ordinary gene,431,240,5957,3364,0.018147195934360993
+BT_RS03565,ATP synthase F1 subunit epsilon,ordinary gene,253,111,1006,572,0.3597655676084837
+BT_RS03570,hypothetical protein,ordinary gene,350,131,995,575,0.5891751752437687
+BT_RS03575,F0F1 ATP synthase subunit A,ordinary gene,1017,245,3473,1862,1.2260573953643643
+BT_RS03580,ATP synthase F0 subunit C,ordinary gene,703,358,1598,1036,0.14740083506007579
+BT_RS03585,F0F1 ATP synthase subunit B,ordinary gene,848,300,2623,1469,0.6723731993569259
+BT_RS03590,F0F1 ATP synthase subunit delta,ordinary gene,559,219,2700,1286,0.5247407219664835
+BT_RS03595,F0F1 ATP synthase subunit alpha,ordinary gene,99,79,7268,3958,-0.5014348042152587
+BT_RS03600,F0F1 ATP synthase subunit gamma,ordinary gene,340,126,2397,1146,0.603340943843209
+BT_RS03715,transglycosylase domain-containing protein,ordinary gene,60,30,1732,877,0.16294943023715608
+BT_RS03720,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine diphosphokinase,ordinary gene,174,156,227,119,-0.6681120901975183
+BT_RS03725,3-deoxy-manno-octulosonate cytidylyltransferase,ordinary gene,79,45,612,371,-0.020088154388892956
+BT_RS03745,DUF5113 domain-containing protein,ordinary gene,104,54,900,501,0.11399833782940443
+BT_RS03750,DUF5932 domain-containing protein,ordinary gene,45,14,392,194,0.8246371755965719
+BT_RS03785,beta-glucuronidase LacZ4,ordinary gene,381,5380,132,83,-4.643161753318702
+BT_RS03835,tetratricopeptide repeat protein,ordinary gene,46,16,952,477,0.6695882222750259
+BT_RS03850,DUF2461 domain-containing protein,ordinary gene,156,41,513,296,1.0898029461111414
+BT_RS03855,YhcH/YjgK/YiaL family protein,ordinary gene,108,44,651,325,0.46064133200352947
+BT_RS03955,NUDIX hydrolase,ordinary gene,40,14,142,83,0.6566925382825004
+BT_RS03960,xylulokinase,ordinary gene,188,72,432,292,0.5533351537791777
+BT_RS04020,carbon-nitrogen hydrolase family protein,ordinary gene,87,24,742,357,1.0113247982425686
+BT_RS04030,isoleucine--tRNA ligase,ordinary gene,504,208,11489,6505,0.44963041618714167
+BT_RS04035,TraR/DksA family transcriptional regulator,ordinary gene,93,71,1348,764,-0.43815334636530473
+BT_RS04040,lipoprotein signal peptidase,ordinary gene,131,50,828,354,0.5555310370659556
+BT_RS04045,DUF4296 domain-containing protein,ordinary gene,78,46,1224,547,-0.06971453169095641
+BT_RS04105,peptide MFS transporter,ordinary gene,69,548,537,287,-3.8055832071542377
+BT_RS04150,dTDP-4-dehydrorhamnose 3%2C5-epimerase,ordinary gene,245,87,428,283,0.6631916330078121
+BT_RS04155,UDP-glucose dehydrogenase family protein,ordinary gene,176,210,1157,594,-1.079328519269768
+BT_RS04175,thioredoxin family protein,ordinary gene,83,82,2097,986,-0.8077943912463155
+BT_RS04280,hypothetical protein,ordinary gene,55,35,554,371,-0.18050772262912834
+BT_RS04350,hypothetical protein,ordinary gene,209,130,451,187,-0.14227603234508496
+BT_RS04365,diacylglycerol/lipid kinase family protein,ordinary gene,42,11,884,536,1.0606525106061369
+BT_RS04370,aspartate--tRNA ligase,ordinary gene,115,78,5736,2882,-0.2680481769501216
+BT_RS04375,LTA synthase family protein,ordinary gene,52,31,1555,741,-0.08821087530834588
+BT_RS04420,Nif3-like dinuclear metal center hexameric protein,ordinary gene,306,89,1288,804,0.9507510169519731
+BT_RS04430,efflux transporter outer membrane subunit,ordinary gene,50,34,595,372,-0.27548944350092636
+BT_RS04440,efflux RND transporter permease subunit,ordinary gene,66,26,1568,1067,0.5021855114634384
+BT_RS04450,AMP nucleosidase,ordinary gene,92,42,687,350,0.29681405490405827
+BT_RS04465,dihydroorotate dehydrogenase electron transfer subunit,ordinary gene,122,43,856,437,0.6685179736792901
+BT_RS04480,NAD-dependent DNA ligase LigA,ordinary gene,140,652,1357,733,-3.040584240710873
+BT_RS04520,DNA gyrase subunit A,ordinary gene,856,194,7336,3474,1.313506621623255
+BT_RS04650,COG1470 family protein,ordinary gene,118,51,1560,704,0.3770662522404886
+BT_RS04655,ABC transporter ATP-binding protein,ordinary gene,121,64,1043,519,0.08840877870797473
+BT_RS04660,ABC transporter permease,ordinary gene,834,299,1775,780,0.6531795770992609
+BT_RS04805,TolC family protein,ordinary gene,51,16,609,378,0.8169299383502129
+BT_RS04810,HlyD family secretion protein,ordinary gene,129,46,611,372,0.6524730071039705
+BT_RS04885,HAD family hydrolase,ordinary gene,74,27,523,235,0.6126323374629498
+BT_RS05110,SDR family NAD(P)-dependent oxidoreductase,ordinary gene,60,20,499,260,0.7361347631819586
+BT_RS05295,RNA polymerase sigma-70 factor,ordinary gene,47,21,156,93,0.3184143841542976
+BT_RS05390,DUF4251 domain-containing protein,ordinary gene,49,11,481,190,1.2806181945480446
+BT_RS05395,DUF4136 domain-containing protein,ordinary gene,75,24,609,307,0.7985184257353186
+BT_RS05420,aminotransferase class I/II-fold pyridoxal phosphate-dependent enzyme,ordinary gene,65,17,751,416,1.0789635151179318
+BT_RS05450,ribosome biogenesis GTP-binding protein YihA/YsxC,ordinary gene,102,32,272,120,0.8319358170024395
+BT_RS05455,DUF4923 family protein,ordinary gene,47,20,495,195,0.3871271342383119
+BT_RS05465,OPT family oligopeptide transporter,ordinary gene,154,42,1749,1568,1.0368956222921208
+BT_RS05470,N-acetylmuramoyl-L-alanine amidase-like domain-containing protein,ordinary gene,51,26,1244,607,0.13340360314546704
+BT_RS05475,PorV/PorQ family protein,ordinary gene,108,51,870,472,0.2498742357867087
+BT_RS05780,DUF3298 and DUF4163 domain-containing protein,ordinary gene,74,27,675,383,0.6126323374629498
+BT_RS05785,16S rRNA (guanine(527)-N(7))-methyltransferase RsmG,ordinary gene,156,75,558,263,0.2264376381329873
+BT_RS05790,MBL fold metallo-hydrolase,ordinary gene,44,17,578,360,0.5212739445468791
+BT_RS05975,glycosyltransferase family 2 protein,ordinary gene,43,61,82,65,-1.3247474789650637
+BT_RS06030,MATE family efflux transporter,ordinary gene,626,5879,304,171,-4.055483526510479
+BT_RS06035,OmpA family protein,ordinary gene,737,435,6721,3407,-0.06520613893685076
+BT_RS06055,LemA family protein,ordinary gene,47,31,336,161,-0.23260078464352077
+BT_RS06065,DUF4251 domain-containing protein,ordinary gene,267,94,734,538,0.6759761875928846
+BT_RS06075,non-hydrolyzing UDP-N-acetylglucosamine 2-epimerase,ordinary gene,126,72,1263,630,-0.022091984795176496
+BT_RS06080,DUF5686 and carboxypeptidase-like regulatory domain-containing protein,ordinary gene,164,53,2493,1484,0.7953003178595425
+BT_RS06085,replication-associated recombination protein A,ordinary gene,51,26,1269,577,0.13340360314546704
+BT_RS06150,SOS response-associated peptidase,ordinary gene,63,38,579,308,-0.10327832339728761
+BT_RS06185,GDP-mannose 4%2C6-dehydratase,ordinary gene,72,26,1159,550,0.6268121659771833
+BT_RS06190,GDP-L-fucose synthase family protein,ordinary gene,82,23,803,364,0.9865568930936263
+BT_RS06195,AMP-binding protein,ordinary gene,52,21,1880,1117,0.4628042934894726
+BT_RS06265,Tex family protein,ordinary gene,52,26,1774,823,0.16114859362837122
+BT_RS06285,nucleotide exchange factor GrpE,ordinary gene,621,316,3676,2264,0.1483724221495917
+BT_RS06290,molecular chaperone DnaJ,ordinary gene,255,166,7543,4521,-0.20737535560819295
+BT_RS06520,TlpA disulfide reductase family protein,ordinary gene,104,30,2245,1049,0.9514453250434444
+BT_RS06705,PstS family phosphate ABC transporter substrate-binding protein,ordinary gene,431,3620,151,78,-3.8939329557767213
+BT_RS06710,glutamine--tRNA ligase/YqeY domain fusion protein,ordinary gene,131,31,4043,1781,1.236462596317834
+BT_RS06715,tetratricopeptide repeat protein,ordinary gene,59,19,841,392,0.7842390749711431
+BT_RS06735,HdeD family acid-resistance protein,ordinary gene,83,40,968,668,0.2186778201148752
+BT_RS06740,DUF4494 domain-containing protein,ordinary gene,168,104,1639,934,-0.13593082037357626
+BT_RS06745,YggS family pyridoxal phosphate-dependent enzyme,ordinary gene,316,106,1499,3113,0.746175599727951
+BT_RS06760,bifunctional folylpolyglutamate synthase/dihydrofolate synthase,ordinary gene,77,26,698,313,0.7230274812364863
+BT_RS06940,glycine C-acetyltransferase,ordinary gene,40,16,2383,1293,0.47027941405161927
+BT_RS07110,1-deoxy-D-xylulose-5-phosphate synthase,ordinary gene,73,3,524,246,3.567140953304208
+BT_RS07350,DUF3575 domain-containing protein,ordinary gene,76,49,705,441,-0.19714524686151005
+BT_RS07355,DUF3868 domain-containing protein,ordinary gene,91,45,2093,1274,0.18272872861079417
+BT_RS07360,L-lactate permease,ordinary gene,80,45,912,595,-0.002054231558631468
+BT_RS07450,AI-2E family transporter,ordinary gene,97,837,678,374,-3.9277915359574385
+BT_RS07520,DUF5106 domain-containing protein,ordinary gene,64,29,242,133,0.3034077365868608
+BT_RS07525,DUF5074 domain-containing protein,ordinary gene,273,95,3870,1494,0.6927917252822559
+BT_RS07530,PKD-like domain-containing protein,ordinary gene,276,71,3452,1344,1.1260878639817655
+BT_RS07535,hypothetical protein,ordinary gene,261,101,4250,1800,0.5401547495872131
+BT_RS07540,TonB-dependent receptor plug domain-containing protein,ordinary gene,58,18,1518,750,0.8357348844799026
+BT_RS07545,YncE family protein,ordinary gene,256,28,1119,659,2.3447485319677606
+BT_RS07550,DUF4465 domain-containing protein,ordinary gene,130,24,1662,584,1.5880196829801243
+BT_RS07560,GNAT family N-acetyltransferase,ordinary gene,399,192,533,425,0.22816058787116103
+BT_RS07590,HU family DNA-binding protein,ordinary gene,3549,841,2423,993,1.2514041676793182
+BT_RS07670,HU family DNA-binding protein,ordinary gene,60,19,232,152,0.8082845489377941
+BT_RS07780,cytidine deaminase,ordinary gene,60,26,366,176,0.3657663132368433
+BT_RS07795,FAD-dependent oxidoreductase,ordinary gene,168,103,2676,1558,-0.12205864579201894
+BT_RS07855,alanine dehydrogenase,ordinary gene,43,8,169,115,1.5303041851238368
+BT_RS07965,2-hydroxyacid dehydrogenase,ordinary gene,676,4282,771,458,-3.4874678764693763
+BT_RS07970,pirin family protein,ordinary gene,310,263,2695,1444,-0.5883861628912851
+BT_RS07980,MBL fold metallo-hydrolase,ordinary gene,300,54,426,966,1.6378603864597068
+BT_RS07985,DUF4468 domain-containing protein,ordinary gene,85,76,2349,1227,-0.6647117972813059
+BT_RS08105,tetratricopeptide repeat-containing sensor histidine kinase,ordinary gene,92,1388,21,15,-4.733106470777086
+BT_RS08110,MATE family efflux transporter,ordinary gene,395,5251,540,251,-4.556156432151421
+BT_RS08115,signal recognition particle protein,ordinary gene,1182,301,3600,1603,1.1464338068521205
+BT_RS08170,FtsB family cell division protein,ordinary gene,58,27,160,128,0.263828536584193
+BT_RS08465,phenylalanine--tRNA ligase subunit alpha,ordinary gene,172,94,3108,1338,0.04303365796990677
+BT_RS08470,MFS transporter,ordinary gene,54,30,523,246,0.012270517739488002
+BT_RS08475,endonuclease III,ordinary gene,55,21,328,152,0.542974642173456
+BT_RS08480,phosphoglycerate kinase,ordinary gene,124,61,14474,6262,0.192310957254289
+BT_RS08490,OprO/OprP family phosphate-selective porin,ordinary gene,157,201,114,54,-1.1806044796152406
+BT_RS08550,methylmalonyl-CoA epimerase,ordinary gene,506,102,988,387,1.4797618898211402
+BT_RS08555,acyl-CoA carboxylase subunit beta,ordinary gene,275,76,6686,3611,1.0233441964039538
+BT_RS08560,OadG family transporter subunit,ordinary gene,251,92,3280,1294,0.6178566598146631
+BT_RS08565,acetyl-CoA carboxylase biotin carboxyl carrier protein,ordinary gene,378,142,1817,678,0.5841549114590755
+BT_RS08570,sodium ion-translocating decarboxylase subunit beta,ordinary gene,59,67,4281,2237,-1.0071743032174394
+BT_RS08590,efflux RND transporter periplasmic adaptor subunit,ordinary gene,67,31,1031,659,0.2743592040763623
+BT_RS08595,efflux RND transporter permease subunit,ordinary gene,47,23,2823,1715,0.19009028717875834
+BT_RS08600,TolC family protein,ordinary gene,84,17,1084,486,1.4464199498626655
+BT_RS08850,ATP-binding protein,ordinary gene,697,232,897,1893,0.759786031246604
+BT_RS08860,hypothetical protein,ordinary gene,61,53,103,78,-0.6241289505364592
+BT_RS08970,hypothetical protein,ordinary gene,45,17,501,252,0.5533351537791777
+BT_RS09110,DUF4925 domain-containing protein,ordinary gene,68,20,1911,845,0.9153036088678909
+BT_RS09135,hypothetical protein,ordinary gene,131,20,250,116,1.8561905151996667
+BT_RS09140,electron transfer flavoprotein subunit beta/FixA family protein,ordinary gene,290,135,2446,1249,0.27506884257610525
+BT_RS09145,electron transfer flavoprotein subunit alpha/FixB family protein,ordinary gene,217,208,3061,1460,-0.764208452183125
+BT_RS09165,DUF4132 domain-containing protein,ordinary gene,52,8,2563,1229,1.8016062069412313
+BT_RS09220,thiamine pyrophosphate-binding protein,ordinary gene,43,13,1553,998,0.8628795242107077
+BT_RS09225,IS4 family transposase,ordinary gene,41,25,6,2,-0.12256238009912292
+BT_RS09295,4Fe-4S dicluster domain-containing protein,ordinary gene,202,57,1417,543,0.9911115773530598
+BT_RS09535,signal peptide peptidase SppA,ordinary gene,70,47,1313,664,-0.2554807254067065
+BT_RS09540,tetraacyldisaccharide 4'-kinase,ordinary gene,81,44,870,762,0.047818253790127815
+BT_RS09545,purine-nucleoside phosphorylase,ordinary gene,64,20,953,434,0.8284987813306184
+BT_RS09620,hypothetical protein,ordinary gene,413,121,1426,604,0.9417545460909418
+BT_RS09625,leucine-rich repeat protein,ordinary gene,3546,215,6736,1956,3.2154597036911583
+BT_RS09695,7alpha-hydroxysteroid dehydrogenase,ordinary gene,223,104,771,434,0.2715954196278829
+BT_RS09710,acetyl-CoA carboxylase biotin carboxylase subunit,ordinary gene,386,108,6005,2857,1.007596902005816
+BT_RS09715,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,ordinary gene,817,234,1693,756,0.9764543383955162
+BT_RS09975,NADP-dependent malic enzyme,ordinary gene,42,16,3416,1945,0.5398203473046963
+BT_RS09995,NADP-specific glutamate dehydrogenase,ordinary gene,4582,1189,4357,5468,1.1206031395275613
+BT_RS10000,M24 family metallopeptidase,ordinary gene,122,78,1355,701,-0.18315927936360846
+BT_RS10040,hypothetical protein,ordinary gene,98,1800,5,0,-5.017306534208457
+BT_RS10120,anaerobic ribonucleoside triphosphate reductase,ordinary gene,338,317,25572,11820,-0.7327772275590837
+BT_RS10125,anaerobic ribonucleoside-triphosphate reductase activating protein,ordinary gene,1328,535,2258,1487,0.48566327826569866
+BT_RS10130,MFS transporter,ordinary gene,119,41,1882,1138,0.7006509071592717
+BT_RS10170,YicC/YloC family endoribonuclease,ordinary gene,99,34,1829,950,0.7029236942909277
+BT_RS10175,guanylate kinase,ordinary gene,81,30,730,404,0.5928143471936392
+BT_RS10180,hypothetical protein,ordinary gene,63,44,261,146,-0.3122252136687841
+BT_RS10280,Rpn family recombination-promoting nuclease/putative transposase,ordinary gene,109,70,955,1074,-0.18994076227217235
+BT_RS10305,ABC-F family ATP-binding cassette domain-containing protein,ordinary gene,44,14,1525,773,0.7925759663642735
+BT_RS10310,zeta toxin family protein,ordinary gene,169,147,644,325,-0.6246061505874119
+BT_RS10315,hypothetical protein,ordinary gene,98,21,168,196,1.3706105952797263
+BT_RS10335,TolC family protein,ordinary gene,60,16,643,291,1.0492926484415888
+BT_RS10350,DUF6249 domain-containing protein,ordinary gene,65,33,1053,514,0.14215734160512583
+BT_RS10355,RNA polymerase sigma factor,ordinary gene,322,88,728,1284,1.0403733307530671
+BT_RS10365,cardiolipin synthase,ordinary gene,192,4160,419,218,-5.259003037347115
+BT_RS10370,thymidylate synthase,ordinary gene,71,55,928,447,-0.45972099904626873
+BT_RS10440,(d)CMP kinase,ordinary gene,140,56,681,383,0.48907088833118645
+BT_RS10445,4-hydroxy-3-methylbut-2-enyl diphosphate reductase,ordinary gene,71,37,788,361,0.10587617680795663
+BT_RS10560,chorismate synthase,ordinary gene,74,36,2581,1205,0.20416749210759233
+BT_RS10625,ABC transporter substrate-binding protein,ordinary gene,110,25,444,203,1.2903007479453839
+BT_RS10640,MATE family efflux transporter,ordinary gene,59,1679,61,39,-5.644174786401107
+BT_RS10740,lysine--tRNA ligase,ordinary gene,90,29,5019,2342,0.7920263682468119
+BT_RS10745,NAD(P)H-dependent glycerol-3-phosphate dehydrogenase,ordinary gene,219,53,1885,1145,1.2114336736596591
+BT_RS10760,hypothetical protein,ordinary gene,47,14,391,159,0.8866981437288237
+BT_RS10765,HAD family hydrolase,ordinary gene,62,18,352,179,0.9311544495585852
+BT_RS10780,aspartate--ammonia ligase,ordinary gene,119,38,1161,570,0.8089037978112951
+BT_RS10785,uracil-DNA glycosylase,ordinary gene,88,54,1289,647,-0.12575524416848094
+BT_RS10840,N-acetylmuramoyl-L-alanine amidase family protein,ordinary gene,109,26,481,237,1.221690135563422
+BT_RS10910,hypothetical protein,ordinary gene,79,373,3079,2615,-3.057257946979434
+BT_RS10985,hypothetical protein,ordinary gene,384,170,906,421,0.3480353894631021
+BT_RS10990,FecR family protein,ordinary gene,2060,169,2918,1184,2.7784608156696033
+BT_RS11060,hypothetical protein,ordinary gene,139,999,10,137,-3.666117914389992
+BT_RS11155,hypothetical protein,ordinary gene,46,20,229,765,0.3564303370153954
+BT_RS11160,metal ABC transporter permease,ordinary gene,281,111,261,181,0.5109147426853727
+BT_RS11165,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE,ordinary gene,81,50,566,308,-0.1346597979952692
+BT_RS11285,phosphatidylserine decarboxylase family protein,ordinary gene,140,39,604,380,1.005469102569271
+BT_RS11290,CDP-diacylglycerol--serine O-phosphatidyltransferase,ordinary gene,99,724,657,279,-3.6893937284878326
+BT_RS11295,DUF4834 family protein,ordinary gene,44,26,349,231,-0.07736349307135339
+BT_RS11310,YraN family protein,ordinary gene,67,25,89,56,0.5792137856047832
+BT_RS11340,UMP kinase,ordinary gene,67,20,1202,570,0.8940871229581949
+BT_RS11370,DMT family transporter,ordinary gene,912,3616,354,196,-2.8118741571434924
+BT_RS11375,ribosome recycling factor,ordinary gene,105,61,2487,1371,-0.04659178610660699
+BT_RS11460,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,120,46,6269,3642,0.5485540556473781
+BT_RS11495,thymidine kinase,ordinary gene,53,18,333,149,0.7068371512976451
+BT_RS11520,ribonucleotide-diphosphate reductase subunit beta,ordinary gene,55,47,167,83,-0.600616211455394
+BT_RS11525,hypothetical protein,ordinary gene,40,19,168,98,0.2292713145478243
+BT_RS11945,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,113,31,5374,2396,1.0240920943164467
+BT_RS11950,RagB/SusD family nutrient uptake outer membrane protein,ordinary gene,68,22,1954,870,0.7810025171562998
+BT_RS12070,hypothetical protein,ordinary gene,97,29,257,163,0.8995107949132173
+BT_RS12175,TonB-dependent receptor,ordinary gene,418,71,5035,1919,1.7240360062974023
+BT_RS12315,hexokinase family protein,ordinary gene,41,36,2195,1199,-0.6399615970076444
+BT_RS12335,FAD-dependent oxidoreductase,ordinary gene,87,53,1640,981,-0.11543234404337012
+BT_RS25005,DsrE/DsrF/DrsH-like family protein,ordinary gene,163,46,709,1233,0.9888115449154989
+BT_RS12350,DUF4136 domain-containing protein,ordinary gene,750,256,11275,5342,0.7237167765390823
+BT_RS12355,porin family protein,ordinary gene,137,131,12084,6118,-0.7608076503548327
+BT_RS12475,amidoligase family protein,ordinary gene,73,33,21,331,0.30840668490403983
+BT_RS12625,ABC transporter permease,ordinary gene,56,14,374,170,1.1370214978130637
+BT_RS12630,ABC transporter permease,ordinary gene,45,10,375,251,1.2903007479453839
+BT_RS12645,peptide-methionine (R)-S-oxide reductase MsrB,ordinary gene,63,36,1586,1113,-0.026316341582403428
+BT_RS12700,malate dehydrogenase,ordinary gene,86,9,3379,1897,2.361524244718587
+BT_RS12850,calcium-translocating P-type ATPase%2C PMCA-type,ordinary gene,167,106,3298,1724,-0.17186880435525553
+BT_RS12855,HAD family hydrolase,ordinary gene,159,42,778,447,1.0828452081526154
+BT_RS12865,CPBP family intramembrane glutamic endopeptidase,ordinary gene,53,27,130,327,0.13493080340193545
+BT_RS12900,phosphate acyltransferase,ordinary gene,64,20,422,249,0.8284987813306184
+BT_RS12970,transcription elongation factor GreA,ordinary gene,198,71,986,490,0.6479473908900163
+BT_RS12990,RNA polymerase sigma factor,ordinary gene,45,14,666,391,0.8246371755965719
+BT_RS13000,glutamate decarboxylase,ordinary gene,888,363,19615,9996,0.4642399426345316
+BT_RS13005,glutaminase A,ordinary gene,180,284,11128,6750,-1.481606284893963
+BT_RS13930,HD family phosphohydrolase,ordinary gene,85,66,1121,538,-0.4626063900898438
+BT_RS13965,anaerobic C4-dicarboxylate transporter family protein,ordinary gene,278,165,1990,2129,-0.074330358941738
+BT_RS13970,L-asparaginase 2,ordinary gene,182,62,3532,1835,0.7207918996307404
+BT_RS14145,uracil phosphoribosyltransferase,ordinary gene,82,48,814,374,-0.058767097415864056
+BT_RS14280,tetratricopeptide repeat protein,ordinary gene,118,68,2886,1457,-0.034465303536819765
+BT_RS14355,rhomboid family intramembrane serine protease,ordinary gene,131,50,378,201,0.5555310370659556
+BT_RS14385,2-oxoacid:acceptor oxidoreductase subunit alpha,ordinary gene,253,120,3316,1933,0.2477761312988269
+BT_RS14425,tetratricopeptide repeat protein,ordinary gene,46,45,21043,9045,-0.7938122985652172
+BT_RS14430,TlpA disulfide reductase family protein,ordinary gene,93,22,513,258,1.22986489408341
+BT_RS14455,sensor histidine kinase,ordinary gene,48,12,1504,723,1.130880182937851
+BT_RS14875,methionine--tRNA ligase,ordinary gene,705,230,4303,1939,0.788702862693374
+BT_RS14880,lipopolysaccharide biosynthesis protein,ordinary gene,46,16,804,353,0.6695882222750259
+BT_RS14895,glycosyltransferase,ordinary gene,45,17,240,138,0.5533351537791777
+BT_RS14940,glycosyltransferase family 4 protein,ordinary gene,187,67,1342,688,0.6487547188578602
+BT_RS15065,helix-turn-helix domain-containing protein,ordinary gene,43,14,63,26,0.759786031246604
+BT_RS15080,FKBP-type peptidyl-prolyl cis-trans isomerase,ordinary gene,1089,391,1617,906,0.6514055143503141
+BT_RS15090,Lrp/AsnC family transcriptional regulator,ordinary gene,299,93,1170,555,0.8543412634265969
+BT_RS15095,DUF4491 family protein,ordinary gene,74,49,384,164,-0.23536456909200018
+BT_RS15380,GNAT family N-acetyltransferase,ordinary gene,216,137,890,1588,-0.17024106315984924
+BT_RS15385,DNA topoisomerase IV subunit B,ordinary gene,136,520,1878,952,-2.7561736818541167
+BT_RS15395,S41 family peptidase,ordinary gene,51,6,1079,509,2.160884339567574
+BT_RS15405,RNA polymerase sigma-70 factor,ordinary gene,42,19,166,131,0.2988122478009011
+BT_RS15485,succinate dehydrogenase/fumarate reductase cytochrome b subunit,ordinary gene,728,277,4715,2200,0.5672647313524921
+BT_RS15490,fumarate reductase/succinate dehydrogenase flavoprotein subunit,ordinary gene,682,253,16066,7578,0.6036668293293224
+BT_RS15580,tRNA dihydrouridine synthase DusB,ordinary gene,40,16,605,344,0.47027941405161927
+BT_RS15595,ribonuclease R,ordinary gene,64,35,2613,1214,0.03630366644402003
+BT_RS24700,hypothetical protein,ordinary gene,166,996,0,2,-3.406524097242348
+BT_RS15790,redox-regulated ATPase YchF,ordinary gene,217,75,1805,969,0.7012903819364597
+BT_RS15795,ketopantoate reductase family protein,ordinary gene,138,29,1388,674,1.405922647212795
+BT_RS15835,leucine--tRNA ligase,ordinary gene,104,40,5203,2124,0.5423326597217059
+BT_RS15840,YitT family protein,ordinary gene,45,29,860,401,-0.20002487863769705
+BT_RS16130,dihydrolipoyl dehydrogenase,ordinary gene,56,13,425,278,1.2401149907771671
+BT_RS16175,tRNA (N6-isopentenyl adenosine(37)-C2)-methylthiotransferase MiaB,ordinary gene,83,36,1625,870,0.36870326411948273
+BT_RS16245,methyltransferase domain-containing protein,ordinary gene,104,48,1021,588,0.28226982041920284
+BT_RS16250,cell division protein FtsX,ordinary gene,160,54,611,301,0.7330686928708245
+BT_RS16255,DUF3098 domain-containing protein,ordinary gene,99,69,168,90,-0.3074929216544106
+BT_RS16260,undecaprenyl-diphosphate phosphatase,ordinary gene,49,15,805,469,0.8499838402181822
+BT_RS16265,tRNA pseudouridine(55) synthase TruB,ordinary gene,438,100,607,487,1.3002048717912524
+BT_RS16270,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,ordinary gene,88,45,1813,931,0.13463444040974892
+BT_RS16275,hypothetical protein,ordinary gene,51,52,308,221,-0.8529214599574564
+BT_RS16310,DUF4848 domain-containing protein,ordinary gene,41,16,1134,522,0.5054688425139192
+BT_RS16320,TIGR00730 family Rossman fold protein,ordinary gene,45,30,433,249,-0.24811916683874194
+BT_RS16325,DUF4271 domain-containing protein,ordinary gene,243,122,618,2563,0.16596355360521964
+BT_RS16330,uroporphyrinogen-III synthase,ordinary gene,426,149,3687,1917,0.687223787645633
+BT_RS16360,5-dehydro-4-deoxy-D-glucuronate isomerase,ordinary gene,253,69,370,228,1.0417243948052808
+BT_RS16415,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,54,22,1741,1137,0.45115475897269935
+BT_RS16425,zinc-binding metallopeptidase,ordinary gene,56,33,598,343,-0.07108669751713687
+BT_RS16640,Holliday junction branch migration DNA helicase RuvB,ordinary gene,71,39,1172,761,0.030914119126734595
+BT_RS16645,dienelactone hydrolase family protein,ordinary gene,75,31,428,284,0.4359483463506103
+BT_RS16655,TIGR00341 family protein,ordinary gene,42,11,397,196,1.0606525106061369
+BT_RS16660,S46 family peptidase,ordinary gene,120,22,626,324,1.5958597704257347
+BT_RS16785,glycoside hydrolase family 3 C-terminal domain-containing protein,ordinary gene,102,23,638,241,1.2997147783532568
+BT_RS16915,Ig-like domain-containing protein,ordinary gene,97,45,2184,3502,0.2743592040763623
+BT_RS16920,DUF3108 domain-containing protein,ordinary gene,107,35,967,516,0.773269260610226
+BT_RS17020,DUF4254 domain-containing protein,ordinary gene,127,47,1240,669,0.5993213590533579
+BT_RS17025,glycosyltransferase family 9 protein,ordinary gene,49,40,1214,690,-0.5356698522795671
+BT_RS17030,glycosyl transferase family 90,ordinary gene,43,35,626,307,-0.531980093130506
+BT_RS17035,hypothetical protein,ordinary gene,104,43,615,362,0.4392391667576022
+BT_RS17040,glycosyltransferase family 2 protein,ordinary gene,66,27,1320,690,0.4487462525019777
+BT_RS17045,glycosyltransferase family 2 protein,ordinary gene,134,66,1116,646,0.19100345758088233
+BT_RS17055,glycosyltransferase family 4 protein,ordinary gene,59,23,554,254,0.5150524421557541
+BT_RS17120,DUF5722 domain-containing protein,ordinary gene,68,20,1668,985,0.9153036088678909
+BT_RS17125,DUF5722 domain-containing protein,ordinary gene,100,26,2149,1076,1.0979547671411773
+BT_RS17140,ABC transporter ATP-binding protein,ordinary gene,149,55,2059,985,0.604409338373447
+BT_RS17145,polysaccharide deacetylase family protein,ordinary gene,88,34,520,267,0.5339046238302761
+BT_RS17150,glycosyltransferase 87 family protein,ordinary gene,45,22,1096,522,0.19076507439446952
+BT_RS17155,glycosyltransferase family 87 protein,ordinary gene,75,22,556,271,0.9213751735208522
+BT_RS17170,nitroreductase family protein,ordinary gene,120,108,2007,1669,-0.6738383656890699
+BT_RS17175,shikimate kinase,ordinary gene,57,24,787,680,0.40560373735461497
+BT_RS17180,biosynthetic arginine decarboxylase,ordinary gene,98,57,2829,1588,-0.048614700962550904
+BT_RS17185,acetylglutamate kinase,ordinary gene,154,45,865,598,0.9384919182311261
+BT_RS17190,RNA polymerase sigma factor,ordinary gene,774,360,2503,1481,0.27808951007419375
+BT_RS17195,hypothetical protein,ordinary gene,1100,135,1668,1074,2.196617919063134
+BT_RS17220,ribosome assembly cofactor RimP,ordinary gene,376,149,1061,651,0.507327910999271
+BT_RS17225,transcription termination factor NusA,ordinary gene,234,95,5123,2628,0.4708388150050757
+BT_RS17230,translation initiation factor IF-2,ordinary gene,42,39,11702,5625,-0.7195662815139533
+BT_RS17235,CvpA family protein,ordinary gene,277,84,605,1117,0.8902880554807319
+BT_RS17240,Fe-S cluster assembly protein SufB,ordinary gene,330,122,2519,1258,0.6066920530305691
+BT_RS17245,Fe-S cluster assembly ATPase SufC,ordinary gene,173,139,1401,795,-0.5105059287254786
+BT_RS17250,Fe-S cluster assembly protein SufD,ordinary gene,333,152,2036,1090,0.3037010492597843
+BT_RS17260,heavy metal-binding domain-containing protein,ordinary gene,45,134,954,723,-2.3888441918324803
+BT_RS17280,DUF5723 family protein,ordinary gene,323,37,1195,615,2.2836267420220744
+BT_RS17380,hypothetical protein,ordinary gene,44,50,261,120,-1.007654521259949
+BT_RS17500,1-acyl-sn-glycerol-3-phosphate acyltransferase,ordinary gene,379,119,767,468,0.8419127979601656
+BT_RS17515,dUTP diphosphatase,ordinary gene,127,36,419,248,0.9793524085042886
+BT_RS17520,tetratricopeptide repeat protein,ordinary gene,134,98,1456,694,-0.3757659263743043
+BT_RS17525,DUF4292 domain-containing protein,ordinary gene,76,51,358,216,-0.2542891539651187
+BT_RS17935,peptide chain release factor 2,ordinary gene,506,134,3166,1473,1.0877796267699618
+BT_RS17940,porin,ordinary gene,62,1198,35,27,-5.086406378461598
+BT_RS17945,CYTH domain-containing protein,ordinary gene,230,2204,135,1263,-4.082789290660962
+BT_RS17955,helix-turn-helix domain-containing protein,ordinary gene,111,19,168,75,1.6903212115835045
+BT_RS17975,TonB-dependent receptor,ordinary gene,103,43,6398,2915,0.4253669921760449
+BT_RS17980,DUF5689 domain-containing protein,ordinary gene,275,147,1856,900,0.0761608948474021
+BT_RS18220,glycine--tRNA ligase,ordinary gene,291,58,5068,2362,1.4918108841425397
+BT_RS18355,cation:proton antiporter,ordinary gene,104,79,1415,702,-0.43070029267802473
+BT_RS18360,tRNA threonylcarbamoyladenosine dehydratase,ordinary gene,70,34,434,238,0.20585042614607246
+BT_RS18365,ABC transporter ATP-binding protein,ordinary gene,461,67,306,166,1.9481947711203913
+BT_RS18395,dihydropteroate synthase,ordinary gene,47,33,664,369,-0.3214100516013765
+BT_RS18400,diadenylate cyclase CdaA,ordinary gene,311,98,388,173,0.8358600640930735
+BT_RS18405,TldD/PmbA family protein,ordinary gene,115,55,1763,848,0.2321567055913995
+BT_RS18615,phosphate acetyltransferase,ordinary gene,141,32,1697,1047,1.2971139603288755
+BT_RS18625,glycosyltransferase,ordinary gene,62,23,513,238,0.5860189635098975
+BT_RS18630,RadC family protein,ordinary gene,176,1175,234,172,-3.560710919856393
+BT_RS18635,metal-sulfur cluster assembly factor,ordinary gene,160,43,297,152,1.0583095217990228
+BT_RS18710,PASTA domain-containing protein,ordinary gene,115,50,788,407,0.3683610891897105
+BT_RS18715,RluA family pseudouridine synthase,ordinary gene,109,63,885,478,-0.03907409664554457
+BT_RS18720,D-alanine--D-alanine ligase,ordinary gene,63,29,795,630,0.2808651679357725
+BT_RS18725,1-acyl-sn-glycerol-3-phosphate acyltransferase,ordinary gene,118,76,1425,5629,-0.19382106326894463
+BT_RS18730,NigD-like protein,ordinary gene,172,83,1100,654,0.22157178971692712
+BT_RS18735,rhodanese-like domain-containing protein,ordinary gene,65,30,631,320,0.277509194500012
+BT_RS18800,peptide chain release factor N(5)-glutamine methyltransferase,ordinary gene,220,199,1112,6478,-0.6807865601393771
+BT_RS18805,regulatory protein RecX,ordinary gene,56,23,682,642,0.4404136412629982
+BT_RS18810,orotate phosphoribosyltransferase,ordinary gene,128,99,3395,1954,-0.456176540824323
+BT_RS18815,SRPBCC family protein,ordinary gene,89,30,555,276,0.7279019702268179
+BT_RS18835,NAD(P)/FAD-dependent oxidoreductase,ordinary gene,59,24,1734,894,0.4549314497181831
+BT_RS18875,PCMD domain-containing protein,ordinary gene,140,160,12717,6459,-1.0171796363759291
+BT_RS19005,DUF4890 domain-containing protein,ordinary gene,187,198,2376,1578,-0.9074248812342666
+BT_RS19015,TetR/AcrR family transcriptional regulator,ordinary gene,1064,354,959,542,0.7611419477382256
+BT_RS19020,3-oxoacyl-[acyl-carrier-protein] reductase,ordinary gene,302,143,3091,1764,0.25070793601171687
+BT_RS19030,GH92 family glycosyl hydrolase,ordinary gene,87,8,389,163,2.5385718011074374
+BT_RS19170,peptidylprolyl isomerase,ordinary gene,166,85,2090,1501,0.13634938271081212
+BT_RS19175,M16 family metallopeptidase,ordinary gene,54,28,1682,1022,0.11011784113763247
+BT_RS19180,MATE family efflux transporter,ordinary gene,45,23,825,498,0.12802931904650688
+BT_RS19195,translocation/assembly module TamB domain-containing protein,ordinary gene,123,53,3607,2187,0.38172377570897875
+BT_RS19200,BamA/TamA family outer membrane protein,ordinary gene,128,84,1667,884,-0.22043135656285823
+BT_RS19210,ABC-F family ATP-binding cassette domain-containing protein,ordinary gene,108,28,1140,715,1.1034847488051853
+BT_RS19215,M13 family metallopeptidase,ordinary gene,42,40,3620,1989,-0.7556355362214752
+BT_RS19220,bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase,ordinary gene,165,56,5543,2430,0.7253319749174778
+BT_RS19225,rod shape-determining protein,ordinary gene,157,79,3279,1615,0.16114859362837122
+BT_RS19230,rod shape-determining protein MreC,ordinary gene,48,25,889,421,0.10231103074108006
+BT_RS19235,rod shape-determining protein MreD,ordinary gene,44,12,358,211,1.006700771717121
+BT_RS19350,YceD family protein,ordinary gene,4484,1827,2573,1488,0.469899264958866
+BT_RS19355,50S ribosomal protein L32,ordinary gene,453,283,4594,2183,-0.1474226538882586
+BT_RS19360,beta-ketoacyl-ACP synthase III,ordinary gene,56,63,6925,3022,-0.9936821938315302
+BT_RS19365,GTPase Era,ordinary gene,129,145,1740,984,-0.9932435246962821
+BT_RS19380,MlaE family ABC transporter permease,ordinary gene,85,39,627,408,0.28889529723424284
+BT_RS19395,trigger factor,ordinary gene,121,78,10375,4761,-0.19498471476039808
+BT_RS19400,ATP-dependent Clp endopeptidase proteolytic subunit ClpP,ordinary gene,237,117,1271,792,0.19009028717875834
+BT_RS19405,ATP-dependent Clp protease ATP-binding subunit ClpX,ordinary gene,404,79,3255,1412,1.5219364676710703
+BT_RS19415,IMP dehydrogenase,ordinary gene,84,60,8295,4129,-0.34316027046696224
+BT_RS19420,peptidylprolyl isomerase,ordinary gene,414,1782,722,377,-2.9296345393100522
+BT_RS19425,peptidylprolyl isomerase,ordinary gene,454,135,875,467,0.9208109733656835
+BT_RS19430,peptidylprolyl isomerase,ordinary gene,40,30,2890,1430,-0.4160638041528137
+BT_RS19435,OstA-like protein,ordinary gene,88,35,1306,608,0.4926819611037632
+BT_RS19440,hypothetical protein,ordinary gene,123,81,207,116,-0.2255373921209521
+BT_RS19450,OmpA family protein,ordinary gene,650,314,23701,13166,0.22331257036395422
+BT_RS19530,peroxide stress protein YaaA,ordinary gene,113,57,380,642,0.15588196687198766
+BT_RS19550,adenylosuccinate lyase,ordinary gene,1020,2378,3632,1856,-2.0459523124042875
+BT_RS19555,pseudouridine synthase,ordinary gene,503,272,10494,5265,0.06055907886794371
+BT_RS19570,50S ribosomal protein L13,ordinary gene,1519,594,6195,3054,0.5286714903020865
+BT_RS19575,30S ribosomal protein S9,ordinary gene,893,483,6107,3297,0.06077537009009722
+BT_RS19580,30S ribosomal protein S2,ordinary gene,273,242,12769,5002,-0.6516203837564856
+BT_RS19600,redox-sensing transcriptional repressor Rex,ordinary gene,83,51,552,333,-0.12797270418371826
+BT_RS19605,fumarylacetoacetate hydrolase family protein,ordinary gene,82,45,369,223,0.033351104572567396
+BT_RS19610,2-C-methyl-D-erythritol 2%2C4-cyclodiphosphate synthase,ordinary gene,42,30,297,181,-0.3465228708997366
+BT_RS19625,tRNA 2-thiouridine(34) synthase MnmA,ordinary gene,126,55,583,411,0.363401238869652
+BT_RS19630,S8 family peptidase,ordinary gene,70,41,1048,587,-0.06066454842268329
+BT_RS19635,exodeoxyribonuclease VII large subunit,ordinary gene,51,36,608,353,-0.32850050117135077
+BT_RS19640,exodeoxyribonuclease VII small subunit,ordinary gene,486,1869,80,48,-2.7673172305516096
+BT_RS19645,branched-chain amino acid aminotransferase,ordinary gene,234,101,1904,1053,0.3829317258556483
+BT_RS19655,tRNA (guanosine(46)-N7)-methyltransferase TrmB,ordinary gene,105,44,537,326,0.4201892882662351
+BT_RS19685,hypothetical protein,ordinary gene,849,4884,0,1,-3.3487015057705585
+BT_RS19690,porin family protein,ordinary gene,47,121,6131,3210,-2.180133364749385
+BT_RS19775,pyridoxine 5'-phosphate synthase,ordinary gene,118,50,1023,526,0.4053552966719122
+BT_RS19780,MotA/TolQ/ExbB proton channel family protein,ordinary gene,109,67,1181,542,-0.1272050069242095
+BT_RS19785,ExbD/TolR family protein,ordinary gene,97,34,528,275,0.6736293874968895
+BT_RS19790,TonB family protein,ordinary gene,434,124,1353,1205,0.9780339652717671
+BT_RS19795,DJ-1 family glyoxalase III,ordinary gene,171,91,1661,1009,0.08118845841421782
+BT_RS19800,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,ordinary gene,67,40,793,467,-0.08821087530834588
+BT_RS19810,nucleoside-diphosphate kinase,ordinary gene,237,113,1055,681,0.24005874645284322
+BT_RS19820,DUF1599 domain-containing protein,ordinary gene,138,51,608,390,0.6020651693914179
+BT_RS19825,BT_3928 family protein,ordinary gene,1787,466,1253,728,1.1128177862268034
+BT_RS19830,triose-phosphate isomerase,ordinary gene,223,88,5857,2703,0.5113490016257681
+BT_RS19835,SPOR domain-containing protein,ordinary gene,137,66,583,291,0.22282890343628023
+BT_RS19840,GTP cyclohydrolase I FolE,ordinary gene,44,15,497,276,0.6963606511049706
+BT_RS19895,L-threonylcarbamoyladenylate synthase,ordinary gene,179,65,415,265,0.6292405628110488
+BT_RS19900,chloride channel protein,ordinary gene,239,88,1162,775,0.6110998261786307
+BT_RS19905,methionyl-tRNA formyltransferase,ordinary gene,133,62,1359,880,0.269735177550915
+BT_RS19915,ComEC/Rec2 family competence protein,ordinary gene,104,1668,134,350,-4.822153308575989
+BT_RS19925,DUF4827 domain-containing protein,ordinary gene,555,270,1909,863,0.21298184808772463
+BT_RS19930,phosphoglucosamine mutase,ordinary gene,61,29,5826,3000,0.2346949865028466
+BT_RS19970,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,140,37,2835,1108,1.0804311602504932
+BT_RS19980,C2 family cysteine protease,ordinary gene,115,14,1694,640,2.168591576813933
+BT_RS19990,GH92 family glycosyl hydrolase,ordinary gene,112,12,1293,512,2.3447485319677606
+BT_RS19995,GH92 family glycosyl hydrolase,ordinary gene,96,16,1342,475,1.7228864484350748
+BT_RS20000,basic secretory family protein,ordinary gene,369,86,929,325,1.2696258570348742
+BT_RS20035,glutathione peroxidase,ordinary gene,203,115,1115,786,-0.008040526624362644
+BT_RS20055,helix-turn-helix domain-containing protein,ordinary gene,3634,1034,1606,828,0.9876467908379409
+BT_RS20165,M23 family metallopeptidase,ordinary gene,46,23,464,234,0.15939348995584193
+BT_RS20200,5'/3'-nucleotidase SurE,ordinary gene,94,35,955,483,0.5873188352418385
+BT_RS20210,NigD-like protein,ordinary gene,126,26,567,305,1.429896650656559
+BT_RS20240,hypothetical protein,ordinary gene,49,18,1439,631,0.5947267849761079
+BT_RS20245,DNA adenine methylase,ordinary gene,93,33,494,281,0.655628799955312
+BT_RS20410,lysylphosphatidylglycerol synthase transmembrane domain-containing protein,ordinary gene,149,53,454,765,0.6573582183224062
+BT_RS20430,DUF1573 domain-containing protein,ordinary gene,255,107,1504,658,0.42381016187360887
+BT_RS20435,methylmalonyl Co-A mutase-associated GTPase MeaB,ordinary gene,111,53,1640,930,0.23425644404460572
+BT_RS20455,DUF4435 domain-containing protein,ordinary gene,47,14,248,209,0.8866981437288237
+BT_RS20695,GSCFA domain-containing protein,ordinary gene,584,341,822,681,-0.04985902323298624
+BT_RS20700,bifunctional UDP-N-acetylmuramoyl-tripeptide:D-alanyl-D-alanine ligase/alanine racemase,ordinary gene,226,107,5693,3013,0.24999792098222284
+BT_RS20705,Sec-independent protein translocase subunit TatA/TatB,ordinary gene,349,131,730,368,0.5850531866085821
+BT_RS20710,twin-arginine translocase subunit TatC,ordinary gene,131,41,1815,920,0.8387030884708253
+BT_RS20715,DEAD/DEAH box helicase,ordinary gene,42,18,1021,471,0.3747611010341999
+BT_RS20820,TIGR01212 family radical SAM protein,ordinary gene,315,223,316,154,-0.3278112956753209
+BT_RS20825,FprA family A-type flavoprotein,ordinary gene,546,148,2497,1211,1.0545820953965868
+BT_RS20830,glucosamine-6-phosphate deaminase,ordinary gene,135,69,2674,1154,0.1380314991558122
+BT_RS21130,enoyl-ACP reductase FabI,ordinary gene,172,110,2763,1273,-0.18262647720045233
+BT_RS21135,GldB family lipoprotein,ordinary gene,75,34,1411,697,0.3047038130723577
+BT_RS21375,hybrid sensor histidine kinase/response regulator transcription factor,ordinary gene,286,405,250,197,-1.3263432449349204
+BT_RS21385,DMT family transporter,ordinary gene,161,391,190,94,-2.102654612071668
+BT_RS21480,DNA replication/repair protein RecF,ordinary gene,55,29,779,426,0.08659634751371272
+BT_RS21715,MarC family protein,ordinary gene,59,41,332,156,-0.3053981375135333
+BT_RS21725,glycogen debranching enzyme N-terminal domain-containing protein,ordinary gene,233,111,3400,1908,0.2412023703148051
+BT_RS21730,glycosyltransferase family 4 protein,ordinary gene,189,85,2151,1219,0.3230250538106416
+BT_RS21750,pantoate--beta-alanine ligase,ordinary gene,599,179,2096,17925,0.9145994401166203
+BT_RS21880,DNA translocase FtsK,ordinary gene,905,972,1566,883,-0.9281600783979383
+BT_RS21885,LolA-like putative outer membrane lipoprotein chaperone,ordinary gene,203,241,1047,577,-1.0721708640440784
+BT_RS21935,ribonuclease Z,ordinary gene,80,38,329,239,0.23895386794516335
+BT_RS21940,RNA polymerase sigma factor,ordinary gene,113,347,154,103,-2.439497149794507
+BT_RS21945,hypothetical protein,ordinary gene,102,48,306,158,0.25439078784376634
+BT_RS21965,hypothetical protein,ordinary gene,168,2150,160,120,-4.499028104237343
+BT_RS22030,type III pantothenate kinase,ordinary gene,238,119,858,1104,0.1718021785502108
+BT_RS22035,outer membrane protein transport protein,ordinary gene,842,160,2153,1074,1.5669269194723656
+BT_RS22040,hypothetical protein,ordinary gene,93,75,4694,1911,-0.5166867489119943
+BT_RS22045,LPS export ABC transporter periplasmic protein LptC,ordinary gene,61,22,451,220,0.6254849395350132
+BT_RS22060,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,ordinary gene,238,77,1763,8815,0.796544581256722
+BT_RS22065,DUF4837 family protein,ordinary gene,309,62,1736,826,1.4828348450776254
+BT_RS22070,4-hydroxythreonine-4-phosphate dehydrogenase PdxA,ordinary gene,171,49,2207,1342,0.9675316766186506
+BT_RS22075,sigma-54 interaction domain-containing protein,ordinary gene,120,58,1625,795,0.21734814717200474
+BT_RS22080,LptE family protein,ordinary gene,81,33,517,233,0.45746249429875313
+BT_RS22085,hypothetical protein,ordinary gene,1291,378,523,1524,0.9455059686577164
+BT_RS22090,preprotein translocase subunit SecG,ordinary gene,86,134,2668,1257,-1.4620106043944516
+BT_RS22125,peptide MFS transporter,ordinary gene,342,2067,328,257,-3.4188879056853
+BT_RS22130,hypoxanthine phosphoribosyltransferase,ordinary gene,1189,240,596,376,1.4810700031805404
+BT_RS22135,adenylate kinase,ordinary gene,479,242,2510,3040,0.15836959846908863
+BT_RS22140,GTPase ObgE,ordinary gene,61,68,6078,3306,-0.9806940470958389
+BT_RS22145,peptidoglycan editing factor PgeF,ordinary gene,41,9,363,179,1.301935448428787
+BT_RS22155,M23 family metallopeptidase,ordinary gene,154,37,206,72,1.2174678679339417
+BT_RS22375,Ig-like domain-containing protein,ordinary gene,105,79,256,161,-0.41696023605172244
+BT_RS22450,MTA/SAH nucleosidase,ordinary gene,45,12,278,148,1.0387619809494195
+BT_RS22460,6-pyruvoyl trahydropterin synthase family protein,ordinary gene,73,35,346,174,0.2247487558571302
+BT_RS22465,7-carboxy-7-deazaguanine synthase QueE,ordinary gene,162,51,384,1731,0.8326189112580463
+BT_RS22470,(Fe-S)-binding protein,ordinary gene,287,165,1848,1199,-0.028445730450032188
+BT_RS22475,lactate utilization protein B,ordinary gene,267,110,3363,1924,0.4503160524225254
+BT_RS22585,histone H1,ordinary gene,95,237,3199,2268,-2.139531344657114
+BT_RS22660,TIGR01777 family oxidoreductase,ordinary gene,322,163,1856,1326,0.15483205533798186
+BT_RS22665,GNAT family N-acetyltransferase,ordinary gene,286,176,854,421,-0.1263095139888276
+BT_RS22740,HEPN domain-containing protein,ordinary gene,57,27,395,192,0.23895386794516335
+BT_RS22780,DEAD/DEAH box helicase family protein,ordinary gene,99,25,1626,759,1.1390228090976011
+BT_RS22790,PDDEXK nuclease domain-containing protein,ordinary gene,46,16,562,246,0.6695882222750259
+BT_RS22835,helix-turn-helix transcriptional regulator,ordinary gene,45,24,67,33,0.06790832660893599
+BT_RS22850,ABC-three component system middle component 2,ordinary gene,56,14,121,68,1.1370214978130637
+BT_RS22860,helix-turn-helix domain-containing protein,ordinary gene,91,21,131,92,1.2642586141073922
+BT_RS22865,type I restriction endonuclease subunit R,ordinary gene,47,11,1565,718,1.2211171827993827
+BT_RS22875,DUF262 domain-containing protein,ordinary gene,91,31,873,348,0.7132434453095738
+BT_RS22880,type I restriction-modification system subunit M,ordinary gene,129,25,1082,490,1.5192064762405062
+BT_RS22885,RhuM family protein,ordinary gene,52,15,750,344,0.9348727378046954
+BT_RS23100,peptidase T,ordinary gene,69,20,1865,868,0.9362125986308717
+BT_RS23110,cation:proton antiporter,ordinary gene,120,836,719,483,-3.620508863282943
+BT_RS23140,transcription antitermination factor NusB,ordinary gene,551,1216,1830,1342,-1.9664799988215986
+BT_RS23145,preprotein translocase subunit YajC,ordinary gene,126,101,1010,364,-0.5075188119654183
+BT_RS23150,CdaR family protein,ordinary gene,43,15,704,341,0.6635707159873012
+BT_RS23155,dephospho-CoA kinase,ordinary gene,280,781,258,158,-2.3034215718654236
+BT_RS23220,DUF1810 domain-containing protein,ordinary gene,46,19,123,52,0.42858012277123103
+BT_RS23260,molecular chaperone DnaK,ordinary gene,54,341,35807,18462,-3.472733912987716
+BT_RS23415,RNA polymerase sigma factor,ordinary gene,69,27,183,126,0.5124048897242959
+BT_RS23420,hypothetical protein,ordinary gene,198,95,241,76,0.23038989963265705
+BT_RS23425,hypothetical protein,ordinary gene,135,40,1040,425,0.9171225689946949
+BT_RS23505,TrkH family potassium uptake protein,ordinary gene,129,53,859,544,0.450164831810855
+BT_RS23555,heparin lyase I family protein,ordinary gene,95,7,67,34,2.845361762952678
+BT_RS23560,PepSY-like domain-containing protein,ordinary gene,572,286,1799,1063,0.1735640847528492
+BT_RS23565,PepSY-like domain-containing protein,ordinary gene,90,110,2832,1760,-1.1132331417827783
+BT_RS23640,efflux RND transporter periplasmic adaptor subunit,ordinary gene,146,43,2676,1375,0.9266368890989676
+BT_RS23645,efflux RND transporter permease subunit,ordinary gene,190,68,6144,3212,0.6504386350582432
+BT_RS23650,TolC family protein,ordinary gene,66,35,2287,1128,0.08035884652195534
+BT_RS23670,DUF488 domain-containing protein,ordinary gene,117,78,844,521,-0.24328027180117953
+BT_RS23675,Cof-type HAD-IIB family hydrolase,ordinary gene,238,106,3506,2124,0.33795936630512124
+BT_RS23680,isochorismate synthase,ordinary gene,246,75,1740,1008,0.8818626275782805
+BT_RS23685,2-succinyl-5-enolpyruvyl-6-hydroxy-3-cyclohexene-1-carboxylic-acid synthase,ordinary gene,324,109,2714,1481,0.7421111389234131
+BT_RS23690,1%2C4-dihydroxy-2-naphthoyl-CoA synthase,ordinary gene,108,49,1433,856,0.30701814289031776
+BT_RS23695,o-succinylbenzoate synthase,ordinary gene,87,57,1073,729,-0.21945540858659848
+BT_RS23780,RNA polymerase sigma factor,ordinary gene,111,60,394,215,0.0568601931711581
+BT_RS23835,type II toxin-antitoxin system RelE/ParE family toxin,ordinary gene,72,38,200,859,0.08794607984548095
+BT_RS23950,helix-turn-helix domain-containing protein,ordinary gene,76,19,126,69,1.1468091543558512
+BT_RS23955,DNA cytosine methyltransferase,ordinary gene,51,8,1032,436,1.7738612164583267
+BT_RS23970,hypothetical protein,ordinary gene,63,32,193,90,0.14114040426915928
+BT_RS24805,ATP-binding cassette domain-containing protein,ordinary gene,42,64,304,168,-1.4270127887601047
+BT_RS00340,ABC transporter ATP-binding protein,ordinary gene,74,63,1748,1448,-0.5946926357845566
+BT_RS00345,hypothetical protein,ordinary gene,159,84,540,325,0.09135670800813303
+BT_RS00725,copper resistance protein NlpE,ordinary gene,147,107,3768,12078,-0.3687981748148088
+BT_RS00730,hemolysin family protein,ordinary gene,1880,637,772,766,0.735442589819534
+BT_RS00740,TonB-dependent receptor,ordinary gene,158,34,834,446,1.3746381038866862
+BT_RS00760,S41 family peptidase,ordinary gene,78,32,1858,785,0.4470764663886203
+BT_RS00775,DUF4251 domain-containing protein,ordinary gene,48,64,7184,4316,-1.2364908827106784
+BT_RS00780,Na+/H+ antiporter NhaC family protein,ordinary gene,1229,788,404,224,-0.18428739466898003
+BT_RS00795,MFS transporter,ordinary gene,142,370,299,890,-2.203688092728282
+BT_RS00800,penicillin-binding protein 1C,ordinary gene,54,793,386,234,-4.689078557532808
+BT_RS00825,nucleotidyltransferase family protein,ordinary gene,42,11,117,48,1.0606525106061369
+BT_RS00830,endonuclease/exonuclease/phosphatase family protein,ordinary gene,41,26,882,381,-0.17805749269082635
+BT_RS00855,iron-sulfur cluster assembly scaffold protein,ordinary gene,2138,825,13496,6037,0.5480826174885235
+BT_RS00905,uridine kinase,ordinary gene,136,39,397,226,0.9637999232681974
+BT_RS01010,NAD(+) synthase,ordinary gene,67,6,1268,631,2.5511994094351866
+BT_RS01080,thioredoxin,ordinary gene,103,34,122,62,0.759786031246604
+BT_RS01105,hypothetical protein,ordinary gene,98,24,978,448,1.1821655058666158
+BT_RS01110,hypothetical protein,ordinary gene,130,46,622,265,0.6635707159873012
+BT_RS01115,porin family protein,ordinary gene,1124,161,5449,2349,1.9745011216093398
+BT_RS01170,S46 family peptidase,ordinary gene,83,41,2452,1000,0.18348839165257552
+BT_RS01175,anaerobic sulfatase-maturation protein,ordinary gene,106,25,711,2244,1.2371078087797907
+BT_RS01225,RNA polymerase sigma factor,ordinary gene,60,11,157,85,1.5701248117430298
+BT_RS01235,dihydroorotase,ordinary gene,145,79,1425,1335,0.046815918149376474
+BT_RS01240,polyprenol monophosphomannose synthase,ordinary gene,129,45,847,464,0.6838371780133055
+BT_RS01265,hypothetical protein,ordinary gene,148,73,496,194,0.18947030648984917
+BT_RS01285,1-acyl-sn-glycerol-3-phosphate acyltransferase,ordinary gene,94,52,1149,491,0.02282043708039791
+BT_RS01290,hypothetical protein,ordinary gene,187,84,601,283,0.3246908796265067
+BT_RS01540,50S ribosomal protein L11 methyltransferase,ordinary gene,41,24,382,210,-0.06484688224283548
+BT_RS01570,nucleoside deaminase,ordinary gene,43,13,300,187,0.8628795242107077
+BT_RS01575,Gfo/Idh/MocA family protein,ordinary gene,158,53,822,413,0.7416955742637082
+BT_RS01585,DUF6108 family protein,ordinary gene,44,12,92,65,1.006700771717121
+BT_RS01610,2-oxoacid:acceptor oxidoreductase family protein,ordinary gene,47,33,1834,922,-0.3214100516013765
+BT_RS01615,thiamine pyrophosphate-dependent enzyme,ordinary gene,233,87,1848,919,0.5908911584027812
+BT_RS24310,hypothetical protein,ordinary gene,255,105,341,202,0.45090382275588414
+BT_RS01620,3-methyl-2-oxobutanoate dehydrogenase subunit VorB,ordinary gene,236,83,2633,1210,0.6768156113907908
+BT_RS01625,4Fe-4S dicluster domain-containing protein,ordinary gene,286,162,468,204,-0.007081048633464116
+BT_RS01630,tetratricopeptide repeat protein,ordinary gene,507,149,131,83,0.9380858683998816
+BT_RS01695,transketolase family protein,ordinary gene,396,115,7316,3763,0.9542515448133688
+BT_RS01810,sugar MFS transporter,ordinary gene,394,164,2713,1498,0.43676124680366485
+BT_RS01815,aldose epimerase family protein,ordinary gene,218,84,1366,664,0.5454335637438621
+BT_RS01980,hypothetical protein,ordinary gene,80,50,337,181,-0.15247107411172986
+BT_RS01985,phage holin family protein,ordinary gene,174,100,3466,1295,-0.029144934443828516
+BT_RS01990,YtxH domain-containing protein,ordinary gene,3868,1178,4261,2615,0.8896460457856508
+BT_RS02090,phenylacetate--CoA ligase,ordinary gene,69,24,1092,485,0.679054759133747
+BT_RS02095,indolepyruvate oxidoreductase subunit beta,ordinary gene,53,32,613,266,-0.10607729610185972
+BT_RS02100,thiamine pyrophosphate-dependent enzyme,ordinary gene,87,38,1531,749,0.3592481016628754
+BT_RS02120,ROK family transcriptional regulator,ordinary gene,41,17,576,248,0.4205799449274063
+BT_RS02395,LacI family DNA-binding transcriptional regulator,ordinary gene,63,58,280,168,-0.706856502285791
+BT_RS02410,hypothetical protein,ordinary gene,212,91,366,157,0.39044272326646967
+BT_RS02520,hypothetical protein,ordinary gene,201,1402,17,14,-3.6243254964427396
+BT_RS02540,DUF2023 family protein,ordinary gene,49,17,34,14,0.6748971336600912
+BT_RS02550,phosphoribosylaminoimidazolecarboxamide formyltransferase,ordinary gene,69,31,1178,516,0.31648467974903893
+BT_RS02650,RNA degradosome polyphosphate kinase,ordinary gene,60,34,282,174,-0.014837688978126587
+BT_RS02675,hypothetical protein,ordinary gene,188,63,122,60,0.7445595570219464
+BT_RS02770,Hsp20/alpha crystallin family protein,ordinary gene,236,378,15758,8453,-1.5036295861208886
+BT_RS02795,excinuclease ABC subunit UvrB,ordinary gene,47,37,1479,879,-0.4841395516394853
+BT_RS02830,muramidase family protein,ordinary gene,42,22,854,404,0.09236137033347491
+BT_RS02885,multidrug efflux MATE transporter BexA,ordinary gene,109,67,197,119,-0.1272050069242095
+BT_RS02895,CTP synthase,ordinary gene,100,25,3681,1615,1.153449879732881
+BT_RS03180,23S rRNA (uracil(1939)-C(5))-methyltransferase RlmD,ordinary gene,83,62,1251,677,-0.4072564616625868
+BT_RS03240,superoxide dismutase,ordinary gene,193,160,7589,4067,-0.5554162004524449
+BT_RS03245,RHS repeat protein,ordinary gene,57,30,2010,1184,0.08957624390693683
+BT_RS03425,potassium/proton antiporter,ordinary gene,235,86,1633,954,0.6197785525015066
+BT_RS03460,metallophosphoesterase family protein,ordinary gene,44,7,191,77,1.7436663658833274
+BT_RS03680,aspartate-alanine antiporter,ordinary gene,163,49,1548,1018,0.8986137359439209
+BT_RS03690,serine hydroxymethyltransferase,ordinary gene,179,46,5074,2213,1.123504753240468
+BT_RS03710,aspartate carbamoyltransferase,ordinary gene,88,48,1032,512,0.04251623842131763
+BT_RS03870,alpha-amylase family protein,ordinary gene,47,21,883,418,0.3184143841542976
+BT_RS03890,hypothetical protein,ordinary gene,42,20,182,100,0.22666246204506613
+BT_RS03940,ADP-forming succinate--CoA ligase subunit beta,ordinary gene,55,29,562,416,0.08659634751371272
+BT_RS03945,ACP S-malonyltransferase,ordinary gene,69,42,3291,1441,-0.1156263328887464
+BT_RS03950,bifunctional hydroxymethylpyrimidine kinase/phosphomethylpyrimidine kinase,ordinary gene,516,4945,159,85,-4.084452603001036
+BT_RS04025,DUF2776 domain-containing protein,ordinary gene,102,21,820,596,1.4280388753287958
+BT_RS04080,DoxX family protein,ordinary gene,64,17,508,255,1.0567677690037356
+BT_RS04145,SPOR domain-containing protein,ordinary gene,83,27,1193,3845,0.7771681094748404
+BT_RS04170,phosphoserine phosphatase SerB,ordinary gene,135,142,901,538,-0.8978455371727846
+BT_RS04185,tRNA guanosine(34) transglycosylase Tgt,ordinary gene,69,31,1658,763,0.31648467974903893
+BT_RS04190,endopeptidase La,ordinary gene,164,61,5418,2578,0.5942527989214496
+BT_RS04240,hypothetical protein,ordinary gene,51,18,114,69,0.6518706920797165
+BT_RS04390,agmatine deiminase family protein,ordinary gene,71,26,823,337,0.6067744127406383
+BT_RS04510,molecular chaperone HtpG,ordinary gene,174,42,14946,6237,1.2125158205973983
+BT_RS04530,universal stress protein,ordinary gene,71,31,857,424,0.3574149438039208
+BT_RS04545,BatD family protein,ordinary gene,85,27,2407,824,0.8113163318866861
+BT_RS04550,tetratricopeptide repeat protein,ordinary gene,108,34,1180,488,0.8278503061917583
+BT_RS04555,VWA domain-containing protein,ordinary gene,247,81,1792,784,0.7773800912613422
+BT_RS04560,vWA domain-containing protein,ordinary gene,192,77,1706,787,0.4874137608334741
+BT_RS04565,BatD family protein,ordinary gene,145,38,2095,823,1.0929123327388302
+BT_RS04570,DUF58 domain-containing protein,ordinary gene,107,41,2559,1049,0.5479769487679833
+BT_RS04575,AAA family ATPase,ordinary gene,197,65,3487,1456,0.7671093720524628
+BT_RS04585,HU family DNA-binding protein,ordinary gene,71,21,166,68,0.9084301126017394
+BT_RS04590,30S ribosomal protein S12 methylthiotransferase RimO,ordinary gene,73,27,1458,634,0.5931361618371528
+BT_RS04595,signal recognition particle-docking protein FtsY,ordinary gene,128,62,1149,677,0.2146637950572389
+BT_RS04605,50S ribosomal protein L33,ordinary gene,914,233,3610,1177,1.1443841505645025
+BT_RS04610,50S ribosomal protein L28,ordinary gene,2073,815,3993,1915,0.5211347957195253
+BT_RS04905,threonine/serine exporter family protein,ordinary gene,93,46,295,164,0.1825591793050531
+BT_RS04910,threonine/serine ThrE exporter family protein,ordinary gene,177,63,489,219,0.6578140581453263
+BT_RS04975,magnesium-translocating P-type ATPase,ordinary gene,59,40,5924,2695,-0.2702087090512332
+BT_RS05065,nitroreductase family protein,ordinary gene,77,56,662,397,-0.3692310266155024
+BT_RS05080,quinone-dependent dihydroorotate dehydrogenase,ordinary gene,47,37,295,942,-0.4841395516394853
+BT_RS05190,GH92 family glycosyl hydrolase,ordinary gene,1324,419,1668,6437,0.8335286584552468
+BT_RS05195,1%2C4-beta-mannosyl-N-acetylglucosamine phosphorylase,ordinary gene,202,82,720,338,0.47027941405161927
+BT_RS05200,MFS transporter,ordinary gene,133,178,97,57,-1.2442608018160979
+BT_RS05230,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,43,14,1431,596,0.759786031246604
+BT_RS05325,UDP-glucuronic acid decarboxylase family protein,ordinary gene,154,62,787,460,0.4805022737677353
+BT_RS05375,DUF3440 domain-containing protein,ordinary gene,266,109,1777,917,0.4580281936834502
+BT_RS05380,hypothetical protein,ordinary gene,161,55,578,387,0.7157980188692669
+BT_RS05440,recombination mediator RecR,ordinary gene,60,15,257,111,1.1394904574131672
+BT_RS05490,heavy metal translocating P-type ATPase,ordinary gene,492,124,3691,2355,1.1588015128011055
+BT_RS05495,heavy-metal-associated domain-containing protein,ordinary gene,318,3018,5,2,-4.0696429930309765
+BT_RS05535,methylglyoxal synthase,ordinary gene,49,17,749,344,0.6748971336600912
+BT_RS05540,arginase family protein,ordinary gene,108,38,1159,519,0.6695882222750259
+BT_RS05545,alpha-glucan family phosphorylase,ordinary gene,186,76,3991,2168,0.46046750808803394
+BT_RS05550,cation:proton antiporter,ordinary gene,138,48,3360,1667,0.6886528543875086
+BT_RS05555,6-phosphofructokinase,ordinary gene,259,99,2083,1197,0.5577896383396798
+BT_RS24980,RNA polymerase sigma factor,ordinary gene,224,84,63,32,0.5845157289844105
+BT_RS05560,RNA polymerase sigma factor,ordinary gene,123,56,1142,513,0.3030117996949379
+BT_RS05565,Hsp20/alpha crystallin family protein,ordinary gene,251,158,3754,1717,-0.1591009098084324
+BT_RS05570,2%2C3-diphosphoglycerate-dependent phosphoglycerate mutase,ordinary gene,320,127,4057,1921,0.5046506402853309
+BT_RS05575,class I fructose-bisphosphate aldolase,ordinary gene,721,317,6112,3271,0.35906633335711785
+BT_RS05580,ferritin,ordinary gene,402,208,2825,1441,0.12376493008276368
+BT_RS05585,MarC family protein,ordinary gene,907,184,703,278,1.473100357348165
+BT_RS24890,hypothetical protein,ordinary gene,230,284,11,4,-1.128838371351796
+BT_RS05810,IMPACT family protein,ordinary gene,77,26,349,3168,0.7230274812364863
+BT_RS05820,NAD(P)-dependent oxidoreductase,ordinary gene,108,89,3990,2132,-0.5474410142943291
+BT_RS05825,3-phosphoserine/phosphohydroxythreonine transaminase,ordinary gene,372,115,5308,2547,0.8641711044589142
+BT_RS05830,DEAD/DEAH box helicase,ordinary gene,170,37,1087,2880,1.3596327690537395
+BT_RS05835,NADH:ubiquinone reductase (Na(+)-transporting) subunit F,ordinary gene,45,172,7506,3559,-2.7478343809413874
+BT_RS05840,NADH:ubiquinone reductase (Na(+)-transporting) subunit E,ordinary gene,342,129,3743,1594,0.577975420686783
+BT_RS05845,NADH:ubiquinone reductase (Na(+)-transporting) subunit D,ordinary gene,216,85,3893,1674,0.5151942303662749
+BT_RS05850,Na(+)-translocating NADH-quinone reductase subunit C,ordinary gene,635,294,3479,1540,0.28444802169994626
+BT_RS05855,NADH:ubiquinone reductase (Na(+)-transporting) subunit B,ordinary gene,350,139,6895,2889,0.5039728527068834
+BT_RS05860,Na(+)-translocating NADH-quinone reductase subunit A,ordinary gene,373,94,8891,4408,1.1575455390936125
+BT_RS06025,GDSL-type esterase/lipase family protein,ordinary gene,101,43,290,151,0.3972159518618959
+BT_RS06050,RNA polymerase sigma factor,ordinary gene,945,156,2022,1296,1.7697383315425912
+BT_RS06070,trimeric intracellular cation channel family protein,ordinary gene,43,24,270,214,0.003057182258967962
+BT_RS06110,cytochrome ubiquinol oxidase subunit I,ordinary gene,41,16,2345,1615,0.5054688425139192
+BT_RS06115,DUF4492 domain-containing protein,ordinary gene,401,322,166,133,-0.5090756422678541
+BT_RS06160,6-phosphogluconolactonase,ordinary gene,959,347,3419,1824,0.6400933591099581
+BT_RS06165,glucose-6-phosphate dehydrogenase,ordinary gene,719,262,8880,5937,0.6295007947122608
+BT_RS06170,hypothetical protein,ordinary gene,465,513,1014,1116,-0.9667595782339534
+BT_RS06175,decarboxylating NADP(+)-dependent phosphogluconate dehydrogenase,ordinary gene,222,276,6939,4288,-1.138650613855499
+BT_RS06205,fructose-1%2C6-bisphosphatase,ordinary gene,282,76,3264,1787,1.0595427451353463
+BT_RS06215,hypothetical protein,ordinary gene,87,83,265,167,-0.7576696501162756
+BT_RS06250,helix-turn-helix domain-containing protein,ordinary gene,47,11,519,248,1.2211171827993827
+BT_RS06280,ABC-F family ATP-binding cassette domain-containing protein,ordinary gene,60,64,2857,1188,-0.9175404876232117
+BT_RS06345,DUF2089 family protein,ordinary gene,64,21,53,21,0.759786031246604
+BT_RS06505,ABC transporter permease,ordinary gene,43,13,343,154,0.8628795242107077
+BT_RS06510,ABC transporter permease,ordinary gene,45,14,361,169,0.8246371755965719
+BT_RS06515,polyamine ABC transporter ATP-binding protein,ordinary gene,59,26,1262,629,0.3417208392701923
+BT_RS06530,glycogen/starch synthase,ordinary gene,363,79,2718,3965,1.367752129160687
+BT_RS06540,V-type ATP synthase subunit I,ordinary gene,213,71,2283,911,0.7530444533675488
+BT_RS06545,V-type ATP synthase subunit D,ordinary gene,68,24,824,483,0.6581457693707665
+BT_RS06550,V-type ATP synthase subunit B,ordinary gene,62,26,1672,848,0.412687360624336
+BT_RS06555,V-type ATP synthase subunit A,ordinary gene,100,21,2464,1204,1.3996104670022786
+BT_RS06560,DUF2764 domain-containing protein,ordinary gene,129,39,1027,534,0.8878510700348988
+BT_RS06565,hypothetical protein,ordinary gene,50,39,724,329,-0.4707457348998603
+BT_RS06635,sigma-70 family RNA polymerase sigma factor,ordinary gene,111,205,8303,5502,-1.7072711532359304
+BT_RS06640,trypsin-like peptidase domain-containing protein,ordinary gene,482,239,12907,6284,0.1853268169447102
+BT_RS06645,dipeptide epimerase,ordinary gene,44,12,811,1026,1.006700771717121
+BT_RS06670,riboflavin synthase,ordinary gene,105,37,843,554,0.6671040287367522
+BT_RS06695,phosphate ABC transporter permease PstA,ordinary gene,52,25,92,677,0.21664370622007484
+BT_RS06725,DUF3078 domain-containing protein,ordinary gene,43,31,2273,1240,-0.3595128971257403
+BT_RS06730,thiol peroxidase,ordinary gene,263,136,3857,1990,0.12372554124281
+BT_RS06775,dTDP-4-dehydrorhamnose 3%2C5-epimerase,ordinary gene,54,18,609,275,0.7335544896734245
+BT_RS06780,MraY family glycosyltransferase,ordinary gene,69,32,1331,637,0.27139679022050067
+BT_RS06785,glycosyltransferase family 2 protein,ordinary gene,82,27,1052,443,0.759786031246604
+BT_RS06790,UDP-glucose dehydrogenase family protein,ordinary gene,64,17,1981,818,1.0567677690037356
+BT_RS06795,NAD-dependent epimerase,ordinary gene,229,94,1184,500,0.4549314497181831
+BT_RS24985,EpsG family protein,ordinary gene,126,61,856,491,0.21530259988051836
+BT_RS06805,glycosyltransferase family 4 protein,ordinary gene,69,26,1249,470,0.5658441486857563
+BT_RS06810,ATP-grasp fold amidoligase family protein,ordinary gene,83,30,968,325,0.627790485436614
+BT_RS06820,glycosyltransferase family 2 protein,ordinary gene,98,37,850,305,0.5680566594859432
+BT_RS06825,NAD-dependent epimerase/dehydratase family protein,ordinary gene,98,35,1069,360,0.6471282304771421
+BT_RS06830,dTDP-4-dehydrorhamnose 3%2C5-epimerase,ordinary gene,115,33,789,300,0.960483381483733
+BT_RS06835,CDP-glucose 4%2C6-dehydratase,ordinary gene,176,75,2591,1223,0.3999431644715493
+BT_RS06840,glucose-1-phosphate cytidylyltransferase,ordinary gene,252,36,1013,421,1.9651385492845876
+BT_RS06845,glycosyltransferase,ordinary gene,129,28,1529,494,1.35874180404726
+BT_RS06850,glycosyltransferase family 2 protein,ordinary gene,84,37,850,370,0.3468842763117514
+BT_RS06855,lipopolysaccharide biosynthesis protein,ordinary gene,105,40,1218,548,0.5560727163480084
+BT_RS06860,chain-length determining protein,ordinary gene,47,20,1200,442,0.3871271342383119
+BT_RS06865,SLBB domain-containing protein,ordinary gene,68,14,3538,1512,1.4148746183584027
+BT_RS06870,UpxZ family transcription anti-terminator antagonist,ordinary gene,129,49,4905,1942,0.5622751981323922
+BT_RS06875,UpxY family transcription antiterminator,ordinary gene,457,120,1447,752,1.099562127466891
+BT_RS06880,serine protease,ordinary gene,59,17,2033,1071,0.940358276888425
+BT_RS06885,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,ordinary gene,166,44,666,330,1.0784684666303124
+BT_RS06890,DNA repair protein RecN,ordinary gene,103,35,1820,1006,0.7185633685200912
+BT_RS06895,bifunctional phosphopantothenoylcysteine decarboxylase/phosphopantothenate--cysteine ligase CoaBC,ordinary gene,117,50,1777,849,0.3931289943386528
+BT_RS06900,3'-5' exonuclease,ordinary gene,128,35,1181,480,1.030700960214644
+BT_RS06905,DNA polymerase III subunit beta,ordinary gene,83,56,2612,1191,-0.2616511394156875
+BT_RS06920,MBL fold metallo-hydrolase,ordinary gene,48,30,661,1914,-0.15600096485031076
+BT_RS06925,UDP-N-acetylmuramate dehydrogenase,ordinary gene,117,59,1269,1015,0.15652271378250424
+BT_RS06930,DUF4348 domain-containing protein,ordinary gene,237,51,1240,637,1.38010670656054
+BT_RS06935,NAD-dependent epimerase/dehydratase family protein,ordinary gene,121,39,1746,1084,0.7958552859541258
+BT_RS06955,diaminopimelate decarboxylase,ordinary gene,50,12,1151,584,1.189178823502518
+BT_RS06960,aspartate kinase,ordinary gene,47,16,3196,1522,0.7002850194979423
+BT_RS06965,cell division ATP-binding protein FtsE,ordinary gene,455,131,1108,521,0.9672117850351964
+BT_RS06970,bifunctional phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP diphosphatase HisIE,ordinary gene,215,80,1154,545,0.595450711499929
+BT_RS06975,imidazole glycerol phosphate synthase subunit HisF,ordinary gene,117,192,494,529,-1.5373741584918161
+BT_RS06980,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide isomerase,ordinary gene,48,19,478,282,0.48933415385032736
+BT_RS06990,formyltetrahydrofolate deformylase,ordinary gene,188,97,815,405,0.12591393004450158
+BT_RS07010,aldo/keto reductase,ordinary gene,198,144,1354,958,-0.3671069548322732
+BT_RS07025,Crp/Fnr family transcriptional regulator,ordinary gene,51,6,70,38,2.160884339567574
+BT_RS07050,OmpA family protein,ordinary gene,41,193,12630,6905,-3.0463267942720376
+BT_RS07180,ammonia-forming cytochrome c nitrite reductase,ordinary gene,59,36,467,302,-0.12018326504662567
+BT_RS07185,cytochrome c nitrite reductase small subunit,ordinary gene,45,13,121,87,0.9277306685606755
+BT_RS07190,DUF4625 domain-containing protein,ordinary gene,55,21,302,215,0.542974642173456
+BT_RS07195,TonB-dependent receptor,ordinary gene,71,37,1352,793,0.10587617680795663
+BT_RS07200,hypothetical protein,ordinary gene,54,51,390,154,-0.7434926718808441
+BT_RS07265,LacI family DNA-binding transcriptional regulator,ordinary gene,120,45,101,67,0.5799182265567131
+BT_RS07275,GlsB/YeaQ/YmgE family stress response membrane protein,ordinary gene,2843,918,905,795,0.8051397083663302
+BT_RS07290,RagB/SusD family nutrient uptake outer membrane protein,ordinary gene,2831,387,2641,1475,2.0441218448514293
+BT_RS07295,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,147,51,5122,3305,0.6928941475914332
+BT_RS07340,acetyl-CoA carboxylase biotin carboxylase subunit,ordinary gene,65,44,1165,819,-0.26748689890349964
+BT_RS07345,acyl-CoA carboxylase subunit beta,ordinary gene,53,32,1097,753,-0.10607729610185972
+BT_RS07465,RimK family protein,ordinary gene,44,8,826,489,1.5630941202415063
+BT_RS07490,ABC-F family ATP-binding cassette domain-containing protein,ordinary gene,43,18,1223,669,0.4083136607452264
+BT_RS07495,DUF3805 domain-containing protein,ordinary gene,64,31,884,447,0.20877086244878543
+BT_RS07500,hypothetical protein,ordinary gene,137,412,1024,677,-2.4101389701957086
+BT_RS07695,phosphatase PAP2 family protein,ordinary gene,77,33,556,309,0.3848587453419128
+BT_RS07700,CDP-alcohol phosphatidyltransferase family protein,ordinary gene,49,10,392,232,1.4118627278262972
+BT_RS07705,GtrA family protein,ordinary gene,42,13,341,146,0.8293269644996812
+BT_RS07710,phosphatidylglycerophosphatase A family protein,ordinary gene,51,33,577,333,-0.20476513274910624
+BT_RS07715,inositol-3-phosphate synthase,ordinary gene,101,39,8444,4202,0.5363786995335212
+BT_RS07720,DUF5686 and carboxypeptidase-like regulatory domain-containing protein,ordinary gene,62,20,923,404,0.7830558105694513
+BT_RS07770,NAD(P)/FAD-dependent oxidoreductase,ordinary gene,264,86,3049,1853,0.7873192150027492
+BT_RS07775,glucosaminidase domain-containing protein,ordinary gene,477,2574,554,356,-3.255896101348898
+BT_RS07830,C69 family dipeptidase,ordinary gene,55,20,1068,1104,0.6116873922574703
+BT_RS07835,M23 family metallopeptidase,ordinary gene,106,26,520,293,1.181612696188087
+BT_RS07865,DUF4858 domain-containing protein,ordinary gene,112,2778,280,237,-5.451485803208004
+BT_RS07885,RNA polymerase sigma factor,ordinary gene,94,70,241,250,-0.40248539765227287
+BT_RS07895,DUF4783 domain-containing protein,ordinary gene,284,167,693,263,-0.060908912513104894
+BT_RS07905,HD domain-containing protein,ordinary gene,58,19,890,425,0.759786031246604
+BT_RS07910,preQ(1) synthase,ordinary gene,172,91,596,247,0.08957624390693683
+BT_RS07920,7-cyano-7-deazaguanine synthase QueC,ordinary gene,320,80,728,633,1.168087199029572
+BT_RS07925,queuosine precursor transporter,ordinary gene,114,55,698,361,0.21961145227228573
+BT_RS07935,hypothetical protein,ordinary gene,60,23,210,144,0.5390979161224049
+BT_RS08000,hypothetical protein,ordinary gene,70,42,156,116,-0.09501605321346025
+BT_RS08070,hypothetical protein,ordinary gene,99,1629,108,50,-4.858765485669467
+BT_RS08075,ferrous iron transport protein B,ordinary gene,88,36,2599,8182,0.45260452172842813
+BT_RS08185,hypothetical protein,ordinary gene,586,200,590,367,0.7233524020990362
+BT_RS08285,RapZ C-terminal domain-containing protein,ordinary gene,59,43,982,521,-0.3733022020153369
+BT_RS08310,DUF4248 domain-containing protein,ordinary gene,40,14,33,26,0.6566925382825004
+BT_RS08330,ATP-binding protein,ordinary gene,41,19,1109,489,0.26446074301012434
+BT_RS08410,class I fructose-bisphosphate aldolase,ordinary gene,295,151,7169,4195,0.13866386723002927
+BT_RS08415,2%2C3-diphosphoglycerate-dependent phosphoglycerate mutase,ordinary gene,325,189,3132,1932,-0.04471677448000835
+BT_RS08430,type I pullulanase,ordinary gene,62,31,1694,859,0.1633278916876185
+BT_RS08435,crossover junction endodeoxyribonuclease RuvC,ordinary gene,166,53,640,317,0.8127349111955631
+BT_RS08440,DUF4286 family protein,ordinary gene,93,31,373,199,0.7444380669131682
+BT_RS08505,KdsC family phosphatase,ordinary gene,70,23,408,208,0.759786031246604
+BT_RS08510,Rossmann-like and DUF2520 domain-containing protein,ordinary gene,86,29,527,259,0.7268087088003313
+BT_RS08515,hypothetical protein,ordinary gene,110,49,226,174,0.33336946983726984
+BT_RS08520,nitroreductase family protein,ordinary gene,50,22,690,385,0.34118191694756805
+BT_RS08530,beta-class carbonic anhydrase,ordinary gene,129,60,450,277,0.2727685809374073
+BT_RS08610,pyruvate carboxylase subunit B,ordinary gene,46,29,1224,666,-0.16866070772836197
+BT_RS08615,OadG family protein,ordinary gene,76,18,169,103,1.2227580075891498
+BT_RS08760,RNA polymerase sigma factor,ordinary gene,69,23,472,207,0.739175751571318
+BT_RS08765,peptide chain release factor 3,ordinary gene,76,28,1657,761,0.5993213590533579
+BT_RS08770,dTDP-4-dehydrorhamnose reductase,ordinary gene,98,30,593,274,0.8661380124189377
+BT_RS08775,DUF4924 family protein,ordinary gene,97,35,536,217,0.6324067247703764
+BT_RS08780,LysE family translocator,ordinary gene,143,42,682,3371,0.930339521063434
+BT_RS08805,glycoside hydrolase family 10 protein,ordinary gene,157,44,1861,863,0.998298117946329
+BT_RS08825,hypothetical protein,ordinary gene,118,40,214,169,0.7237167765390823
+BT_RS08830,carbon starvation CstA family protein,ordinary gene,141,89,787,1522,-0.16433400390692615
+BT_RS08845,hypothetical protein,ordinary gene,56,18,390,264,0.7855491273116858
+BT_RS08910,sugar MFS transporter,ordinary gene,254,349,1249,640,-1.2828032687742932
+BT_RS08915,DUF4980 domain-containing protein,ordinary gene,48,15,1972,988,0.8205400623257003
+BT_RS08920,glycoside hydrolase domain-containing protein,ordinary gene,161,36,2034,729,1.3203893263393558
+BT_RS08925,DUF4960 domain-containing protein,ordinary gene,168,35,1333,646,1.4216811922026245
+BT_RS08930,RagB/SusD family nutrient uptake outer membrane protein,ordinary gene,60,6,1583,616,2.3932470496589504
+BT_RS08935,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,63,14,3021,1353,1.3055272221700416
+BT_RS08945,DUF4980 domain-containing protein,ordinary gene,417,161,984,396,0.5450655631929378
+BT_RS09010,glycoside hydrolase family 3 C-terminal domain-containing protein,ordinary gene,45,22,30,23,0.19076507439446952
+BT_RS09035,cation:proton antiporter,ordinary gene,63,41,1271,882,-0.21153121404931108
+BT_RS09180,DnaJ C-terminal domain-containing protein,ordinary gene,368,225,3983,2326,-0.11663928363486352
+BT_RS09195,threonine aldolase family protein,ordinary gene,48,36,596,307,-0.41508818616744175
+BT_RS09200,hypothetical protein,ordinary gene,119,495,39,29,-2.8770509086802916
+BT_RS09260,ATP-binding protein,ordinary gene,41,14,788,372,0.6918819667448007
+BT_RS09270,co-chaperone GroES,ordinary gene,1886,988,4091,2372,0.10722275960634944
+BT_RS09290,hypothetical protein,ordinary gene,134,84,247,189,-0.1545935432001123
+BT_RS09325,histidine--tRNA ligase,ordinary gene,46,27,2298,1149,-0.06737737189118033
+BT_RS09330,zinc metallopeptidase,ordinary gene,93,133,2751,1708,-1.3389779412744693
+BT_RS09345,Fur family transcriptional regulator,ordinary gene,351,123,452,252,0.6838371780133055
+BT_RS09360,helix-turn-helix domain-containing protein,ordinary gene,253,257,5377,3384,-0.8477631545417924
+BT_RS09375,tetratricopeptide repeat protein,ordinary gene,80,31,597,316,0.5284604851401483
+BT_RS09380,cysteine synthase A,ordinary gene,89,35,1014,717,0.5088921882850224
+BT_RS09410,alpha-isopropylmalate synthase regulatory domain-containing protein,ordinary gene,54,59,1673,918,-0.9518099080055694
+BT_RS09415,3-isopropylmalate dehydratase small subunit,ordinary gene,137,69,625,378,0.15917026621396232
+BT_RS09420,3-isopropylmalate dehydratase large subunit,ordinary gene,60,56,1800,1022,-0.7264921946151451
+BT_RS09425,2-isopropylmalate synthase,ordinary gene,61,44,1667,1282,-0.35839539510170987
+BT_RS09645,MATE family efflux transporter,ordinary gene,58,846,7,22,-4.68017800778679
+BT_RS09705,thioredoxin family protein,ordinary gene,81,79,338,197,-0.7893312705278299
+BT_RS09735,N-acetylmuramoyl-L-alanine amidase,ordinary gene,312,122,330,188,0.5258979710723267
+BT_RS09890,ABC transporter ATP-binding protein,ordinary gene,41,13,504,202,0.794975459708904
+BT_RS09895,FecCD family ABC transporter permease,ordinary gene,75,35,1139,624,0.2634811503458446
+BT_RS09900,ABC transporter substrate-binding protein,ordinary gene,217,70,2407,1192,0.8001437688627451
+BT_RS09905,TonB-dependent receptor plug domain-containing protein,ordinary gene,166,94,4779,2432,-0.008040526624362644
+BT_RS09910,YncE family protein,ordinary gene,233,96,2519,1158,0.4496452329670294
+BT_RS09915,lipoprotein,ordinary gene,252,96,12163,5161,0.5625060708965246
+BT_RS09920,PKD-like domain-containing protein,ordinary gene,309,89,11584,5563,0.9648033524754562
+BT_RS09925,DUF4465 domain-containing protein,ordinary gene,319,165,13068,6307,0.1238082446652246
+BT_RS10005,CCA tRNA nucleotidyltransferase,ordinary gene,68,15,1666,776,1.3186593030990994
+BT_RS24360,hypothetical protein,ordinary gene,45,32,70,45,-0.3397496423043104
+BT_RS10015,DUF3843 family protein,ordinary gene,47,29,879,658,-0.1379639105054456
+BT_RS10020,Holliday junction branch migration protein RuvA,ordinary gene,113,57,342,246,0.15588196687198766
+BT_RS10140,1-deoxy-D-xylulose-5-phosphate reductoisomerase,ordinary gene,73,19,1034,632,1.0890936564995641
+BT_RS10145,M23 family metallopeptidase,ordinary gene,114,64,536,348,0.0028000631991378414
+BT_RS10150,ribosome maturation factor RimM,ordinary gene,40,19,434,250,0.2292713145478243
+BT_RS10155,UDP-N-acetylglucosamine 1-carboxyvinyltransferase,ordinary gene,140,55,1283,680,0.5148339843962679
+BT_RS10160,DUF4290 domain-containing protein,ordinary gene,150,57,1148,598,0.5629531563407748
+BT_RS10165,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex dimerization subunit type 1 TsaB,ordinary gene,92,49,889,679,0.07684837096215047
+BT_RS10205,dTDP-glucose 4%2C6-dehydratase,ordinary gene,43,37,2013,885,-0.6110516641217046
+BT_RS10210,glucose-1-phosphate thymidylyltransferase RfbA,ordinary gene,215,44,1313,889,1.4506341586481484
+BT_RS10300,response regulator,ordinary gene,109,56,543,241,0.12943162771143366
+BT_RS10345,methyltransferase RsmF C-terminal domain-like protein,ordinary gene,106,116,626,331,-0.954652993902994
+BT_RS10400,ExbD/TolR family protein,ordinary gene,892,295,9947,3966,0.7695175692643775
+BT_RS10405,hypothetical protein,ordinary gene,953,253,5299,2608,1.0860707218348635
+BT_RS10410,MotA/TolQ/ExbB proton channel family protein,ordinary gene,1480,546,14014,6272,0.612614620031097
+BT_RS10420,TatD family hydrolase,ordinary gene,41,16,317,182,0.5054688425139192
+BT_RS10425,hypothetical protein,ordinary gene,79,21,400,297,1.0614417311077051
+BT_RS10430,polyprenyl synthetase family protein,ordinary gene,71,45,1201,827,-0.17309977289485898
+BT_RS10480,DUF1295 domain-containing protein,ordinary gene,50,36,100,86,-0.35678954560277465
+BT_RS10490,citrate/2-methylcitrate synthase,ordinary gene,370,44,3869,2343,2.232419831864884
+BT_RS10495,NADP-dependent isocitrate dehydrogenase,ordinary gene,550,386,2927,2023,-0.3149023198350304
+BT_RS10500,aconitate hydratase,ordinary gene,333,153,5544,3599,0.29427163633985365
+BT_RS10515,acyl-[acyl-carrier-protein] thioesterase,ordinary gene,385,121,528,320,0.8405980768347011
+BT_RS10520,acetolactate synthase small subunit,ordinary gene,102,54,598,374,0.08611930525396749
+BT_RS10525,biosynthetic-type acetolactate synthase large subunit,ordinary gene,79,32,1720,1165,0.46533867278134894
+BT_RS10530,dihydroxy-acid dehydratase,ordinary gene,79,32,2598,1538,0.46533867278134894
+BT_RS10540,serine dehydratase subunit alpha family protein,ordinary gene,82,26,1065,609,0.8132252902080644
+BT_RS10555,calycin-like domain-containing protein,ordinary gene,134,84,972,677,-0.1545935432001123
+BT_RS10570,linear amide C-N hydrolase,ordinary gene,113,54,1821,1006,0.23318769303943665
+BT_RS10585,methylmalonyl-CoA mutase,ordinary gene,106,46,3512,2024,0.3703743396432548
+BT_RS10590,methylmalonyl-CoA mutase small subunit,ordinary gene,140,64,2878,1447,0.2980225953231198
+BT_RS10610,YncE family protein,ordinary gene,49,21,744,350,0.37791539590295953
+BT_RS24375,hypothetical protein,ordinary gene,74,34,85,69,0.28546759420944023
+BT_RS10720,efflux RND transporter permease subunit,ordinary gene,251,34,1381,626,2.040713663552806
+BT_RS10725,efflux RND transporter periplasmic adaptor subunit,ordinary gene,42,9,456,200,1.336286953219564
+BT_RS10805,HD domain-containing protein,ordinary gene,45,17,370,202,0.5533351537791777
+BT_RS10815,purple acid phosphatase family protein,ordinary gene,43,16,712,427,0.5733729070157227
+BT_RS10890,glycosyltransferase family 2 protein,ordinary gene,98,41,891,1693,0.42183591863489944
+BT_RS10895,lysophospholipid acyltransferase family protein,ordinary gene,66,25,563,242,0.557680624055142
+BT_RS10920,3-keto-disaccharide hydrolase,ordinary gene,115,51,3076,1230,0.34007204475828706
+BT_RS10925,Gfo/Idh/MocA family protein,ordinary gene,545,124,1820,871,1.3062569847809744
+BT_RS10930,Gfo/Idh/MocA family protein,ordinary gene,187,68,1881,933,0.6275382329481642
+BT_RS10940,50S ribosomal protein L9,ordinary gene,48,29,4856,1842,-0.10790667664926565
+BT_RS10945,30S ribosomal protein S18,ordinary gene,2007,722,5942,2441,0.6491540255420837
+BT_RS10950,30S ribosomal protein S6,ordinary gene,1477,457,5428,2482,0.8661380124189377
+BT_RS10965,sensor histidine kinase,ordinary gene,1480,354,4451,11067,1.2370504884634859
+BT_RS11030,DUF2027 domain-containing protein,ordinary gene,142,56,1549,747,0.5094626771623644
+BT_RS11115,FecR family protein,ordinary gene,41,12,63,31,0.9060067720976479
+BT_RS11195,DUF4350 domain-containing protein,ordinary gene,92,40,396,257,0.3663549881571352
+BT_RS11205,hypothetical protein,ordinary gene,42,20,478,250,0.22666246204506613
+BT_RS11270,hypothetical protein,ordinary gene,50,136,2156,1026,-2.25972212764261
+BT_RS11275,thioredoxin,ordinary gene,745,237,1527,1031,0.8251043695905801
+BT_RS11280,DNA polymerase III subunit alpha,ordinary gene,409,1534,5719,3279,-2.7310097583000283
+BT_RS11305,hypothetical protein,ordinary gene,78,37,177,96,0.24062558892119412
+BT_RS11410,fumarate hydratase,ordinary gene,134,69,9873,4694,0.12734482035856462
+BT_RS11415,DUF4954 family protein,ordinary gene,143,71,3280,1591,0.17985912042274632
+BT_RS11420,GTPase HflX,ordinary gene,411,127,2307,1164,0.8652187140882157
+BT_RS11430,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,88,46,3352,1604,0.10327026950041393
+BT_RS11440,BT_2262 family domain-containing protein,ordinary gene,139,71,939,477,0.13907350557624595
+BT_RS11445,SusD/RagB family nutrient-binding outer membrane lipoprotein,ordinary gene,88,35,2097,1145,0.4926819611037632
+BT_RS11450,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,63,24,4036,2120,0.5487983731824055
+BT_RS11455,site-specific integrase,ordinary gene,72,33,928,486,0.28864343008260995
+BT_RS11475,YjjG family noncanonical pyrimidine nucleotidase,ordinary gene,95,1084,125,69,-4.330561979111077
+BT_RS11485,16S rRNA (cytidine(1402)-2'-O)-methyltransferase,ordinary gene,2101,461,1532,2859,1.361840434031648
+BT_RS11490,hypothetical protein,ordinary gene,151,46,1300,945,0.8788387028903676
+BT_RS11530,hypothetical protein,ordinary gene,47,14,74,51,0.8866981437288237
+BT_RS11895,hypothetical protein,ordinary gene,40,18,486,221,0.30522016778112276
+BT_RS11930,helix-turn-helix domain-containing protein,ordinary gene,48,39,265,131,-0.5290443754645273
+BT_RS12130,DNA-3-methyladenine glycosylase I,ordinary gene,86,40,375,208,0.2696017552775478
+BT_RS12135,threonine synthase,ordinary gene,118,56,1170,600,0.24338781700851927
+BT_RS12140,cofactor-independent phosphoglycerate mutase,ordinary gene,105,58,1163,687,0.025557999649228443
+BT_RS12145,bifunctional aspartate kinase/homoserine dehydrogenase I,ordinary gene,127,72,2732,1657,-0.010732122630628714
+BT_RS12195,peptidase U32 family protein,ordinary gene,45,24,1281,727,0.06790832660893599
+BT_RS12200,homoserine O-acetyltransferase MetA,ordinary gene,100,49,910,453,0.19651860162476675
+BT_RS12215,bifunctional 3%2C4-dihydroxy-2-butanone-4-phosphate synthase/GTP cyclohydrolase II,ordinary gene,183,54,2252,1066,0.9262754585917343
+BT_RS12220,LptF/LptG family permease,ordinary gene,337,110,1432,862,0.7856646630722094
+BT_RS12225,START-like domain-containing protein,ordinary gene,46,25,613,364,0.041556999661983715
+BT_RS12245,sensor protein KdpD,ordinary gene,45,290,36,25,-3.499776182680385
+BT_RS12650,DUF3836 domain-containing protein,ordinary gene,107,74,1190,650,-0.2961521403472533
+BT_RS12660,hypothetical protein,ordinary gene,899,220,633,366,1.2031681562194094
+BT_RS12735,5-(carboxyamino)imidazole ribonucleotide mutase,ordinary gene,207,97,1213,723,0.26446074301012434
+BT_RS12740,glycine cleavage system protein GcvH,ordinary gene,214,98,746,491,0.29760554856861726
+BT_RS12745,hypothetical protein,ordinary gene,419,133,702,377,0.8266545992777171
+BT_RS12750,RNA polymerase factor sigma-54,ordinary gene,129,63,2121,1141,0.20294713143983578
+BT_RS12775,hypothetical protein,ordinary gene,44,22,1235,648,0.1587038651621709
+BT_RS12840,rubredoxin,ordinary gene,173,178,1231,1103,-0.8661648809253909
+BT_RS12885,M20 family metallopeptidase,ordinary gene,176,103,803,530,-0.05513905370269705
+BT_RS12895,glycoside hydrolase family 16 protein,ordinary gene,41,17,275,199,0.4205799449274063
+BT_RS12910,ATP-binding protein,ordinary gene,80,46,2137,1279,-0.033418402467966554
+BT_RS12915,helix-turn-helix domain-containing protein,ordinary gene,161,58,873,445,0.6398491656359683
+BT_RS12985,MFS transporter,ordinary gene,161,111,742,469,-0.29068601470093197
+BT_RS13430,DUF3868 domain-containing protein,ordinary gene,45,12,246,160,1.0387619809494195
+BT_RS13450,tetratricopeptide repeat protein,ordinary gene,158,60,1146,624,0.5642993233902607
+BT_RS13455,PstS family phosphate ABC transporter substrate-binding protein,ordinary gene,155,53,907,541,0.7141273142549035
+BT_RS13460,energy transducer TonB,ordinary gene,266,128,1006,480,0.22719070409074582
+BT_RS13465,ExbD/TolR family protein,ordinary gene,59,24,719,294,0.4549314497181831
+BT_RS13470,ExbD/TolR family protein,ordinary gene,120,50,675,355,0.4295013840036148
+BT_RS13475,MotA/TolQ/ExbB proton channel family protein,ordinary gene,61,46,970,478,-0.4218207752433436
+BT_RS13480,hypothetical protein,ordinary gene,43,24,605,642,0.003057182258967962
+BT_RS13560,MBOAT family O-acyltransferase,ordinary gene,70,30,632,305,0.38363754536135536
+BT_RS13565,SGNH/GDSL hydrolase family protein,ordinary gene,56,16,512,289,0.9506083735821821
+BT_RS13570,SGNH/GDSL hydrolase family protein,ordinary gene,47,15,961,484,0.7904828284695204
+BT_RS13580,efflux RND transporter permease subunit,ordinary gene,90,44,2692,1672,0.19893598664225548
+BT_RS13585,efflux RND transporter periplasmic adaptor subunit,ordinary gene,56,24,995,607,0.38029264882542746
+BT_RS13590,TolC family protein,ordinary gene,114,24,1055,477,1.3993174745071835
+BT_RS13595,TetR/AcrR family transcriptional regulator,ordinary gene,126,33,330,150,1.0917279147619854
+BT_RS13635,hypothetical protein,ordinary gene,137,45,250,164,0.7703166987387735
+BT_RS13650,DNA-directed RNA polymerase subunit alpha,ordinary gene,1083,325,18541,7233,0.9097932354534859
+BT_RS13655,30S ribosomal protein S4,ordinary gene,1306,511,13403,4822,0.52772451010014
+BT_RS13660,30S ribosomal protein S11,ordinary gene,1553,833,8595,3823,0.07309166766087165
+BT_RS13665,30S ribosomal protein S13,ordinary gene,2112,591,8581,4192,1.0113247982425686
+BT_RS13670,type B 50S ribosomal protein L36,ordinary gene,1810,737,1901,906,0.4704967528650596
+BT_RS13675,translation initiation factor IF-1,ordinary gene,2984,824,2816,1313,1.0307213855377841
+BT_RS13680,type I methionyl aminopeptidase,ordinary gene,1736,690,15279,7738,0.5052926216494887
+BT_RS13685,preprotein translocase subunit SecY,ordinary gene,1992,1104,20747,9121,0.026009836048007093
+BT_RS13690,50S ribosomal protein L15,ordinary gene,1065,622,10172,4311,-0.04979161864729189
+BT_RS13695,50S ribosomal protein L30,ordinary gene,1690,570,2977,1038,0.7419747551301437
+BT_RS13700,30S ribosomal protein S5,ordinary gene,2095,834,12723,5267,0.5031340972934685
+BT_RS13705,50S ribosomal protein L18,ordinary gene,2317,867,8687,3675,0.5924572065727176
+BT_RS13710,50S ribosomal protein L6,ordinary gene,1927,548,12541,5484,0.9879908649246516
+BT_RS13715,30S ribosomal protein S8,ordinary gene,2327,1049,7849,3027,0.32390253167944977
+BT_RS13720,30S ribosomal protein S14,ordinary gene,1378,675,6632,3021,0.20389512320995393
+BT_RS13725,50S ribosomal protein L5,ordinary gene,2342,905,12380,12727,0.5460860321218289
+BT_RS13730,50S ribosomal protein L24,ordinary gene,1436,504,8139,3438,0.6844553489516144
+BT_RS13735,50S ribosomal protein L14,ordinary gene,2056,919,11571,4995,0.3360931226138921
+BT_RS13740,30S ribosomal protein S17,ordinary gene,2665,890,7033,2780,0.7565421961736634
+BT_RS13745,50S ribosomal protein L29,ordinary gene,2394,749,3035,1172,0.8505475828135893
+BT_RS13750,50S ribosomal protein L16,ordinary gene,943,355,9131,3768,0.5829964885064779
+BT_RS13755,30S ribosomal protein S3,ordinary gene,1908,562,20489,10268,0.9373377156366066
+BT_RS13760,50S ribosomal protein L22,ordinary gene,2886,1192,10382,4594,0.45015548964035895
+BT_RS13765,30S ribosomal protein S19,ordinary gene,1623,517,5636,2184,0.8243001474248485
+BT_RS13770,50S ribosomal protein L2,ordinary gene,1969,808,21012,9128,0.45933326866582924
+BT_RS13775,50S ribosomal protein L23,ordinary gene,1448,364,5084,2030,1.165392495468914
+BT_RS13780,50S ribosomal protein L4,ordinary gene,2308,842,14044,12163,0.6290306715055936
+BT_RS13785,50S ribosomal protein L3,ordinary gene,2547,1276,16379,7309,0.17171213917150505
+BT_RS13790,30S ribosomal protein S10,ordinary gene,2346,942,7277,3922,0.49076946739768434
+BT_RS13795,elongation factor G,ordinary gene,548,194,52378,22378,0.670544995942449
+BT_RS13800,30S ribosomal protein S7,ordinary gene,1489,535,11196,4346,0.6506931740247219
+BT_RS13805,30S ribosomal protein S12,ordinary gene,1235,462,7032,3455,0.5923932704505578
+BT_RS13810,DUF3467 domain-containing protein,ordinary gene,70,12,303,148,1.6705186931495168
+BT_RS13820,DNA-directed RNA polymerase subunit beta,ordinary gene,192,80,29875,13761,0.4326212879930947
+BT_RS13825,50S ribosomal protein L7/L12,ordinary gene,592,454,14704,7893,-0.44264160988303775
+BT_RS13830,50S ribosomal protein L10,ordinary gene,5478,943,14224,4712,1.7125100484391143
+BT_RS13835,50S ribosomal protein L1,ordinary gene,4423,1171,26666,10982,1.0916548994452053
+BT_RS13840,50S ribosomal protein L11,ordinary gene,1877,680,14141,5428,0.6389693714230874
+BT_RS13845,transcription termination/antitermination protein NusG,ordinary gene,2389,1264,25693,10675,0.09296526110867534
+BT_RS13850,preprotein translocase subunit SecE,ordinary gene,2857,885,12555,3953,0.8650128168753742
+BT_RS13860,elongation factor Tu,ordinary gene,249,310,66542,32412,-1.140729922357773
+BT_RS13885,ribosome hibernation-promoting factor%2C HPF/YfiA family,ordinary gene,438,439,7935,4243,-0.8284627921732229
+BT_RS13890,tyrosine recombinase XerC,ordinary gene,2467,885,15369,8435,0.6533094031172936
+BT_RS13895,30S ribosomal protein S21,ordinary gene,727,221,1570,949,0.8904640797660759
+BT_RS13920,3-deoxy-D-manno-octulosonic acid transferase,ordinary gene,104,55,2689,1269,0.0877667962562249
+BT_RS13925,glutamate--tRNA ligase,ordinary gene,123,63,4188,2245,0.13450607533795977
+BT_RS13955,SMI1/KNR4 family protein,ordinary gene,819,5411,243,155,-3.5483891615127225
+BT_RS13960,aspartate ammonia-lyase,ordinary gene,54,166,8785,4753,-2.436370511768888
+BT_RS13985,cob(I)yrinic acid a%2Cc-diamide adenosyltransferase,ordinary gene,1166,890,824,570,-0.4356776785919719
+BT_RS13990,hypothetical protein,ordinary gene,270,2371,139,118,-3.9572758387272637
+BT_RS14105,helix-turn-helix domain-containing protein,ordinary gene,52,22,307,157,0.3972159518618959
+BT_RS14140,phosphoenolpyruvate carboxykinase (ATP),ordinary gene,136,199,48994,21107,-1.3726642647770455
+BT_RS14175,adenosylhomocysteinase,ordinary gene,94,32,3478,2035,0.7146981417180659
+BT_RS14185,adenosine kinase,ordinary gene,153,2362,697,292,-4.76918023810017
+BT_RS14205,inositol monophosphatase family protein,ordinary gene,41,49,493,274,-1.079493658207237
+BT_RS14260,alkyl hydroperoxide reductase subunit C,ordinary gene,148,209,2377,1543,-1.321663782373138
+BT_RS14345,arginine--tRNA ligase,ordinary gene,93,56,4027,1786,-0.09846097200210317
+BT_RS14400,30S ribosome-binding factor RbfA,ordinary gene,129,48,588,283,0.591718976024874
+BT_RS14405,O-methyltransferase,ordinary gene,210,73,1286,1149,0.6928276087554796
+BT_RS14410,pyruvate kinase,ordinary gene,291,93,4277,2197,0.8152811438383077
+BT_RS14415,type II 3-dehydroquinate dehydratase,ordinary gene,505,128,512,1163,1.1507662632345843
+BT_RS14935,UDP-N-acetyl-D-mannosamine dehydrogenase,ordinary gene,120,64,1560,866,0.07648561133215535
+BT_RS15075,SIR2 family NAD-dependent protein deacylase,ordinary gene,48,21,868,572,0.34847161801047766
+BT_RS15230,helix-turn-helix domain-containing protein,ordinary gene,52,39,166,64,-0.4147116999855325
+BT_RS15235,helix-turn-helix domain-containing protein,ordinary gene,42,21,139,59,0.1579497119610516
+BT_RS15570,acyl-CoA thioesterase,ordinary gene,47,11,246,92,1.2211171827993827
+BT_RS15575,peptidase U32 family protein,ordinary gene,67,22,902,566,0.759786031246604
+BT_RS15590,NAD-dependent epimerase/dehydratase family protein,ordinary gene,69,50,459,1657,-0.36444687950283955
+BT_RS15620,glycoside hydrolase family 32 protein,ordinary gene,129,890,302,163,-3.606839982889617
+BT_RS15925,hypothetical protein,ordinary gene,74,49,2366,831,-0.23536456909200018
+BT_RS15930,hypothetical protein,ordinary gene,369,116,2487,1279,0.8400679400173185
+BT_RS15935,fimbrillin family protein,ordinary gene,212,96,3165,1337,0.31368552428243146
+BT_RS15940,DUF6562 domain-containing protein,ordinary gene,396,129,920,426,0.7891922985428724
+BT_RS15950,helix-turn-helix domain-containing protein,ordinary gene,51,14,471,195,1.0033430625810942
+BT_RS15955,hypothetical protein,ordinary gene,86,18,359,208,1.3999983925332227
+BT_RS15960,RNA-binding domain-containing protein,ordinary gene,73,23,673,334,0.819907023684175
+BT_RS15965,helix-turn-helix transcriptional regulator,ordinary gene,89,44,78,93,0.18290587682330647
+BT_RS16120,L-aspartate oxidase,ordinary gene,160,56,2460,1239,0.6810740552325634
+BT_RS16170,hypothetical protein,ordinary gene,203,51,298,198,1.1572079876084767
+BT_RS16290,hypothetical protein,ordinary gene,42,19,50,24,0.2988122478009011
+BT_RS16305,DUF3244 domain-containing protein,ordinary gene,128,319,164,90,-2.1392240412276684
+BT_RS16380,BACON domain-containing protein,ordinary gene,103,32,788,447,0.8459426749963185
+BT_RS16385,DUF4302 domain-containing protein,ordinary gene,57,14,1065,627,1.1623325863422511
+BT_RS16390,zinc-binding metallopeptidase,ordinary gene,118,64,787,486,0.05233952400045269
+BT_RS16395,RagB/SusD family nutrient uptake outer membrane protein,ordinary gene,58,41,1511,904,-0.3298511812380723
+BT_RS16400,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,70,45,3143,1871,-0.1934197572744547
+BT_RS16445,polysaccharide deacetylase family protein,ordinary gene,52,17,547,291,0.759786031246604
+BT_RS16450,protein O-mannosyl-transferase family,ordinary gene,84,28,5817,2876,0.7428129526428905
+BT_RS16465,tRNA (5-methylaminomethyl-2-thiouridine)(34)-methyltransferase MnmD,ordinary gene,99,29,267,467,0.9288051017072554
+BT_RS16480,phosphoribosylamine--glycine ligase,ordinary gene,136,161,1961,931,-1.0678096832486246
+BT_RS16490,THUMP domain-containing class I SAM-dependent RNA methyltransferase,ordinary gene,58,23,1342,669,0.4905993984312152
+BT_RS16495,serine O-acetyltransferase EpsC,ordinary gene,196,67,748,439,0.7163934357332234
+BT_RS16510,DUF3836 domain-containing protein,ordinary gene,232,19,875,1031,2.7505082176585933
+BT_RS16530,deoxyribose-phosphate aldolase,ordinary gene,83,31,1786,909,0.5812478994995836
+BT_RS16535,nucleotide pyrophosphohydrolase,ordinary gene,183,87,634,216,0.24324867153633162
+BT_RS16540,D-aminoacyl-tRNA deacylase,ordinary gene,109,478,177,122,-2.9527645243594045
+BT_RS16555,tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG,ordinary gene,90,37,1481,793,0.44585072711277246
+BT_RS16635,nucleoside recognition domain-containing protein,ordinary gene,47,25,161,99,0.07225379688490019
+BT_RS16745,SIS domain-containing protein,ordinary gene,184,81,899,449,0.3535723823547664
+BT_RS16750,TIGR00730 family Rossman fold protein,ordinary gene,245,120,380,253,0.20151340861017916
+BT_RS16805,signal peptidase I,ordinary gene,59,19,1477,690,0.7842390749711431
+BT_RS16810,4-hydroxy-tetrahydrodipicolinate reductase,ordinary gene,123,37,642,343,0.8943720716142447
+BT_RS16835,DcaP family trimeric outer membrane transporter,ordinary gene,71,30,852,408,0.40395752974095106
+BT_RS16840,tRNA-dihydrouridine synthase family protein,ordinary gene,43,1230,207,94,-5.647261916083984
+BT_RS16895,efflux transporter outer membrane subunit,ordinary gene,218,123,2003,1389,-0.002054231558631468
+BT_RS16900,efflux RND transporter permease subunit,ordinary gene,188,59,4904,2122,0.8384264804861685
+BT_RS16905,efflux RND transporter periplasmic adaptor subunit,ordinary gene,113,35,1657,640,0.8516248983116809
+BT_RS16965,cysteine--tRNA ligase,ordinary gene,42,22,2723,1182,0.09236137033347491
+BT_RS17000,beta-ketoacyl-ACP synthase II,ordinary gene,385,241,18588,8724,-0.15046879839529095
+BT_RS17005,acyl carrier protein,ordinary gene,2297,1430,9337,4720,-0.1416311056213381
+BT_RS17015,4-phosphoerythronate dehydrogenase PdxB,ordinary gene,44,15,754,368,0.6963606511049706
+BT_RS17090,pyridoxal phosphate-dependent aminotransferase,ordinary gene,44,24,508,217,0.03584711737663745
+BT_RS17095,DegT/DnrJ/EryC1/StrS family aminotransferase,ordinary gene,58,12,529,289,1.4013320603341277
+BT_RS17285,magnesium transporter CorA family protein,ordinary gene,100,40,745,349,0.48602521881975175
+BT_RS17350,DNA topoisomerase (ATP-hydrolyzing) subunit B,ordinary gene,1659,216,5309,2824,2.1131332298770227
+BT_RS17355,30S ribosomal protein S20,ordinary gene,47,56,1907,1048,-1.075499823558792
+BT_RS17425,GatB/YqeY domain-containing protein,ordinary gene,56,21,943,441,0.5687377382385375
+BT_RS17430,cell division protein FtsZ,ordinary gene,139,39,2872,1480,0.9951640941775327
+BT_RS17435,cell division protein FtsA,ordinary gene,405,118,2513,1424,0.9496383858444619
+BT_RS17440,cell division protein FtsQ/DivIB,ordinary gene,60,26,585,445,0.3657663132368433
+BT_RS17445,UDP-N-acetylmuramate--L-alanine ligase,ordinary gene,49,19,1113,765,0.5187779317428091
+BT_RS17455,FtsW/RodA/SpoVE family cell cycle protein,ordinary gene,85,21,1160,576,1.1664112907092477
+BT_RS17460,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,ordinary gene,221,96,1273,577,0.3735293818123859
+BT_RS17465,phospho-N-acetylmuramoyl-pentapeptide-transferase,ordinary gene,183,42,1048,508,1.2850688472309588
+BT_RS17470,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,ordinary gene,90,25,1247,690,1.0022440756371576
+BT_RS17475,penicillin-binding protein,ordinary gene,239,89,1534,758,0.5948895989973716
+BT_RS17480,FtsL-like putative cell division protein,ordinary gene,56,37,262,123,-0.2338161975552454
+BT_RS17485,16S rRNA (cytosine(1402)-N(4))-methyltransferase RsmH,ordinary gene,70,41,829,479,-0.06066454842268329
+BT_RS17490,division/cell wall cluster transcriptional repressor MraZ,ordinary gene,187,79,600,409,0.412687360624336
+BT_RS17495,RNA polymerase sigma factor,ordinary gene,1172,305,1594,1133,1.1151671681094575
+BT_RS17555,Gfo/Idh/MocA family oxidoreductase,ordinary gene,50,6,610,329,2.1325952951361504
+BT_RS24725,hypothetical protein,ordinary gene,97,19,53,21,1.4967516254128101
+BT_RS17765,glycoside hydrolase family 43 protein,ordinary gene,53,13,265,147,1.1614030147631262
+BT_RS17965,DNA/RNA non-specific endonuclease,ordinary gene,81,23,1011,425,0.968962833078888
+BT_RS17970,endonuclease/exonuclease/phosphatase family protein,ordinary gene,86,24,840,402,0.9947419140469643
+BT_RS18015,RagB/SusD family nutrient uptake outer membrane protein,ordinary gene,136,48,2323,1485,0.6676678292581728
+BT_RS18020,SusC/RagA family TonB-linked outer membrane protein,ordinary gene,43,28,4950,2938,-0.21512298779056543
+BT_RS18070,DNA gyrase/topoisomerase IV subunit A,ordinary gene,59,19,2764,1290,0.7842390749711431
+BT_RS18275,DUF4922 domain-containing protein,ordinary gene,41,14,864,420,0.6918819667448007
+BT_RS18350,ATP-binding protein,ordinary gene,261,1573,1224,697,-3.414270796526034
+BT_RS18385,UDP-N-acetylmuramoyl-tripeptide--D-alanyl-D-alanine ligase,ordinary gene,56,38,1391,610,-0.2717840477542659
+BT_RS18595,GNAT family N-acetyltransferase,ordinary gene,77,33,930,434,0.3848587453419128
+BT_RS18600,DUF2156 domain-containing protein,ordinary gene,126,79,1481,749,-0.15506585006459733
+BT_RS18605,LrgB family protein,ordinary gene,149,863,539,285,-3.355227162805371
+BT_RS18610,CidA/LrgA family protein,ordinary gene,87,33,294,210,0.5599454519000043
+BT_RS18665,starch-utilizationTonB-dependent receptor SusC,ordinary gene,42,29,1420,982,-0.2984285826986917
+BT_RS18670,glycoside hydrolase family 97 protein,ordinary gene,100,28,1046,596,0.9929852075396348
+BT_RS18745,glutamate-5-semialdehyde dehydrogenase,ordinary gene,359,102,546,1323,0.9851913914592996
+BT_RS18750,glutamate 5-kinase,ordinary gene,72,16,496,295,1.3103385011819286
+BT_RS18760,DUF2007-related protein,ordinary gene,165,94,463,367,-0.016731486888407008
+BT_RS18765,glutamate racemase,ordinary gene,45,14,616,330,0.8246371755965719
+BT_RS18775,OmpH family outer membrane protein,ordinary gene,564,114,1037,474,1.4764495132015047
+BT_RS18780,BamA/OMP85 family outer membrane protein,ordinary gene,349,78,3694,1822,1.3293514270092572
+BT_RS18785,isoprenyl transferase,ordinary gene,188,29,676,369,1.850601194432271
+BT_RS18790,DUF6242 domain-containing protein,ordinary gene,157,55,2505,1042,0.6796156825626207
+BT_RS18845,hypothetical protein,ordinary gene,264,96,1120,406,0.6294904053713932
+BT_RS18850,YtxH domain-containing protein,ordinary gene,645,257,673,395,0.5006681937620577
+BT_RS18890,PCMD domain-containing protein,ordinary gene,123,28,1265,524,1.2903007479453839
+BT_RS18940,helix-turn-helix domain-containing protein,ordinary gene,70,48,668,298,-0.2855379592628864
+BT_RS18945,pyrroline-5-carboxylate reductase,ordinary gene,142,59,661,354,0.4348238762696083
+BT_RS18955,N-acetyl-gamma-glutamyl-phosphate reductase,ordinary gene,126,65,1111,565,0.12439410368230774
+BT_RS18960,argininosuccinate synthase,ordinary gene,179,80,1566,956,0.3317466862338821
+BT_RS18965,GNAT family N-acetyltransferase,ordinary gene,207,168,519,302,-0.5248137244221235
+BT_RS18970,arginine repressor,ordinary gene,148,77,285,140,0.11301824605197604
+BT_RS19080,endonuclease/exonuclease/phosphatase family protein,ordinary gene,54,25,514,287,0.2705825133308786
+BT_RS19085,GH92 family glycosyl hydrolase,ordinary gene,46,705,474,231,-4.748519930963785
+BT_RS19130,hypothetical protein,ordinary gene,458,320,39252,13417,-0.30857909249823867
+BT_RS19165,sigma-54-dependent transcriptional regulator,ordinary gene,51,35,1716,791,-0.2884230617960157
+BT_RS19255,regulatory iron-sulfur-containing complex subunit RicT,ordinary gene,85,76,1785,779,-0.6647117972813059
+BT_RS19260,ATP-binding protein,ordinary gene,136,34,767,364,1.1590562146671313
+BT_RS19265,methylenetetrahydrofolate reductase [NAD(P)H],ordinary gene,102,32,857,388,0.8319358170024395
+BT_RS19275,ferritin-like domain-containing protein,ordinary gene,312,228,5708,3929,-0.3735144449831724
+BT_RS19695,ABC transporter permease,ordinary gene,389,85,1699,908,1.3624505337012192
+BT_RS19700,ABC transporter permease,ordinary gene,56,20,1783,678,0.6374504883225517
+BT_RS19705,HlyD family secretion protein,ordinary gene,585,132,2059,946,1.3185003415761012
+BT_RS19710,TolC family protein,ordinary gene,54,30,2544,1295,0.012270517739488002
+BT_RS19740,malate dehydrogenase,ordinary gene,252,208,17583,7890,-0.5489404652800585
+BT_RS19855,bifunctional 3-deoxy-7-phosphoheptulonate synthase/chorismate mutase type II,ordinary gene,95,16,1302,631,1.7078582392027433
+BT_RS19860,pyridoxal phosphate-dependent aminotransferase,ordinary gene,68,18,1000,622,1.0634022478570249
+BT_RS19865,prephenate dehydratase,ordinary gene,98,47,731,404,0.2270197416508763
+BT_RS19875,RecQ family ATP-dependent DNA helicase,ordinary gene,124,495,335,202,-2.817915784592959
+BT_RS19880,single-stranded-DNA-specific exonuclease RecJ,ordinary gene,41,32,1247,616,-0.47250485115608204
+BT_RS20045,S-adenosylmethionine:tRNA ribosyltransferase-isomerase,ordinary gene,69,17,1048,536,1.1644815863039888
+BT_RS20085,DUF3822 family protein,ordinary gene,48,23,312,134,0.22014752103493812
+BT_RS20090,hypothetical protein,ordinary gene,82,78,3140,1301,-0.7534750041203633
+BT_RS20160,alanine--tRNA ligase,ordinary gene,40,15,7225,3162,0.5604772230231974
+BT_RS20180,lytic transglycosylase domain-containing protein,ordinary gene,50,13,981,456,1.0781475111137744
+BT_RS20185,DUF5683 domain-containing protein,ordinary gene,80,33,709,318,0.4396512181822926
+BT_RS20190,ParB/RepB/Spo0J family partition protein,ordinary gene,114,43,1179,497,0.5710838227736634
+BT_RS20195,ParA family protein,ordinary gene,254,81,946,476,0.8176172223700657
+BT_RS20220,ATP-dependent zinc metalloprotease FtsH,ordinary gene,157,64,3990,2486,0.4628042934894726
+BT_RS20225,ribosome silencing factor,ordinary gene,156,34,408,193,1.3563179206798972
+BT_RS24765,hypothetical protein,ordinary gene,46,39,196,159,-0.5897984065436235
+BT_RS20365,helix-turn-helix domain-containing protein,ordinary gene,213,122,396,228,-0.023722148856632333
+BT_RS20370,hypothetical protein,ordinary gene,265,673,228,176,-2.1681425541327015
+BT_RS20400,magnesium transporter,ordinary gene,44,17,981,438,0.5212739445468791
+BT_RS20405,16S rRNA (adenine(1518)-N(6)/adenine(1519)-N(6))-dimethyltransferase RsmA,ordinary gene,62,27,693,399,0.3592481016628754
+BT_RS20420,ATP-binding protein,ordinary gene,77,26,752,367,0.7230274812364863
+BT_RS20490,complex I subunit 4 family protein,ordinary gene,114,53,2086,1079,0.2725603322212449
+BT_RS20495,NADH-quinone oxidoreductase subunit L,ordinary gene,60,23,2877,1299,0.5390979161224049
+BT_RS20500,NADH-quinone oxidoreductase subunit NuoK,ordinary gene,110,50,337,141,0.3045146071650847
+BT_RS20505,NADH-quinone oxidoreductase subunit J family protein,ordinary gene,73,26,558,225,0.6465754207986131
+BT_RS20510,4Fe-4S binding protein,ordinary gene,163,47,829,334,0.9581147476925826
+BT_RS20515,NADH-quinone oxidoreductase subunit NuoH,ordinary gene,144,61,1918,883,0.40723470768688685
+BT_RS20520,NADH-quinone oxidoreductase subunit D,ordinary gene,64,19,3712,2026,0.9006485670864536
+BT_RS20525,NADH-quinone oxidoreductase subunit B,ordinary gene,227,73,1452,762,0.8048739207751422
+BT_RS20530,NADH-quinone oxidoreductase subunit A,ordinary gene,300,67,659,423,1.3292291141858026
+BT_RS20535,hypothetical protein,ordinary gene,117,68,633,319,-0.04669160587007905
+BT_RS20690,1-deoxy-D-xylulose-5-phosphate synthase,ordinary gene,105,52,1688,937,0.18167720156651027
+BT_RS20730,PTS galactitol transporter subunit IIC,ordinary gene,107,20,221,184,1.5654643754968245
+BT_RS20835,L-threonylcarbamoyladenylate synthase,ordinary gene,198,46,686,351,1.268659916560374
+BT_RS20840,AsmA family protein,ordinary gene,180,64,2889,1405,0.6594513019893647
+BT_RS21115,glycoside hydrolase family 43 protein,ordinary gene,53,145,102,55,-2.268584825981689
+BT_RS21150,lipoyl synthase,ordinary gene,267,463,345,189,-1.6182069168115736
+BT_RS21155,S9 family peptidase,ordinary gene,67,33,2707,1127,0.18554993711850634
+BT_RS21210,acyl-ACP--UDP-N-acetylglucosamine O-acyltransferase,ordinary gene,328,79,1617,825,1.221690135563422
+BT_RS21215,bifunctional UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase/3-hydroxyacyl-ACP dehydratase,ordinary gene,286,107,3215,1493,0.5890220096928925
+BT_RS21220,UDP-3-O-(3-hydroxymyristoyl)glucosamine N-acyltransferase,ordinary gene,339,119,1687,815,0.6812244867894311
+BT_RS21225,HD domain-containing protein,ordinary gene,50,25,1191,923,0.16060967130574716
+BT_RS21230,orotidine-5'-phosphate decarboxylase,ordinary gene,139,103,1484,2582,-0.39454211514468973
+BT_RS21235,peptide chain release factor 1,ordinary gene,159,54,1488,703,0.724051819513391
+BT_RS21240,AIR synthase related protein,ordinary gene,108,61,1599,745,-0.006139742369312681
+BT_RS21250,TPM domain-containing protein,ordinary gene,327,99,995,505,0.8935500064066118
+BT_RS21260,shikimate dehydrogenase family protein,ordinary gene,109,71,934,1347,-0.21026074665176817
+BT_RS21265,bifunctional demethylmenaquinone methyltransferase/2-methoxy-6-polyprenyl-1%2C4-benzoquinol methylase UbiE,ordinary gene,221,101,1718,930,0.30065050189528986
+BT_RS21270,phosphoribosylaminoimidazolesuccinocarboxamide synthase,ordinary gene,478,185,4257,2188,0.5419232683906704
+BT_RS21275,PhoH family protein,ordinary gene,543,116,906,666,1.3967736108984767
+BT_RS21290,hypothetical protein,ordinary gene,117,33,138,70,0.9852512866326751
+BT_RS21400,glycoside hydrolase family 2 TIM barrel-domain containing protein,ordinary gene,43,23,819,438,0.06317817469653875
+BT_RS21430,TonB-dependent receptor,ordinary gene,66,30,2637,1820,0.2993686284637511
+BT_RS21435,FecR family protein,ordinary gene,81,36,136,85,0.33372712587650827
+BT_RS21470,6%2C7-dimethyl-8-ribityllumazine synthase,ordinary gene,168,792,718,267,-3.0588388133194635
+BT_RS21475,tetratricopeptide repeat protein,ordinary gene,246,53,2309,1097,1.3788003805022124
+BT_RS21490,histidinol-phosphatase,ordinary gene,53,26,247,120,0.1883700623633958
+BT_RS21505,dCMP deaminase family protein,ordinary gene,94,79,335,989,-0.5758170005378347
+BT_RS21510,DUF4847 domain-containing protein,ordinary gene,76,29,381,149,0.5495683238562584
+BT_RS21515,M3 family metallopeptidase,ordinary gene,83,29,1781,1200,0.675884773637659
+BT_RS21675,ATP-binding protein,ordinary gene,73,18,873,410,1.1650425097328625
+BT_RS21745,glycogen/starch synthase,ordinary gene,227,52,1588,765,1.2903007479453839
+BT_RS21775,50S ribosomal protein L27,ordinary gene,128,75,3059,1504,-0.05795665960575283
+BT_RS21780,50S ribosomal protein L21,ordinary gene,2149,688,4974,2425,0.8172960813737855
+BT_RS21795,C40 family peptidase,ordinary gene,71,20,170,65,0.9771428626857536
+BT_RS21800,ABC transporter ATP-binding protein,ordinary gene,52,28,290,146,0.05617903402682897
+BT_RS21805,DUF5687 family protein,ordinary gene,47,10,778,275,1.3523617160776353
+BT_RS21810,M16 family metallopeptidase,ordinary gene,111,36,2567,1050,0.7858988715657355
+BT_RS21815,3-deoxy-8-phosphooctulonate synthase,ordinary gene,58,19,1113,647,0.759786031246604
+BT_RS21825,tRNA (adenosine(37)-N6)-dimethylallyltransferase MiaA,ordinary gene,327,4112,680,715,-4.475625336559705
+BT_RS21845,DUF4836 family protein,ordinary gene,59,25,1635,761,0.3972159518618959
+BT_RS21850,16S rRNA (uracil(1498)-N(3))-methyltransferase,ordinary gene,224,92,394,185,0.4540137047502828
+BT_RS21855,bifunctional nuclease family protein,ordinary gene,52,25,470,264,0.21664370622007484
+BT_RS21860,nucleoside permease,ordinary gene,91,42,726,893,0.28113243267178856
+BT_RS21865,class I SAM-dependent rRNA methyltransferase,ordinary gene,134,58,1374,642,0.3759211734986673
+BT_RS21870,3'-5' exonuclease,ordinary gene,105,36,610,276,0.7060981603526157
+BT_RS21875,DUF5063 domain-containing protein,ordinary gene,130,63,672,583,0.21404484032316645
+BT_RS22010,DUF6340 family protein,ordinary gene,50,38,839,450,-0.43375152741765854
+BT_RS22025,Lnb N-terminal periplasmic domain-containing protein,ordinary gene,239,750,398,2767,-2.4730028853590604
+BT_RS22110,DUF4831 family protein,ordinary gene,108,45,1178,506,0.42858012277123103
+BT_RS22160,IS4-like element ISBthe3 family transposase,ordinary gene,45,23,11,2,0.12802931904650688
+BT_RS24410,hypothetical protein,ordinary gene,50,41,510,223,-0.542004418069682
+BT_RS22280,ribonuclease Y,ordinary gene,40,20,3688,1859,0.15712152879198887
+BT_RS22285,cell division protein ZapA,ordinary gene,336,98,460,251,0.9472344056793888
+BT_RS22290,hypothetical protein,ordinary gene,237,123,621,305,0.11824000215908041
+BT_RS22535,arsenate reductase family protein,ordinary gene,53,20,185,84,0.5587385123085111
+BT_RS22540,uracil-DNA glycosylase family protein,ordinary gene,80,26,198,107,0.7778199540768657
+BT_RS22575,alanine/glycine:cation symporter family protein,ordinary gene,73,1075,342,245,-4.696295934061249
+BT_RS22670,zinc ribbon domain-containing protein,ordinary gene,104,31,443,218,0.9049027391064143
+BT_RS22720,hypothetical protein,ordinary gene,40,9,136,62,1.2667460199664873
+BT_RS22725,GNAT family N-acetyltransferase,ordinary gene,41,11,599,369,1.0263010058153597
+BT_RS22960,flotillin-like protein FloA,ordinary gene,567,126,1418,667,1.3403065380094152
+BT_RS22965,NfeD family protein,ordinary gene,186,46,283,144,1.1786965396726543
+BT_RS22970,tetratricopeptide repeat protein,ordinary gene,130,27,1014,513,1.4213698135706727
+BT_RS22990,manganese efflux pump MntP,ordinary gene,54,16,169,115,0.8986137359439209
+BT_RS22995,DUF6048 family protein,ordinary gene,92,46,854,392,0.1670461799337287
+BT_RS23000,DUF6452 family protein,ordinary gene,55,30,445,190,0.038502059312667695
+BT_RS23005,glycosyltransferase family 2 protein,ordinary gene,116,32,908,396,1.0166418621512738
+BT_RS23010,DUF4199 domain-containing protein,ordinary gene,138,57,444,205,0.4430756456302609
+BT_RS23050,phosphopyruvate hydratase,ordinary gene,40,40,8502,4935,-0.8251764694745521
+BT_RS23125,aminoacyl-tRNA hydrolase,ordinary gene,68,24,676,668,0.6581457693707665
+BT_RS23130,50S ribosomal protein L25/general stress protein Ctc,ordinary gene,144,184,6704,3304,-1.177727793034269
+BT_RS23135,PUR family DNA/RNA-binding protein,ordinary gene,84,25,722,412,0.9032776248361367
+BT_RS23170,ATP-dependent chaperone ClpB,ordinary gene,71,270,30162,15157,-2.744789916522978
+BT_RS23240,thioredoxin-dependent thiol peroxidase,ordinary gene,171,49,659,294,0.9675316766186506
+BT_RS23245,saccharopine dehydrogenase family protein,ordinary gene,222,135,1970,895,-0.10966398497466355
+BT_RS23325,helicase-related protein,ordinary gene,46,14,1195,501,0.8560013465059072
+BT_RS23575,magnesium/cobalt transporter CorA,ordinary gene,144,268,486,325,-1.7190290649592859
+BT_RS23865,pyruvate formate-lyase-activating protein,ordinary gene,66,23,898,363,0.6755171143490003
+BT_RS23870,formate C-acetyltransferase,ordinary gene,127,88,11939,4554,-0.2984285826986917
+BT_RS24110,SprT-like domain-containing protein,ordinary gene,49,30,656,480,-0.12655718695782872
+BT_RS24205,hypothetical protein,ordinary gene,340,308,7967,4892,-0.6827921606118986
+BT_RS24235,DUF3575 domain-containing protein,ordinary gene,106,39,1464,844,0.6057524025741834
+BT_RS24240,DUF5119 domain-containing protein,ordinary gene,367,137,834,509,0.5931361618371528
+BT_RS24260,hypothetical protein,ordinary gene,90,35,227,179,0.5249222981039713
+BT_RS24270,recombinase family protein,ordinary gene,111,72,222,159,-0.2041856595691818
+BT_RS24275,Fic family protein,ordinary gene,66,27,1310,922,0.4487462525019777
+BT_RS24280,hypothetical protein,ordinary gene,50,24,279,111,0.21832516916203432
+BT_RS24105,hypothetical protein,ordinary gene,44,36,191,120,-0.5392675973881715
+BT_RS24115,replication initiation protein,ordinary gene,245,744,490,328,-2.4257252937419587
+BT_RS24210,hypothetical protein,ordinary gene,101,104,4029,3158,-0.8671996843702586
+BT_RS24250,hypothetical protein,ordinary gene,127,74,284,123,-0.04999155307785559
+BT_RS24255,ParA family protein,ordinary gene,128,63,873,527,0.19176339294716024
+BT_RS06090,four helix bundle protein,TIGR02436,152,37,166,50,1.1986702724798155
+BT_RS01720,four helix bundle protein,TIGR02436,91,10,99,51,2.29820594603073

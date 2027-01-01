@@ -45,7 +45,7 @@ def bubbles(ax,x,y,hi=None,lim=(2.5,2.5),ticks=(0,3,10,30,100),key=(1,10,100,100
     ax.set_xlim(-.16,lim[0]); ax.set_ylim(-.16,lim[1])
     for w in 'xy': tk=[t for t in ticks if f(t)<=lim[0 if w=='x' else 1]]; getattr(ax,f'set_{w}ticks')(f(tk)); getattr(ax,f'set_{w}ticklabels')(tk)
     return [plt.Line2D([],[],ls='',marker='o',ms=np.sqrt(size(k)),mfc=col,mec='white',mew=.35,label=f'{k:,}') for k in key]
-MEAS=[('y_arrays','Arrays'),('y_gc','G/C tracts'),('y_at','A/T tracts'),('y_24','2–4 bp units'),('y_all','All STRs'),('y_long','Units per array')]
+MEAS=[('y_arrays','STR loci'),('y_gc','G/C tracts'),('y_at','A/T tracts'),('y_24','2–4 bp units'),('y_all','All STRs'),('y_long','Long STR loci')]
 def zdots(ax,get,rows,cols=MEAS,lim=6,sep=True):
     """effect divided by its standard error for each row and repeat measure: colour and size; dark ring, 5% false discovery rate. get(row, measure) -> (z, q) or None"""
     from matplotlib.colors import LinearSegmentedColormap,Normalize

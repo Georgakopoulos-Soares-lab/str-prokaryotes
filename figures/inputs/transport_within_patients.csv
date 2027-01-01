@@ -1,0 +1,2182 @@
+position,gene,product,both,any_loss,gain
+832338,mucA,sigma factor AlgU negative regulator MucA,23,55,1
+1019499,pirA,outer membrane receptor FepA,19,23,0
+2256062,PA2059,ABC transporter permease,11,14,2
+473785,mexB,multidrug resistance protein MexB,10,11,0
+124090,PA0102,carbonic anhydrase,9,12,0
+5601327,PA4986,oxidoreductase,8,8,0
+1462888,PA1348,hypothetical protein,7,13,1
+5405349,fadH2,2%2C4-dienoyl-CoA reductase,6,22,0
+4496794,PA4016,hypothetical protein,6,10,0
+2084180,femA,ferric-mycobactin receptor FemA,6,6,5
+1985172,PA1826,transcriptional regulator,5,5,0
+2062463,PA1893,hypothetical protein,5,6,0
+1323397,PA1221,hypothetical protein,5,6,1
+1330861,PA1229,transcriptional regulator,5,5,0
+3129739,PA2771,hypothetical protein,5,5,0
+340899,spuE,spermidine ABC transporter substrate-binding protein SpuE,5,5,0
+5395367,selA,selenocysteine synthase,5,5,0
+4186372,PA3734,hypothetical protein,5,5,0
+5514947,PA4915,chemotaxis transducer,5,9,0
+4740885,pchE,dihydroaeruginoic acid synthetase,5,5,2
+2456540,pslB,biofilm formation protein PslB,5,6,0
+671142,trpE,anthranilate synthase component I,5,6,2
+3180826,PA2827,methionine sulfoxide reductase B,5,5,0
+1321650,PA1220,hypothetical protein,5,5,1
+3878971,PA3466,ATP-dependent RNA helicase,4,5,0
+5297168,PA4718,hypothetical protein,4,7,0
+3040480,pfeA,ferric enterobactin receptor,4,5,2
+630507,PA0574.1,,4,5,0
+1884782,PA1740,hypothetical protein,4,4,0
+1697252,PA1559,,4,6,1
+4742463,pchD,2%2C3-dihydroxybenzoate-AMP ligase,4,5,7
+1819673,PA1669,hypothetical protein,4,4,1
+3945042,argG,argininosuccinate synthase,4,4,2
+926572,PA0847,hypothetical protein,4,5,2
+1474902,PA1363,ECF subfamily sigma-70 factor,4,8,3
+3526167,wbpM,nucleotide sugar epimerase/dehydratase WbpM,4,4,6
+608718,PA0549,hypothetical protein,4,4,0
+3175218,PA2821,glutathione S-transferase,3,3,1
+1477228,PA1365,siderophore receptor,3,3,1
+2212401,PA2019,multidrug efflux lipoprotein,3,3,1
+316821,sbp,sulfate-binding protein,3,3,0
+3935059,PA3518,hypothetical protein,3,3,1
+3955957,PA3535,serine protease,3,3,1
+1940386,PA1791,hypothetical protein,3,3,0
+1949137,PA1797,hypothetical protein,3,3,1
+4435458,PA3955,hypothetical protein,3,3,0
+5514639,PA4914,transcriptional regulator,3,3,0
+4457109,thiE,thiamine-phosphate pyrophosphorylase,3,4,1
+1027077,lpxO2,lipopolysaccharide biosynthetic protein LpxO,3,3,4
+1991701,PA1833,oxidoreductase,3,3,1
+2620028,PA2370,hypothetical protein,3,4,2
+4896584,PA4368,hypothetical protein,3,4,1
+1454592,PA1340,amino acid ABC transporter permease,3,3,0
+4212850,PA3761,N-acetyl-D-glucosamine phosphotransferase system transporter,3,3,0
+5916068,algP,alginate regulatory protein AlgP,3,3,0
+1713906,PA1572,hypothetical protein,3,3,0
+4997721,sodM,superoxide dismutase,3,3,4
+2939128,PA2596,hypothetical protein,3,3,1
+763904,PA0692,hypothetical protein,3,3,1
+2943012,PA2600,hypothetical protein,3,3,0
+1631171,gcl,glyoxylate carboligase,3,3,1
+2965426,cspD,cold-shock protein CspD,3,3,1
+4214508,PA3761,N-acetyl-D-glucosamine phosphotransferase system transporter,3,5,3
+5661894,PA5031,short-chain dehydrogenase,3,3,1
+2168117,exaA,quinoprotein ethanol dehydrogenase,3,3,0
+1317784,PA1216,hypothetical protein,3,3,0
+4636640,PA4144,hypothetical protein,3,3,0
+5362055,PA4773,hypothetical protein,3,3,0
+70715,PA0056,transcriptional regulator,3,3,0
+3656891,PA3268,TonB-dependent receptor,3,3,1
+3647759,PA3260,transcriptional regulator,3,4,0
+96273,PA0078,hypothetical protein,3,3,0
+2155852,pqqF,coenzyme PQQ synthesis protein F,3,3,1
+1193387,fliF,flagellar MS-ring protein,3,3,1
+1586118,cheZ,protein phosphatase CheZ,3,3,1
+1992440,PA1833,oxidoreductase,2,2,1
+1744006,PA1601,aldehyde dehydrogenase,2,4,1
+2705179,PA2421,hypothetical protein,2,2,1
+1758105,PA1613,hypothetical protein,2,2,2
+2703652,PA2420,porin,2,2,0
+5896879,PA5238,O-antigen acetylase,2,4,1
+4246012,PA3788,hypothetical protein,2,2,1
+3449886,PA3076,hypothetical protein,2,2,0
+1273250,napB,cytochrome C protein NapB,2,3,0
+4252729,PA3793,hypothetical protein,2,2,2
+2875947,PA2544,hypothetical protein,2,3,1
+1325852,PA1222,membrane-bound lytic murein transglycosylase A,2,2,0
+2642183,pvdR,pyoverdine biosynthesis protein PvdR,2,3,5
+73811,osmC,osmotically inducible protein OsmC,2,2,1
+2753123,PA2451,,2,2,0
+2292862,PA2083,ring-hydroxylating dioxygenase subunit,2,2,1
+5904619,hemB,delta-aminolevulinic acid dehydratase,2,2,0
+3387475,PA3024,carbohydrate kinase,2,2,0
+2145327,PA1961,transcriptional regulator,2,2,2
+3424661,pelE,pellicle/biofilm biosynthesis protein PelE,2,2,1
+1268932,PA1169,arachidonate 15-lipoxygenase,2,2,0
+6154888,PA5465,hypothetical protein,2,3,0
+1273202,napB,cytochrome C protein NapB,2,2,0
+4210968,PA3760,N-acetyl-D-glucosamine phosphotransferase system transporter,2,2,2
+4955425,PA4420,S-adenosyl-methyltransferase MraW,2,2,1
+2840327,czcA,resistance-nodulation-cell division (RND) divalent metal cation efflux transporter CzcA,2,2,0
+4205855,PA3754,hypothetical protein,2,2,0
+5923445,algZ,alginate biosynthesis protein AlgZ/FimS,2,2,0
+4231182,PA3773,hypothetical protein,2,3,0
+1020037,pirA,outer membrane receptor FepA,2,2,2
+4473083,PA3992,hypothetical protein,2,3,0
+2125534,PA1941,hypothetical protein,2,2,0
+3565084,PA3174,transcriptional regulator,2,2,1
+4451191,PA3972,acyl-CoA dehydrogenase,2,2,1
+3666685,PA3272,ATP-dependent DNA helicase,2,2,1
+3572383,zwf,glucose-6-phosphate 1-dehydrogenase,2,2,0
+709586,PA0656,HIT family protein,2,2,0
+4420331,PA3943,hypothetical protein,2,2,1
+14263,PA0011,lipid A biosynthesis lauroyl acyltransferase,2,2,0
+1969294,PA1811,solute-binding protein,2,2,1
+3592441,PA3200,hypothetical protein,2,3,0
+2416422,PA2197,hypothetical protein,2,2,0
+3597948,PA3208,hypothetical protein,2,3,1
+2411356,exoY,adenylate cyclase,2,2,1
+4664163,fpvB,second ferric pyoverdine receptor FpvB,2,2,8
+2451824,PA2229,hypothetical protein,2,2,0
+2618584,PA2369,hypothetical protein,2,2,1
+935219,PA0855,hypothetical protein,2,2,1
+1274052,napA,nitrate reductase catalytic subunit,2,2,1
+2584328,PA2339,binding-protein-dependent maltose/mannitol transport protein,2,3,1
+5474186,PA4878,transcriptional regulator,2,2,2
+5474490,PA4878,transcriptional regulator,2,3,0
+1275672,napA,nitrate reductase catalytic subunit,2,2,0
+4358973,PA3892,hypothetical protein,2,2,0
+1814714,PA1663,transcriptional regulator,2,2,0
+1028587,PA0938,hypothetical protein,2,3,3
+1832747,PA1682,MFS metabolite transporter,2,2,2
+4626675,PA4137,porin,2,2,0
+1837995,PA1688,hypothetical protein,2,3,0
+2357266,PA2142,short-chain dehydrogenase,2,2,1
+4354622,PA3888,ABC transporter permease,2,2,0
+555651,PA0496,hypothetical protein,2,2,1
+953881,phhR,transcriptional regulator PhhR,2,2,0
+4549050,PA4071,hypothetical protein,2,3,0
+1480298,PA1367,hypothetical protein,2,3,2
+6180595,PA5488,hypothetical protein,2,2,0
+3149645,PA2793,hypothetical protein,2,2,0
+3145962,PA2788,chemotaxis transducer,2,2,0
+5701596,phaF,polyhydroxyalkanoate synthesis protein PhaF,2,2,1
+303299,PA0267,hypothetical protein,2,2,2
+3997861,PA3566,hypothetical protein,2,2,1
+2218106,PA2026,hypothetical protein,2,3,1
+309627,PA0274,hypothetical protein,2,3,2
+309721,PA0274,hypothetical protein,2,2,0
+5611578,PA4995,acyl-CoA dehydrogenase,2,2,3
+2063408,PA1893,hypothetical protein,2,2,0
+3086613,PA2729,hypothetical protein,2,9,0
+3085930,PA2727,,2,2,1
+2861707,PA2533,sodium:alanine symporter,2,2,0
+5124479,PA4576,ATP-dependent protease,2,2,1
+1523090,PA1400,pyruvate carboxylase,2,2,1
+3875945,PA3464,hypothetical protein,2,2,0
+3844886,PA3436,hypothetical protein,2,2,1
+215665,PA0189,porin,2,2,0
+5174516,PA4616,C4-dicarboxylate-binding protein,2,2,0
+1152204,PA1066,short-chain dehydrogenase,2,2,0
+3227140,PA2873,protein-glutamine gamma-glutamyltransferase,2,2,0
+1461002,PA1346,hypothetical protein,2,2,1
+3211758,PA2858,hypothetical protein,2,2,2
+5686118,PA5047,hypothetical protein,2,2,1
+3199967,PA2844,hypothetical protein,2,2,0
+3195157,PA2840,ATP-dependent RNA helicase,2,2,0
+5174995,PA4617,hypothetical protein,2,2,0
+1472215,PA1360,hypothetical protein,2,2,0
+2211354,PA2019,multidrug efflux lipoprotein,2,2,0
+3942660,PA3523,resistance-nodulation-cell division (RND) efflux membrane fusion protein,2,2,1
+3820479,PA3414,hypothetical protein,2,3,0
+3306465,PA2946,hypothetical protein,2,2,0
+176909,pcaR,transcriptional regulator PcaR,2,2,0
+1451603,ansB,glutaminase-asparaginase,2,2,0
+25460,qor,oxygen-dependent quinone oxidoreductase,2,2,1
+2173168,pqqC,pyrroloquinoline-quinone synthase,2,2,1
+4031133,PA3595,major facilitator superfamily transporter,2,2,1
+3795936,nosR,regulatory protein NosR,2,2,0
+2940445,PA2597,hypothetical protein,2,2,0
+34259,betC,choline sulfatase,2,3,0
+2170009,exaC,NAD+ dependent aldehyde dehydrogenase ExaC,2,3,0
+2272727,fusA2,elongation factor G,2,2,2
+2016974,PA1857,hypothetical protein,2,2,0
+2015143,PA1856,cbb3-type cytochrome C oxidase subunit I,2,2,0
+4510552,PA4027a,hypothetical protein,2,2,0
+6192348,np20,transcriptional regulator,2,2,0
+1677659,PA1539,hypothetical protein,2,3,0
+2910533,PA2573,chemotaxis transducer,2,2,2
+4166301,PA3720,hypothetical protein,2,2,0
+1677877,PA1539,hypothetical protein,2,2,1
+2903416,PA2567,hypothetical protein,2,3,0
+4183125,PA3732,hypothetical protein,2,2,0
+374074,PA0332,hypothetical protein,2,2,0
+3041709,pfeA,ferric enterobactin receptor,2,2,2
+5224088,PA4656,hypothetical protein,2,2,2
+4686573,PA4189,aldehyde dehydrogenase,2,2,0
+2239136,PA2046,,2,2,0
+4698081,PA4199,acyl-CoA dehydrogenase,2,2,0
+3018372,PA2670,hypothetical protein,2,2,1
+4123036,PA3680,ribosomal RNA small subunit methyltransferase J,2,3,4
+4064821,adhC,alcohol dehydrogenase,2,2,0
+2177197,PA1991,iron-containing alcohol dehydrogenase,2,3,0
+1366648,PA1259,hypothetical protein,2,2,1
+5395941,fdhE,formate dehydrogenase subunit epsilon,2,3,3
+2064191,PA1893,hypothetical protein,1,1,1
+2054045,PA1884,transcriptional regulator,1,1,0
+4722876,PA4219,hypothetical protein,1,1,0
+2051369,PA1880,oxidoreductase,1,1,0
+2070776,phzA2,phenazine biosynthesis protein PhzA,1,1,0
+4683529,PA4186,hypothetical protein,1,1,0
+4701441,ddlA,D-alanine--D-alanine ligase,1,1,0
+1994998,PA1837,hypothetical protein,1,1,0
+4726605,fptA,Fe(III)-pyochelin outer membrane receptor,1,1,1
+2079352,PA1908,major facilitator superfamily transporter,1,2,2
+1982817,PA1823,NADH pyrophosphatase,1,1,0
+4739062,pchE,dihydroaeruginoic acid synthetase,1,1,1
+4720422,phzS,hypothetical protein,1,1,2
+2012069,PA1851,hypothetical protein,1,2,0
+1619033,PA1491,transporter,1,2,2
+5077489,PA4536,hypothetical protein,1,1,0
+1592386,PA1462,plasmid partitioning protein,1,1,1
+1589186,PA1458,two-component sensor,1,1,0
+5086383,PA4541,hypothetical protein,1,1,0
+1578758,PA1450,hypothetical protein,1,1,0
+1572054,PA1442,flagellar basal body protein FliL,1,1,0
+1523168,PA1400,pyruvate carboxylase,1,1,0
+1517766,PA1396,two-component sensor,1,1,0
+5140138,PA4589,hypothetical protein,1,1,0
+1478673,PA1365,siderophore receptor,1,1,1
+1464618,PA1350,hypothetical protein,1,1,0
+1433187,PA1322,TonB-dependent receptor,1,1,0
+1431678,cyoC,cytochrome o ubiquinol oxidase subunit III,1,1,1
+1424428,PA1313,major facilitator superfamily transporter,1,1,0
+1708797,PA1567,hypothetical protein,1,1,1
+5298122,PA4719,transporter,1,2,1
+1291569,PA1189,Zn-dependent metalloprotease,1,1,0
+1304966,PA1205,quercetin 2%2C3-dioxygenase,1,1,0
+5262685,PA4690,hypothetical protein,1,1,0
+1314641,PA1214,hypothetical protein,1,1,0
+5246415,PA4677,hypothetical protein,1,1,2
+5246018,PA4676,carbonic anhydrase,1,1,1
+1424227,PA1313,major facilitator superfamily transporter,1,2,0
+5244778,PA4675,TonB-dependent receptor,1,1,0
+1337604,PA1236,major facilitator superfamily transporter,1,1,1
+1371886,PA1263,hypothetical protein,1,1,0
+1389065,cobQ,cobyric acid synthase,1,1,0
+1392414,cobV,adenosylcobinamide-GDP ribazoletransferase,1,1,0
+1402865,PA1291,hypothetical protein,1,1,0
+5212855,upp,uracil phosphoribosyltransferase,1,1,0
+1422642,PA1312,transcriptional regulator,1,2,0
+1337370,PA1236,major facilitator superfamily transporter,1,1,0
+4795618,sbcD,exonuclease SbcD,1,1,1
+4814432,PA4291,hypothetical protein,1,2,0
+1896841,thrH,phosphoserine phosphatase,1,1,2
+4819665,PA4294,hypothetical protein,1,2,0
+1882705,PA1738,transcriptional regulator,1,1,1
+1882202,PA1737,3-hydroxyacyl-CoA dehydrogenase,1,1,1
+1878180,PA1735,hypothetical protein,1,1,0
+4842306,PA4313,hypothetical protein,1,2,0
+1865536,pscL,type III secretion system protein,1,2,0
+1851122,pcrD,type III secretory apparatus protein PcrD,1,2,1
+4846888,PA4318,hypothetical protein,1,1,0
+1843552,pscQ,type III secretion system protein,1,1,0
+4850217,PA4321,hypothetical protein,1,1,0
+4866670,PA4338,acyltransferase,1,1,1
+1804329,PA1656,hypothetical protein,1,1,1
+5056361,PA4515,hydroxylase,1,1,1
+5026296,PA4491,hypothetical protein,1,1,1
+5020811,PA4489,hypothetical protein,1,1,0
+1657637,xdhB,xanthine dehydrogenase,1,1,0
+1676346,PA1538,flavin-containing monooxygenase,1,1,0
+4968058,PA4435,acyl-CoA dehydrogenase,1,1,0
+1720350,gltA,citrate synthase,1,1,0
+4955464,PA4420,S-adenosyl-methyltransferase MraW,1,1,0
+4868341,PA4339,phospholipase,1,2,0
+4937006,PA4404,hypothetical protein,1,1,1
+1741687,PA1599,transcriptional regulator,1,1,0
+4914464,PA4383,camphor resistance protein CrcB,1,1,0
+4906805,PA4375,multidrug efflux protein,1,1,1
+1777120,kdpA,potassium-transporting ATPase subunit A,1,1,0
+4885167,PA4358,ferrous iron transporter B,1,1,0
+1778958,kdpB,potassium-transporting ATPase subunit B,1,1,3
+1780624,kdpD,two-component sensor KdpD,1,2,0
+4942847,ddlB,D-alanine--D-alanine ligase,1,1,2
+4043383,potC,polyamine ABC transporter permease PotC,1,1,0
+3040399,pfeA,ferric enterobactin receptor,1,1,0
+4038851,erdR,response regulator ErdR,1,1,0
+3056546,PA2701,major facilitator superfamily transporter,1,1,0
+3064099,PA2710,hypothetical protein,1,1,2
+4002724,mmsA,methylmalonate-semialdehyde dehydrogenase,1,2,0
+4000260,PA3568,propionyl-CoA synthetase,1,1,0
+3988421,PA3559,nucleotide sugar dehydrogenase,1,1,0
+2391109,PA2167,hypothetical protein,1,1,0
+3973106,algL,alginate lyase,1,1,0
+3970438,algG,alginate-c5-mannuronan-epimerase AlgG,1,1,0
+3177126,PA2824,sensor/response regulator hybrid protein,1,1,0
+3185624,tpm,thiopurine S-methyltransferase,1,2,0
+3187591,PA2835,major facilitator superfamily transporter,1,1,2
+3941075,PA3522,resistance-nodulation-cell division (RND) efflux transporter,1,1,0
+3201170,PA2846,transcriptional regulator,1,1,1
+3217159,PA2865,glycosylase,1,1,4
+3888758,pheC,cyclohexadienyl dehydratase,1,1,0
+3976915,algJ,alginate o-acetylase AlgJ,1,1,0
+2819589,PA2502,hypothetical protein,1,1,0
+4191893,PA3739,sodium/hydrogen antiporter,1,1,0
+4189376,hom,homoserine dehydrogenase,1,1,0
+2879090,PA2548,hypothetical protein,1,1,1
+2879222,PA2548,hypothetical protein,1,1,0
+4167317,PA3722,hypothetical protein,1,1,2
+4130029,ppc,phosphoenolpyruvate carboxylase,1,2,0
+4129077,ppc,phosphoenolpyruvate carboxylase,1,1,2
+2933423,PA2590,hypothetical protein,1,1,1
+3033980,PA2684,hypothetical protein,1,1,2
+4123910,PA3681,hypothetical protein,1,1,1
+2940262,PA2597,hypothetical protein,1,1,0
+2963912,clpA,ATP-binding protease component ClpA,1,1,1
+4111089,PA3672,ABC transporter ATP-binding protein,1,1,0
+4103153,PA3663,hypothetical protein,1,2,0
+4087968,PA3649,zinc metalloprotease,1,1,0
+3002030,PA2653,transporter,1,1,1
+3030109,PA2682,hypothetical protein,1,1,0
+3032595,PA2684,hypothetical protein,1,1,0
+4127784,ppc,phosphoenolpyruvate carboxylase,1,1,0
+3780675,PA3372,carbon-phosphorus lyase complex accessory protein,1,1,1
+3387093,PA3024,carbohydrate kinase,1,1,1
+3759363,PA3346,two-component response regulator,1,1,0
+3402459,PA3039,transporter,1,1,0
+3421465,PA3057,hypothetical protein,1,1,1
+3450115,PA3076,hypothetical protein,1,1,1
+3477581,xcpY,type II secretion system protein L,1,1,0
+3478635,xcpW,type II secretion system protein J,1,2,2
+3885936,PA3472,hypothetical protein,1,1,0
+3712393,PA3310,hypothetical protein,1,1,1
+3505908,PA3123,hypothetical protein,1,1,0
+3521609,uvrB,excinuclease ABC subunit B,1,1,0
+3705897,PA3306,hypothetical protein,1,1,2
+3524357,PA3140,hypothetical protein,1,1,0
+3685797,PA3293,hypothetical protein,1,1,0
+3565198,PA3175,formimidoylglutamase,1,1,0
+3630472,PA3242,lipid A biosynthesis lauroyl acyltransferase,1,1,0
+3625763,PA3238,hypothetical protein,1,1,0
+3718973,PA3316,ABC transporter permease,1,1,0
+3257063,cobJ,precorrin-3 methylase CobJ,1,2,0
+3285020,PA2929,hypothetical protein,1,1,1
+3293579,PA2938,transporter,1,1,1
+3298896,PA2942,magnesium chelatase,1,1,2
+3299264,PA2942.1,,1,1,0
+3817290,hasR,heme uptake outer membrane receptor HasR,1,1,2
+3815986,hasR,heme uptake outer membrane receptor HasR,1,1,1
+3815788,hasR,heme uptake outer membrane receptor HasR,1,1,0
+3801964,nosL,acessory protein NosL,1,1,0
+3369049,PA3009,hypothetical protein,1,2,0
+3801078,nosF,copper ABC transporter ATP-binding protein,1,1,0
+3341468,PA2984,hypothetical protein,1,1,3
+3341568,PA2984,hypothetical protein,1,1,1
+3341845,PA2984,hypothetical protein,1,1,0
+3341973,PA2984,hypothetical protein,1,1,1
+3797598,nosZ,nitrous-oxide reductase,1,1,0
+3343447,PA2985,hypothetical protein,1,1,0
+3347251,PA2989,hypothetical protein,1,1,0
+3364374,PA3003,hypothetical protein,1,1,0
+3801084,nosF,copper ABC transporter ATP-binding protein,1,1,1
+4505079,PA4023,transporter,1,1,2
+2303777,PA2092,major facilitator superfamily transporter,1,2,3
+4496520,PA4016,hypothetical protein,1,1,0
+2344610,cupA3,usher CupA3,1,1,0
+2346043,cupA3,usher CupA3,1,1,0
+2350443,PA2135,transporter,1,2,0
+2354170,PA2138,multifunctional non-homologous end joining protein LigD,1,3,0
+2355852,PA2139,,1,2,1
+2808037,mexT,transcriptional regulator MexT,1,1,1
+4446780,PA3968,pseudouridine synthase,1,1,0
+2379699,PA2160,glycosyl hydrolase,1,1,1
+4443935,PA3963a,hypothetical protein,1,1,2
+4436988,PA3957,short-chain dehydrogenase,1,1,1
+1290050,PA1188,hypothetical protein,1,1,1
+2392110,PA2168,hypothetical protein,1,2,2
+4430286,PA3949,hypothetical protein,1,1,0
+2401052,PA2179,hypothetical protein,1,1,0
+4426143,rocS1,two-component sensor,1,1,1
+2377881,PA2158,alcohol dehydrogenase,1,1,2
+4659353,PA4163,amidase,1,1,0
+2114230,PA1933,hydroxylase large subunit,1,1,0
+4642131,PA4148,short-chain dehydrogenase,1,1,0
+2179133,ercS,sensor histidine kinase,1,1,2
+4574615,hpaA,4-hydroxyphenylacetate 3-monooxygenase large subunit,1,1,1
+4567585,cupB3,usher CupB3,1,1,2
+2193289,PA2005,transcriptional regulator,1,2,0
+2207318,PA2017,hypothetical protein,1,1,0
+2216729,gor,glutathione reductase,1,1,5
+4506976,PA4025,ethanolamine ammonia-lyase small subunit,1,2,0
+2230048,PA2039,hypothetical protein,1,1,0
+2230135,PA2039,hypothetical protein,1,1,1
+2232832,PA2041,amino acid permease,1,1,1
+2245755,PA2051,transmembrane sensor,1,1,0
+4524424,PA4041,hypothetical protein,1,1,0
+2280718,PA2075,hypothetical protein,1,1,1
+4510122,PA4027a,hypothetical protein,1,1,1
+2290211,kynU,kynureninase KynU,1,2,1
+4509603,PA4027a,hypothetical protein,1,1,1
+2217615,gor,glutathione reductase,1,2,1
+4304397,exoS,exoenzyme S,1,1,1
+2562519,PA2323,glyceraldehyde-3-phosphate dehydrogenase,1,1,0
+2577276,PA2335,TonB-dependent receptor,1,1,0
+2579115,PA2335,TonB-dependent receptor,1,1,0
+2581685,mtlR,transcriptional regulator MtlR,1,1,1
+4288026,PA3830,transcriptional regulator,1,3,1
+2596168,PA2349,hypothetical protein,1,1,1
+2611755,PA2361,hypothetical protein,1,1,0
+2611980,PA2361,hypothetical protein,1,1,1
+2417336,PA2197,hypothetical protein,1,1,0
+2698664,treA,trehalase,1,1,1
+2704267,PA2420,porin,1,1,1
+2704776,PA2421,hypothetical protein,1,1,0
+4241967,PA3782,transcriptional regulator,1,1,1
+4238725,PA3779,hypothetical protein,1,1,1
+4221456,PA3765,hypothetical protein,1,2,2
+2788314,gtdA,gentisate 1%2C2-dioxygenase,1,1,0
+2802206,PA2483,hypothetical protein,1,1,2
+2807546,mexT,transcriptional regulator MexT,1,1,2
+4246299,PA3789,hypothetical protein,1,1,2
+2422405,PA2203,amino acid permease,1,1,0
+4408929,PA3933,choline transporter,1,1,0
+4396243,PA3923,hypothetical protein,1,1,0
+2454841,pslA,biofilm formation protein PslA,1,1,5
+2456105,pslB,biofilm formation protein PslB,1,1,2
+2465237,pslJ,biofilm formation protein PslJ,1,1,0
+4384165,moeA1,molybdenum cofactor biosynthesis protein A,1,1,1
+4379812,eddA,extracelullar DNA degradation protein EddA,1,1,1
+2473300,bkdA1,2-oxoisovalerate dehydrogenase subunit alpha,1,1,0
+2547042,PA2308,ABC transporter ATP-binding protein,1,1,0
+2492635,PA2263,2-hydroxyacid dehydrogenase,1,2,0
+4359772,PA3893,hypothetical protein,1,1,0
+2502132,pbpC,penicillin-binding protein 3A,1,1,0
+4352835,nhaP,Na+/H+ antiporter NhaP,1,1,0
+4339463,narG,respiratory nitrate reductase subunit alpha,1,1,0
+2513491,PA2285,hypothetical protein,1,1,1
+2516473,PA2289,hypothetical protein,1,1,0
+4324877,dauA,FAD-dependent catabolic D-arginine dehydrogenase DauA,1,1,1
+4318398,PA3859,carboxylesterase,1,1,0
+2482672,pvcA,paerucumarin biosynthesis protein PvcA,1,1,1
+435938,PA0394,hypothetical protein,1,1,0
+780400,toxR,transcriptional regulator ToxR,1,1,2
+195721,PA0172,hypothetical protein,1,2,2
+780947,toxR,transcriptional regulator ToxR,1,1,0
+5909923,PA5248,hypothetical protein,1,1,0
+5702361,PA5062,hypothetical protein,1,1,0
+5700823,phaF,polyhydroxyalkanoate synthesis protein PhaF,1,1,0
+830594,nadB,L-aspartate oxidase,1,1,0
+207945,atsA,arylsulfatase,1,1,0
+5434952,PA4842,hypothetical protein,1,1,0
+5384744,PA4799,hypothetical protein,1,1,0
+6208535,PA5515,hypothetical protein,1,1,0
+5445556,prmA,50S ribosomal protein L11 methyltransferase,1,1,0
+5938027,cyaA,adenylate cyclase,1,1,0
+5938264,cyaA,adenylate cyclase,1,1,0
+5950228,PA5285,hypothetical protein,1,1,0
+5659457,PA5029,transcriptional regulator,1,1,0
+244313,PA0216,malonate transporter MadM,1,1,0
+5950234,PA5285,hypothetical protein,1,3,0
+5953607,PA5290,hypothetical protein,1,1,1
+5467564,PA4869,hypothetical protein,1,1,0
+216822,PA0189,porin,1,1,0
+5390869,PA4805,hypothetical protein,1,1,0
+1113297,PA1027,aldehyde dehydrogenase,1,1,0
+468716,PA0421,hypothetical protein,1,1,0
+5391212,PA4805,hypothetical protein,1,1,0
+717005,PA0664,hypothetical protein,1,1,0
+717062,PA0664,hypothetical protein,1,1,0
+5392013,PA4806,transcriptional regulator,1,1,0
+729368,PA0669,error-prone DNA polymerase,1,1,0
+5393172,selB,selenocysteine-specific elongation factor,1,1,0
+731128,PA0670,hypothetical protein,1,1,0
+1083508,pqsE,thioesterase PqsE,1,2,0
+450729,pilI,twitching motility protein PilI,1,1,0
+742035,PA0685,type II secretion system protein,1,2,2
+450653,pilI,twitching motility protein PilI,1,1,1
+1091885,PA1007,hypothetical protein,1,1,0
+764158,PA0692,hypothetical protein,1,1,0
+6226939,PA5532,,1,1,0
+5727643,PA5089,hypothetical protein,1,1,0
+1084873,phnA,anthranilate synthase component I,1,2,0
+1084173,phnA,anthranilate synthase component I,1,1,0
+1083624,pqsE,thioesterase PqsE,1,1,0
+442080,PA0400,cystathionine gamma-lyase,1,1,0
+6246123,PA5551,hypothetical protein,1,2,0
+5960743,PA5294,multidrug efflux protein NorA,1,1,1
+891351,PA0813,hypothetical protein,1,1,0
+977973,aruC,acetylornithine aminotransferase,1,1,0
+5977831,PA5309,oxidoreductase,1,1,1
+5984340,PA5313,omega amino acid--pyruvate transaminase,1,1,0
+313795,PA0279,transcriptional regulator,1,1,0
+6064572,cdhA,3-hydroxybutyryl-CoA dehydrogenase,1,1,0
+5999141,PA5327,oxidoreductase,1,1,1
+316532,cysT,sulfate transporter CysT,1,1,0
+320584,PA0285,hypothetical protein,1,1,2
+392840,PA0349,hypothetical protein,1,1,0
+344527,PA0305,hypothetical protein,1,1,0
+6012174,oxyR,transcriptional regulator,1,1,0
+6055220,PA5377,ABC transporter permease,1,1,0
+915049,PA0840,oxidoreductase,1,1,0
+350059,PA0308,hypothetical protein,1,1,0
+5583069,thiC,thiamine biosynthesis protein ThiC,1,1,0
+5582256,thiC,thiamine biosynthesis protein ThiC,1,2,1
+5564184,fimW,cyclic-di-GMP receptor FimW,1,1,1
+5565388,fimW,cyclic-di-GMP receptor FimW,1,1,1
+934585,PA0855,hypothetical protein,1,1,0
+6060133,PA5381,hypothetical protein,1,1,0
+252989,PA0223,dihydrodipicolinate synthetase,1,1,1
+5954328,PA5290,hypothetical protein,1,1,0
+6188463,nrdJb,hypothetical protein,1,1,0
+265292,pcaK,4-hydroxybenzoate transporter PcaK,1,1,2
+265629,pcaK,4-hydroxybenzoate transporter PcaK,1,1,0
+265869,pcaK,4-hydroxybenzoate transporter PcaK,1,1,0
+875815,PA0797,transcriptional regulator,1,1,2
+383691,PA0340,hypothetical protein,1,1,0
+5500052,mdlC,benzoylformate decarboxylase,1,1,1
+274186,PA0242,hypothetical protein,1,1,0
+5523605,PA4924,hypothetical protein,1,2,2
+1018417,pirA,outer membrane receptor FepA,1,2,0
+290308,PA0259,hypothetical protein,1,1,1
+5503084,vanA,vanillate O-demethylase oxygenase,1,1,0
+5505186,PA4906,transcriptional regulator,1,1,1
+294001,PA0262,hypothetical protein,1,1,0
+880098,PA0801,hypothetical protein,1,1,1
+302842,PA0267,hypothetical protein,1,1,0
+1003766,PA0919,hypothetical protein,1,1,1
+305755,PA0269,hypothetical protein,1,1,0
+884835,ampDh3,protein AmpDh3,1,1,3
+312130,PA0277,hypothetical protein,1,1,0
+1019049,pirA,outer membrane receptor FepA,1,1,0
+5837654,PA5185,hypothetical protein,1,1,0
+6100829,purU2,formyltetrahydrofolate deformylase,1,1,0
+1150049,PA1062,hypothetical protein,1,1,0
+660037,PA0599,hypothetical protein,1,1,2
+1278076,phoP,two-component response regulator PhoP,1,1,1
+6093743,PA5414,hypothetical protein,1,1,0
+5855766,PA5201,hypothetical protein,1,1,0
+662649,PA0600,two-component sensor,1,1,1
+5375468,PA4786,3-ketoacyl-ACP reductase,1,1,1
+72120,PA0057,hypothetical protein,1,1,0
+5871830,gcvT1,glycine cleavage system aminomethyltransferase T,1,1,0
+6155290,PA5466,hypothetical protein,1,1,1
+5876683,PA5219,hypothetical protein,1,1,1
+5372232,PA4784,transcriptional regulator,1,1,1
+1282466,PA1181,sensor protein,1,1,1
+1283205,PA1182,transcriptional regulator,1,1,0
+1283630,PA1182,transcriptional regulator,1,1,0
+1148256,PA1060,hypothetical protein,1,1,0
+622521,PA0566,hypothetical protein,1,2,0
+633505,PA0575,hypothetical protein,1,2,0
+5866568,PA5210,secretion pathway ATPase,1,1,0
+1230931,PA1139,hypothetical protein,1,1,0
+516391,PA0458,major facilitator superfamily transporter,1,1,0
+6126296,PA5441,hypothetical protein,1,1,0
+5298276,PA4719,transporter,1,1,1
+536020,PA0475,transcriptional regulator,1,1,2
+6152411,PA5463,hypothetical protein,1,1,1
+6113492,PA5431,transcriptional regulator,1,1,0
+6144408,rmd,oxidoreductase Rmd,1,1,0
+1237479,PA1145,transcriptional regulator,1,1,0
+1200775,PA1108,major facilitator superfamily transporter,1,1,2
+1198015,PA1106,hypothetical protein,1,1,0
+1196005,PA1103,flagellar assembly protein FliH,1,2,1
+609959,PA0550,hypothetical protein,1,1,1
+1167116,flgE,flagellar hook protein FlgE,1,1,1
+6141476,wzm,LPS efflux transporter membrane protein,1,1,0
+97055,PA0079,hypothetical protein,1,1,0
+579938,nirS,nitrite reductase,1,1,0
+63081,PA0049,hypothetical protein,1,1,3
+493971,PA0440,oxidoreductase,1,1,1
+5382141,PA4796,hypothetical protein,1,1,0
+5850536,PA5198,LD-carboxypeptidase,1,1,0
+1834302,PA1684,acireductone dioxygenase,1,1,1
+6080236,PA5400,electron transfer flavoprotein subunit alpha,1,1,0
+1135924,PA1048,hypothetical protein,1,1,0
+6169269,PA5478,hypothetical protein,1,1,0
+588648,PA0529,hypothetical protein,1,1,0
+5840877,PA5187,acyl-CoA dehydrogenase,1,1,1
+5381200,PA4794,hypothetical protein,1,1,0
+5850014,rimK,ribosomal protein S6 modification protein,1,2,4
+4325713,PA3865,amino acid binding protein,0,0,0
+4325018,dauR,transcriptional regulator,0,0,1
+4090788,cdsA,phosphatidate cytidylyltransferase,0,0,0
+4096763,glnD,bifunctional uridylyltransferase/uridylyl-removing protein,0,0,0
+4098584,glnD,bifunctional uridylyltransferase/uridylyl-removing protein,0,0,0
+4102243,PA3661,hypothetical protein,0,0,0
+4163322,PA3716,hypothetical protein,0,0,0
+4360980,PA3893,hypothetical protein,0,0,0
+5863957,PA5209,hypothetical protein,0,0,0
+4164415,PA3718,major facilitator superfamily transporter,0,1,1
+4362906,PA3894,hypothetical protein,0,0,0
+4165534,PA3718,major facilitator superfamily transporter,0,0,0
+6028562,phoR,two-component sensor PhoR,0,0,0
+5959305,PA5293,transcriptional regulator,0,0,0
+5864460,PA5209,hypothetical protein,0,0,0
+5958694,PA5293,transcriptional regulator,0,0,0
+4317193,PA3858,amino acid-binding protein,0,0,0
+4087962,PA3649,zinc metalloprotease,0,0,0
+4087597,PA3649,zinc metalloprotease,0,0,0
+4087746,PA3649,zinc metalloprotease,0,0,0
+4166659,nalC,transcriptional regulator,0,0,0
+4087704,PA3649,zinc metalloprotease,0,0,0
+4158750,spdH,spermidine dehydrogenase SpdH,0,0,0
+6003294,PA5333,hypothetical protein,0,0,0
+4123025,PA3680,ribosomal RNA small subunit methyltransferase J,0,0,0
+4122076,PA3679,hypothetical protein,0,0,1
+5993209,algC,phosphomannomutase,0,0,0
+5992374,algC,phosphomannomutase,0,0,0
+4120243,PA3677,resistance-nodulation-cell division (RND) efflux membrane fusion protein,0,0,0
+5992130,algC,phosphomannomutase,0,0,0
+5990704,dut,deoxyuridine 5'-triphosphate nucleotidohydrolase,0,0,0
+4117803,PA3676,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+4117080,PA3676,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+4124983,PA3683,hypothetical protein,0,0,0
+4316521,pcs,phosphatidylcholine synthase,0,3,0
+4111919,PA3672,ABC transporter ATP-binding protein,0,0,0
+4158203,spdH,spermidine dehydrogenase SpdH,0,0,0
+4356831,PA3890,ABC transporter permease,0,0,0
+5853846,PA5201,hypothetical protein,0,0,0
+5856668,gshA,glutamate--cysteine ligase,0,0,0
+6022655,glcD,glycolate oxidase subunit GlcD,0,0,0
+4135881,PA3693,hypothetical protein,0,1,1
+6024790,PA5357,hypothetical protein,0,0,0
+4138206,PA3697,hypothetical protein,0,0,0
+5861089,argE,acetylornithine deacetylase,0,0,0
+4143599,prfB,peptide chain release factor 1,0,0,0
+5861969,PA5207,phosphate transporter,0,0,1
+4109575,PA3670,hypothetical protein,0,0,1
+5862737,PA5207,phosphate transporter,0,0,0
+4158227,spdH,spermidine dehydrogenase SpdH,0,0,1
+5988546,PA5318,hypothetical protein,0,1,0
+5896643,PA5237,3-octaprenyl-4-hydroxybenzoate carboxy-lyase,0,0,0
+4240512,PA3781,transporter,0,0,1
+5882095,pepP,aminopeptidase,0,0,0
+4235119,PA3776,transcriptional regulator,0,0,5
+4234824,PA3776,transcriptional regulator,0,0,0
+4273363,cysE,O-acetylserine synthase,0,0,0
+5902444,ppk,polyphosphate kinase,0,0,0
+5902732,ppk,polyphosphate kinase,0,0,0
+5953769,PA5290,hypothetical protein,0,0,0
+4277590,secD,preprotein translocase subunit SecD,0,0,0
+4227334,guaB,inosine 5'-monophosphate dehydrogenase,0,0,0
+4226607,guaA,GMP synthase,0,0,0
+4280446,tgt,queuine tRNA-ribosyltransferase,0,0,1
+4280983,queA,S-adenosylmethionine--tRNA ribosyltransferase-isomerase,0,0,0
+5881044,ubiH,2-octaprenyl-6-methoxyphenyl hydroxylase,0,0,0
+4224946,PA3768,metallo-oxidoreductase,0,0,0
+5880406,PA5222,hypothetical protein,0,0,1
+4228480,guaB,inosine 5'-monophosphate dehydrogenase,0,0,0
+4261395,hisS,histidine--tRNA ligase,0,0,0
+4257108,PA3798,aminotransferase,0,0,5
+5890205,PA5232,hypothetical protein,0,0,0
+4249088,oprC,copper transport outer membrane porin OprC,0,0,0
+4246656,PA3789,hypothetical protein,0,0,0
+4263531,PA3804,hypothetical protein,0,0,0
+5888526,PA5231,ABC transporter ATP-binding protein/permease,0,0,0
+4263722,PA3804,hypothetical protein,0,0,0
+4245927,PA3788,hypothetical protein,0,0,0
+5891516,PA5233,flagellar basal body protein FliL,0,0,1
+4266138,PA3806,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,0,0,0
+5892199,PA5234,oxidoreductase,0,0,1
+5895209,PA5236,CDP-6-deoxy-delta-3%2C4-glucoseen reductase,0,0,0
+5888193,PA5231,ABC transporter ATP-binding protein/permease,0,0,0
+5895332,PA5237,3-octaprenyl-4-hydroxybenzoate carboxy-lyase,0,0,0
+5886860,PA5230,ABC transporter permease,0,0,0
+5896349,PA5237,3-octaprenyl-4-hydroxybenzoate carboxy-lyase,0,0,0
+4267661,fdx2,(2Fe-2S) ferredoxin,0,0,0
+4265135,pilF,type 4 fimbrial biogenesis protein PilF,0,0,0
+4192886,PA3739,sodium/hydrogen antiporter,0,0,5
+4290712,holC,DNA polymerase III subunit chi,0,0,0
+4187775,thrC,threonine synthase,0,0,0
+5868920,gcvP1,glycine dehydrogenase,0,0,0
+4185687,PA3734,hypothetical protein,0,0,0
+4185297,PA3733a,hypothetical protein,0,0,0
+4184445,PA3733,hypothetical protein,0,0,0
+4290890,PA3833,hypothetical protein,0,0,0
+4288284,PA3830,transcriptional regulator,0,0,1
+4293531,valS,valine--tRNA ligase,0,0,0
+5957501,pchP,phosphorylcholine phosphatase,0,0,1
+4298831,PA3837,ABC transporter permease,0,0,0
+4178753,PA3728,hypothetical protein,0,0,0
+4172463,recJ,single-stranded-DNA-specific exonuclease RecJ,0,0,1
+4299246,PA3838,ABC transporter ATP-binding protein,0,0,0
+4168385,PA3723,FMN oxidoreductase,0,0,0
+5958164,pchP,phosphorylcholine phosphatase,0,0,0
+4291014,PA3833,hypothetical protein,0,0,0
+5913312,PA5252,ABC transporter ATP-binding protein,0,0,0
+5917123,algQ,anti-RNA polymerase sigma 70 factor,0,0,0
+4208642,PA3758,N-acetylglucosamine-6-phosphate deacetylase,0,0,0
+4207729,PA3757,transcriptional regulator,0,0,0
+5918152,dsbH,disulfide bond formation protein,0,0,0
+5922898,algR,alginate biosynthesis regulatory protein AlgR,0,0,0
+4205825,PA3754,hypothetical protein,0,0,0
+4201556,PA3749,major facilitator superfamily transporter,0,0,0
+5870279,gcvP1,glycine dehydrogenase,0,0,0
+5923599,algZ,alginate biosynthesis protein AlgZ/FimS,0,0,1
+5934554,corA,magnesium/cobalt transporter,0,0,1
+4290666,holC,DNA polymerase III subunit chi,0,0,0
+4198280,ffh,signal recognition particle protein Ffh,0,0,0
+4196518,rimM,ribosome maturation factor RimM,0,0,0
+5934599,corA,magnesium/cobalt transporter,0,0,0
+4195907,trmD,tRNA (guanine-N(1)-)-methyltransferase,0,0,0
+4194847,PA3741,acyl-CoA thioesterase,0,0,0
+4193132,PA3739,sodium/hydrogen antiporter,0,0,0
+4199171,PA3747,hypothetical protein,0,0,0
+3797973,nosZ,nitrous-oxide reductase,0,0,0
+6176892,ampDh2,protein AmpDh2,0,0,0
+20313,fmt,methionyl-tRNA formyltransferase,0,0,0
+24082,PA0022,threonylcarbamoyl-AMP synthase,0,0,0
+3797028,nosZ,nitrous-oxide reductase,0,0,1
+26034,hemF,coproporphyrinogen III oxidase,0,0,0
+28016,plcB,phospholipase C,0,0,1
+3793206,PA3388,S-adenosylmethionine-dependent methyltransferase RcsF,0,0,1
+3789893,PA3383,phosphonate ABC transporter substrate-binding protein,0,0,0
+41170,PA0040,hypothetical protein,0,0,1
+4362540,PA3894,hypothetical protein,0,0,0
+59344,exoT,exoenzyme T,0,0,1
+3782330,PA3374,hypothetical protein,0,0,0
+3781538,PA3373,hypothetical protein,0,0,0
+3778923,PA3368,acetyltransferase,0,0,0
+3778698,PA3368.1,,0,0,0
+3774590,amiC,aliphatic amidase expression-regulating protein,0,0,0
+60032,exoT,exoenzyme T,0,0,0
+3770976,PA3359,hypothetical protein,0,0,0
+3763758,PA3353,hypothetical protein,0,0,0
+65421,PA0050,hypothetical protein,0,0,2
+3787491,PA3381,transcriptional regulator,0,0,0
+3840737,PA3432,hypothetical protein,0,0,1
+6223328,PA5530,MFS dicarboxylate transporter,0,0,0
+3836795,PA3427,short-chain dehydrogenase,0,0,0
+3832510,PA3422,hypothetical protein,0,0,0
+6223507,PA5530,MFS dicarboxylate transporter,0,0,0
+3830724,PA3421,hypothetical protein,0,0,1
+3827049,PA3420,transcriptional regulator,0,0,0
+6228252,PA5535,hypothetical protein,0,0,1
+6231382,amiA,N-acetylmuramoyl-L-alanine amidase,0,0,0
+3818519,PA3409,transmembrane sensor,0,0,0
+6255973,soj,chromosome partitioning protein Soj,0,0,0
+3816799,hasR,heme uptake outer membrane receptor HasR,0,0,1
+6236674,PA5544,hypothetical protein,0,0,0
+6239500,PA5546,hypothetical protein,0,0,0
+3811851,hasE,metalloprotease secretion protein,0,0,0
+3810617,hasE,metalloprotease secretion protein,0,0,0
+3809343,PA3404,hypothetical protein,0,0,2
+6239794,PA5546,hypothetical protein,0,0,1
+6246174,PA5551,hypothetical protein,0,0,0
+3799207,nosD,copper-binding periplasmic protein,0,0,0
+6254327,atpB,ATP synthase subunit A,0,0,0
+6255723,spoOJ,chromosome partitioning protein,0,0,0
+6235233,PA5542,hypothetical protein,0,0,1
+3706604,PA3307,hypothetical protein,0,0,0
+81159,PA0069,hypothetical protein,0,0,0
+3698449,fadD2,long-chain-fatty-acid--CoA ligase,0,0,1
+82149,PA0069,hypothetical protein,0,0,0
+3695677,fadD1,long-chain-fatty-acid--CoA ligase,0,0,0
+88094,ppkA,serine/threonine protein kinase PpkA,0,0,0
+3685581,PA3292,hypothetical protein,0,0,1
+3682749,PA3290,hypothetical protein,0,0,1
+3680535,PA3288,hypothetical protein,0,0,0
+88438,ppkA,serine/threonine protein kinase PpkA,0,0,0
+3754705,PA3343,hypothetical protein,0,0,0
+94178,icmF1,type VI secretion protein IcmF,0,0,0
+3654855,PA3267,hypothetical protein,0,0,0
+3651960,PA3263,recombination associated protein RdgC,0,0,0
+3648318,PA3261,hypothetical protein,0,0,0
+3639006,PA3252,ABC transporter permease,0,0,0
+3636038,PA3249,transcriptional regulator,0,0,0
+3633934,PA3247,aminopeptidase,0,0,0
+98405,fha1,Fha domain-containing protein,0,0,1
+3630592,PA3242,lipid A biosynthesis lauroyl acyltransferase,0,0,0
+99711,fha1,Fha domain-containing protein,0,0,0
+3630232,PA3242,lipid A biosynthesis lauroyl acyltransferase,0,0,0
+89588,ppkA,serine/threonine protein kinase PpkA,0,0,0
+3753494,PA3342,hypothetical protein,0,0,0
+3749206,plpD,patatin-like protein,0,0,0
+3747744,plpD,patatin-like protein,0,0,0
+69812,PA0054,RNA 2'-phosphotransferase-like protein,0,0,1
+3736431,PA3327,non-ribosomal peptide synthetase,0,0,0
+3736044,PA3327,non-ribosomal peptide synthetase,0,1,0
+3726989,PA3324,short-chain dehydrogenase,0,0,0
+3726031,PA3323,hypothetical protein,0,1,1
+3724003,PA3321,transcriptional regulator,0,0,0
+75120,PA0062,hypothetical protein,0,0,0
+3706631,PA3307,hypothetical protein,0,0,0
+3720775,plcN,non-hemolytic phospholipase C,0,0,1
+76353,PA0063,hypothetical protein,0,0,0
+3718621,PA3316,ABC transporter permease,0,0,0
+3717448,PA3314,phosphonates ABC transporter ATP-binding protein,0,0,1
+3712674,PA3311,signaling protein,0,0,3
+77372,PA0064,hypothetical protein,0,1,0
+3709293,PA3308,RNA polymerase-associated protein RapA,0,0,0
+3708357,PA3308,RNA polymerase-associated protein RapA,0,0,0
+3707264,PA3308,RNA polymerase-associated protein RapA,0,0,2
+3706835,PA3307,hypothetical protein,0,0,0
+81130,PA0069,hypothetical protein,0,0,0
+3723021,PA3320,hypothetical protein,0,0,0
+4035762,PA3601,50S ribosomal protein L31 type B,0,0,0
+4035234,PA3599,transcriptional regulator,0,0,0
+4033581,PA3597,amino acid permease,0,0,1
+4026620,PA3592,hypothetical protein,0,0,1
+4026449,PA3592,hypothetical protein,0,0,2
+6065131,cdhC,carnitine dehydrogenase,0,0,0
+4025956,PA3592,hypothetical protein,0,0,0
+4021468,PA3588,porin,0,0,1
+4019032,PA3586,hydrolase,0,0,0
+4016456,glpD,glycerol-3-phosphate dehydrogenase,0,0,0
+3843706,PA3435,flavodoxin,0,0,0
+4012306,PA3580,hypothetical protein,0,0,0
+4005919,PA3573,major facilitator superfamily transporter,0,0,0
+6065302,cdhC,carnitine dehydrogenase,0,0,0
+4001515,mmsB,3-hydroxyisobutyrate dehydrogenase,0,0,0
+6068513,PA5390,acetylornithine deacetylase,0,0,1
+3993436,fruI,PTS system fructose-specific transporter subunit FruI,0,0,0
+3991465,fruK,1-phosphofructokinase,0,0,0
+3990859,fruK,1-phosphofructokinase,0,0,0
+3986177,arnT,4-amino-4-deoxy-L-arabinose lipid A transferase,0,0,0
+6071044,PA5393,hypothetical protein,0,0,0
+3975955,algJ,alginate o-acetylase AlgJ,0,0,4
+4013469,glpF,glycerol uptake facilitator protein,0,0,0
+6030731,PA5363,hypothetical protein,0,0,0
+4084848,PA3647,hypothetical protein,0,0,0
+4081685,lpxB,lipid-A-disaccharide synthase,0,0,0
+4068004,ygbP,2-C-methyl-D-erythritol 4-phosphate cytidylyltransferase,0,0,0
+4064951,adhC,alcohol dehydrogenase,0,0,1
+6031752,PA5364,two-component response regulator,0,0,3
+4061272,surE,5'-nucleotidase SurE,0,0,1
+6032229,PA5364,two-component response regulator,0,0,0
+4059898,PA3623,hypothetical protein,0,0,1
+4054858,mutS,DNA mismatch repair protein MutS,0,0,0
+4037054,PA3602,hypothetical protein,0,0,0
+4047790,PA3613,hypothetical protein,0,0,0
+4046521,PA3613,hypothetical protein,0,0,0
+6033575,pstB,phosphate ABC transporter ATP-binding protein,0,0,0
+4043805,potC,polyamine ABC transporter permease PotC,0,0,0
+6058220,sdaB,L-serine dehydratase,0,0,0
+4039589,PA3605,hypothetical protein,0,0,0
+6058883,gbdR,protein GbdR,0,1,0
+6059121,gbdR,protein GbdR,0,0,2
+4039001,erdR,response regulator ErdR,0,0,0
+4038301,dgkA,diacylglycerol kinase,0,0,0
+6061920,PA5383,hypothetical protein,0,1,0
+4053443,PA3619,hypothetical protein,0,0,0
+3912388,PA3493,electron transport complex subunit G,0,0,2
+3912169,PA3493,electron transport complex subunit G,0,0,0
+6208466,PA5515,hypothetical protein,0,0,0
+3911015,PA3492,electron transport complex subunit D,0,0,0
+3910944,PA3492,electron transport complex subunit D,0,0,0
+3909882,PA3491,electron transport complex subunit C,0,0,0
+3886733,PA3473,chloramphenicol-sensitive protein RarD,0,0,0
+3884942,PA3471,NAD-dependent malic enzyme,0,0,1
+3883837,PA3471,NAD-dependent malic enzyme,0,0,0
+6212656,PA5519,acyl-CoA thioesterase,0,0,2
+3974105,algL,alginate lyase,0,0,3
+3869436,PA3460,acetyltransferase,0,0,0
+3867917,PA3460,acetyltransferase,0,0,2
+3863896,PA3456,tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC,0,0,0
+3863530,PA3456,tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC,0,0,0
+3863198,PA3456,tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC,0,0,0
+3862598,PA3456,tRNA 5-methylaminomethyl-2-thiouridine biosynthesis bifunctional protein MnmC,0,0,0
+3860884,PA3455,hypothetical protein,0,0,0
+3855119,PA3449,hypothetical protein,0,0,1
+3854021,PA3448,ABC transporter permease,0,0,0
+6220571,PA5528,hypothetical protein,0,0,0
+3843961,PA3435,flavodoxin,0,0,1
+6216857,PA5523,aminotransferase,0,0,0
+6183150,PA5492,ribosome biogenesis GTP-binding protein YsxC,0,0,0
+3969964,algG,alginate-c5-mannuronan-epimerase AlgG,0,0,1
+3961159,PA3539,hypothetical protein,0,0,1
+6185277,polA,DNA polymerase I,0,0,0
+3960235,PA3538,ABC transporter ATP-binding protein,0,0,0
+6185468,polA,DNA polymerase I,0,0,0
+6186200,polA,DNA polymerase I,0,0,0
+6186975,thrB,homoserine kinase,0,0,0
+6109263,aspA,aspartate ammonia-lyase,0,0,0
+3941007,PA3522,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+3913210,nth,endonuclease III,0,0,0
+6204467,mifS,sensor histidine kinase MifS,0,2,0
+3940837,PA3522,resistance-nodulation-cell division (RND) efflux transporter,0,0,1
+3940506,PA3522,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+3938234,PA3521,hypothetical protein,0,0,2
+6206301,poxA,hypothetical protein,0,0,0
+3938090,PA3521,hypothetical protein,0,0,2
+6207064,poxA,hypothetical protein,0,0,0
+3934712,PA3517,adenylosuccinate lyase,0,1,1
+3934596,PA3517,adenylosuccinate lyase,0,0,0
+3931143,PA3515,hypothetical protein,0,0,0
+3913306,nth,endonuclease III,0,0,0
+6194192,znuB,zinc ABC transporter permease,0,0,0
+5428281,PA4837,hypothetical protein,0,0,0
+4947018,ftsW,cell division protein FtsW,0,0,0
+5430570,PA4838,hypothetical protein,0,0,0
+4939123,lpxC,UDP-3-O-[3-hydroxymyristoyl] N-acetylglucosamine deacetylase,0,0,0
+4937557,PA4404,hypothetical protein,0,0,1
+5440482,dipZ,thiol:disulfide interchange protein,0,0,0
+4933697,argJ,bifunctional ornithine acetyltransferase/N-acetylglutamate synthase,0,0,2
+4931582,PA4400,hypothetical protein,0,1,1
+5443524,accC,acetyl-CoA carboxylase biotin carboxylase subunit,0,0,0
+4923584,ampG,AmpG protein,0,0,0
+107689,PA0089,hypothetical protein,0,0,0
+4919685,speA,3-ketoacyl-ACP reductase,0,0,0
+4916518,groEL,molecular chaperone GroEL,0,0,0
+5443866,accC,acetyl-CoA carboxylase biotin carboxylase subunit,0,0,0
+4912322,PA4381,two-component response regulator,0,0,1
+5452403,retS,sensor histidine kinase MifS,0,0,1
+4904097,PA4374,resistance-nodulation-cell division (RND) efflux membrane fusion protein,0,0,1
+4900120,PA4371,hypothetical protein,0,0,0
+4896659,PA4368,hypothetical protein,0,0,0
+5457631,PA4858,hypothetical protein,0,0,0
+4893112,PA4365,transporter,0,0,1
+4890449,PA4362,hypothetical protein,0,0,0
+4921498,PA4391,hypothetical protein,0,0,2
+5027362,PA4491,hypothetical protein,0,0,0
+5025342,PA4490,hypothetical protein,0,0,0
+5022558,PA4489,hypothetical protein,0,0,0
+5404208,fadH2,2%2C4-dienoyl-CoA reductase,0,0,0
+5014647,gatA,aspartyl/glutamyl-tRNA amidotransferase subunit A,0,0,0
+5405322,fadH2,2%2C4-dienoyl-CoA reductase,0,0,0
+5013908,gatC,aspartyl/glutamyl-tRNA amidotransferase subunit C,0,0,0
+5010634,PA4478,hypothetical protein,0,0,0
+5005120,PA4476,hypothetical protein,0,0,0
+5004568,PA4475,hypothetical protein,0,0,0
+5003852,PA4474,hypothetical protein,0,0,0
+5425383,PA4834,hypothetical protein,0,0,0
+5409942,PA4819,glycosyl transferase family protein,0,0,0
+4991411,PA4460,hypothetical protein,0,0,0
+4991085,PA4459,hypothetical protein,0,0,0
+4988701,PA4456,ABC transporter ATP-binding protein,0,0,0
+5410238,PA4819,glycosyl transferase family protein,0,0,0
+4982258,hisD,histidinol dehydrogenase,0,0,0
+5416171,mgtA,Mg(2+) transport ATPase,0,0,0
+4978361,mltB1,murein hydrolase B,0,0,0
+5418491,PA4826,hypothetical protein,0,0,1
+4963414,PA4430,cytochrome b,0,0,0
+5418542,PA4826,hypothetical protein,0,0,1
+4994787,ptsN,nitrogen regulatory IIA protein,0,0,0
+5502423,PA4903,major facilitator superfamily transporter,0,1,0
+4845491,sbcB,exonuclease I,0,0,0
+4841215,PA4312,hypothetical protein,0,0,2
+4840041,PA4311,hypothetical protein,0,0,0
+4833798,PA4308,hypothetical protein,0,0,0
+5509561,PA4911,branched-chain amino acid ABC transporter permease,0,0,1
+4829574,rcpA,type II/III secretion system protein,0,0,0
+4826673,tadA,ATPase TadA,0,0,0
+5510590,PA4911,branched-chain amino acid ABC transporter permease,0,0,3
+5512734,PA4913,ABC transporter,0,0,0
+4890079,PA4361,oxidoreductase,0,0,0
+4822639,tadG,hypothetical protein,0,0,0
+4822247,tadG,hypothetical protein,0,0,0
+4821452,tadG,hypothetical protein,0,0,0
+5519534,pncB1,nicotinate phosphoribosyltransferase,0,0,0
+4817271,pprA,two-component sensor PprA,0,0,0
+4815187,PA4292,phosphate transporter,0,0,0
+4814314,PA4291,hypothetical protein,0,0,0
+4812915,PA4290,chemotaxis transducer,0,0,1
+4811204,PA4288,transcriptional regulator,0,0,0
+4807129,recC,exodeoxyribonuclease V subunit gamma,0,0,0
+4806582,recC,exodeoxyribonuclease V subunit gamma,0,0,0
+4823700,tadD,type II secretion system protein TadD,0,0,0
+5461782,PA4862,ABC transporter ATP-binding protein,0,0,0
+4887455,PA4359,ferrous iron transporter A,0,0,0
+5463581,ureD,urease accessory protein,0,0,0
+5467169,PA4869,hypothetical protein,0,0,0
+4873317,PA4344,hydrolase,0,0,1
+4872351,PA4343,major facilitator superfamily transporter,0,1,0
+4871950,PA4343,major facilitator superfamily transporter,0,0,1
+4870437,PA4342,amidase,0,0,2
+4869010,PA4340,hypothetical protein,0,0,0
+5479949,PA4884,hypothetical protein,0,0,1
+5482922,PA4887,major facilitator superfamily transporter,0,0,0
+4845965,PA4317,hypothetical protein,0,1,0
+4863370,PA4334,manganese transporter MntH,0,0,0
+5488568,ureG,urease accessory protein UreG,0,0,0
+4857080,pykA,pyruvate kinase,0,0,0
+5498575,PA4900,major facilitator superfamily transporter,0,0,0
+4856776,PA4328,hypothetical protein,0,1,1
+5499471,mdlC,benzoylformate decarboxylase,0,0,0
+3629543,PA3241,hypothetical protein,0,0,1
+4853669,PA4324,hypothetical protein,0,0,0
+4851571,PA4322,hypothetical protein,0,0,0
+5501523,PA4903,major facilitator superfamily transporter,0,0,0
+4847973,PA4319,hypothetical protein,0,0,0
+5485419,PA4889,oxidoreductase,0,0,1
+5237991,ipk,4-diphosphocytidyl-2C-methyl-D-erythritol kinase,0,0,0
+5328758,infB,translation initiation factor IF-2,0,0,0
+5332094,PA4746.1,,0,0,0
+5228302,phr,deoxyribodipyrimidine photolyase,0,0,1
+5227259,PA4659,transcriptional regulator,0,0,0
+5332961,tpiA,triosephosphate isomerase,0,0,0
+5338151,ftsJ,cell division protein FtsJ,0,0,0
+5223723,PA4656,hypothetical protein,0,1,0
+5346840,dnaJ,molecular chaperone DnaJ,0,0,0
+5215542,PA4648,hypothetical protein,0,0,1
+5035225,PA4498,metallopeptidase,0,0,1
+5347048,dnaJ,molecular chaperone DnaJ,0,0,0
+5212462,PA4645,hypoxanthine-guanine phosphoribosyltransferase,0,0,0
+5211490,PA4643,hypothetical protein,0,0,0
+5349000,dnaK,molecular chaperone DnaK,0,0,0
+5349722,grpE,heat shock protein GrpE,0,0,0
+5194779,PA4627,16S rRNA methyltransferase,0,0,0
+5356771,lldP,L-lactate permease,0,0,1
+5186677,PA4625,hypothetical protein,0,1,0
+5185765,PA4624,hypothetical protein,0,0,0
+5365869,pmrB,two-component regulator system signal sensor kinase PmrB,0,1,1
+5370680,PA4782,hypothetical protein,0,0,0
+5213316,upp,uracil phosphoribosyltransferase,0,0,0
+5299733,trmA,tRNA (uracil-5-)-methyltransferase,0,0,0
+5286642,PA4707,ABC transporter permease,0,0,0
+5303902,PA4724.1,hypothetical protein,0,0,0
+5286043,PA4707,ABC transporter permease,0,0,1
+5280548,PA4701,hypothetical protein,0,0,0
+5278510,mrcB,penicillin-binding protein 1B,0,0,0
+5276458,PA4697,hypothetical protein,0,0,0
+5306090,cbrA,two-component sensor CbrA,0,0,0
+5271180,PA4692,sulfite oxidase subunit YedY,0,0,0
+5270111,PA4691,sulfite oxidase subunit YedZ,0,0,0
+5263440,PA4690a,paraquat-inducible protein A,0,0,0
+5240192,PA4672,peptidyl-tRNA hydrolase,0,0,0
+5307160,cbrB,two-component response regulator CbrB,0,0,0
+5252765,PA4684,hypothetical protein,0,0,0
+5308951,PA4726.2,,0,0,0
+5309502,pcnB,poly(A) polymerase,0,0,0
+5311122,folK,2-amino-4-hydroxy-6-hydroxymethyldihydropteridine pyrophosphokinase,0,0,0
+5316358,acsB,acetyl-CoA synthetase,0,0,0
+5245365,PA4675,TonB-dependent receptor,0,0,1
+5318792,PA4735,hypothetical protein,0,0,0
+5320135,PA4735,hypothetical protein,0,0,2
+5241252,PA4673,GTP-dependent nucleic acid-binding protein EngD,0,0,0
+5240418,PA4672,peptidyl-tRNA hydrolase,0,0,0
+5259583,hitB,iron (III)-transporter permease HitB,0,0,0
+5387808,PA4802.1,,0,1,1
+5091036,rluD,pseudouridine synthase,0,0,0
+5090992,rluD,pseudouridine synthase,0,0,0
+5090835,PA4543,hypothetical protein,0,0,0
+5388836,PA4804,amino acid permease,0,0,3
+5086057,PA4541,hypothetical protein,0,0,0
+5084517,PA4541,hypothetical protein,0,0,0
+5082587,PA4541,hypothetical protein,0,0,0
+5082090,PA4540,hypothetical protein,0,1,1
+5081427,PA4540,hypothetical protein,0,0,0
+5172533,mscL,large-conductance mechanosensitive channel,0,0,0
+5076999,PA4535,hypothetical protein,0,0,0
+5073017,pilD,type 4 prepilin peptidase PilD,0,0,0
+5068955,PA4524.1,,0,0,0
+5057719,PA4517,hypothetical protein,0,0,0
+5398696,fdnG,formate dehydrogenase-O major subunit,0,0,0
+5050279,lpxO1,lipopolysaccharide biosynthetic protein LpxO,0,0,1
+5043834,PA4504,ABC transporter permease,0,0,0
+5043237,PA4504,ABC transporter permease,0,0,1
+5041406,PA4502,ABC transporter,0,0,0
+5401624,fdnG,formate dehydrogenase-O major subunit,0,0,1
+5036675,PA4499,transcriptional regulator,0,0,0
+5079992,PA4539,hypothetical protein,0,0,0
+5371889,PA4784,transcriptional regulator,0,0,0
+5156374,morA,motility regulator,0,0,0
+5154301,mexC,resistance-nodulation-cell division (RND) multidrug efflux membrane fusion protein MexC,0,0,0
+5372056,PA4784,transcriptional regulator,0,0,0
+5152810,mexD,resistance-nodulation-cell division (RND) multidrug efflux transporter MexD,0,0,0
+5372199,PA4784,transcriptional regulator,0,0,0
+5152000,mexD,resistance-nodulation-cell division (RND) multidrug efflux transporter MexD,0,0,0
+5373336,PA4785,acetyl-CoA acetyltransferase,0,0,1
+5374153,PA4786,3-ketoacyl-ACP reductase,0,0,0
+5145236,PA4593,ABC transporter permease,0,0,0
+5136012,PA4586,hypothetical protein,0,0,0
+5110032,ribF,bifunctional riboflavin kinase/FMN adenylyltransferase,0,0,0
+5129415,rtcR,transcriptional regulator RtcR,0,0,1
+5376455,PA4787,transcriptional regulator,0,0,1
+5128025,PA4579,hypothetical protein,0,0,1
+5124443,PA4576,ATP-dependent protease,0,0,0
+5123606,PA4576,ATP-dependent protease,0,0,0
+5120680,fklB,peptidyl-prolyl cis-trans isomerase FklB,0,0,1
+5118827,PA4571,cytochrome C,0,0,1
+5112204,PA4562,hypothetical protein,0,0,0
+5111661,PA4562,hypothetical protein,0,0,0
+5110697,ribF,bifunctional riboflavin kinase/FMN adenylyltransferase,0,0,0
+5110552,ribF,bifunctional riboflavin kinase/FMN adenylyltransferase,0,0,0
+5133563,PA4583,hypothetical protein,0,0,0
+5728027,PA5089,hypothetical protein,0,0,1
+4524940,PA4041,hypothetical protein,0,0,0
+4522987,PA4040,hypothetical protein,0,0,0
+4522908,PA4040,hypothetical protein,0,0,0
+4521909,PA4039,hypothetical protein,0,0,1
+5728789,PA5089,hypothetical protein,0,0,0
+4517423,PA4036,two-component sensor,0,0,1
+4513501,PA4032,two-component response regulator,0,0,0
+4512064,PA4030,hypothetical protein,0,0,1
+5731833,PA5090,hypothetical protein,0,0,0
+4802566,recB,exodeoxyribonuclease V subunit beta,0,0,0
+4508712,PA4027,hypothetical protein,0,0,0
+5739579,PA5097,amino acid permease,0,0,1
+4498136,PA4019,aromatic acid decarboxylase,0,0,0
+5743747,hutU,urocanate hydratase,0,0,1
+5747863,PA5103,hypothetical protein,0,0,0
+5749111,hutC,histidine utilization repressor HutC,0,0,0
+4489909,PA4009,hypothetical protein,0,0,0
+4485614,PA4004,23S rRNA (pseudouridine(1915)-N(3))-methyltransferase RlmH,0,0,0
+4483078,rodA,rod shape-determining protein,0,0,0
+5750795,PA5106,N-formimino-L-glutamate deiminase,0,0,1
+4482370,rodA,rod shape-determining protein,0,0,0
+5736984,PA5095,ABC transporter permease,0,0,0
+4574428,hpaA,4-hydroxyphenylacetate 3-monooxygenase large subunit,0,0,0
+4572930,PA4089,3-ketoacyl-ACP reductase,0,0,0
+4568520,cupB2,chaperone CupB2,0,0,0
+5667966,gltB,glutamate synthase subunit alpha,0,0,2
+4564733,cupB4,chaperone CupB4,0,0,0
+4564423,cupB5,adhesive protein CupB5,0,0,0
+5681663,ponA,penicillin-binding protein 1A,0,0,0
+4562607,cupB5,adhesive protein CupB5,0,1,2
+4560730,cupB6,fimbrial subunit CupB6,0,0,1
+4556772,PA4078,nonribosomal peptide synthetase,0,0,1
+4553540,PA4075,hypothetical protein,0,0,0
+4527909,dxs,1-deoxy-D-xylulose-5-phosphate synthase,0,0,0
+5692119,PA5052,hypothetical protein,0,0,0
+5696725,phaC1,poly(3-hydroxyalkanoic acid) synthase,0,0,0
+4541041,PA4062,hypothetical protein,0,0,0
+5707200,tatB,sec-independent translocase,0,0,0
+4533145,thiL,thiamine monophosphate kinase,0,0,0
+4532732,thiL,thiamine monophosphate kinase,0,0,0
+5714340,mdoH,glucosyltransferase MdoH,0,0,2
+4532534,pgpA,phosphatidylglycerophosphatase A,0,0,0
+5725990,PA5087,hypothetical protein,0,0,0
+4532073,PA4049,hypothetical protein,0,0,1
+4531524,PA4049,hypothetical protein,0,0,0
+5691780,PA5052,hypothetical protein,0,0,0
+4426399,rocS1,two-component sensor,0,0,0
+5798868,PA5150,short-chain dehydrogenase,0,0,2
+5800539,PA5152,ABC transporter ATP-binding protein,0,0,0
+5801254,PA5152,ABC transporter ATP-binding protein,0,0,0
+4422360,PA3944,hypothetical protein,0,0,0
+5805929,PA5158,hypothetical protein,0,0,1
+5819536,PA5169,C4-dicarboxylate transporter,0,0,1
+4414406,PA3936,taurine ABC transporter permease,0,0,3
+5820981,arcD,arginine/ornithine antiporter,0,0,0
+4406897,PA3931,hypothetical protein,0,0,0
+4482149,sltB1,soluble lytic transglycosylase B,0,0,0
+5827332,PA5174,beta-ketoacyl synthase,0,0,0
+5833757,PA5181,oxidoreductase,0,0,0
+4387406,PA3919,hypothetical protein,0,0,0
+5840676,PA5187,acyl-CoA dehydrogenase,0,0,0
+5844120,PA5191,hypothetical protein,0,0,2
+4375353,PA3907,hypothetical protein,0,0,0
+4371073,fecA,Fe(III) dicitrate transporter FecA,0,0,1
+4370004,fecA,Fe(III) dicitrate transporter FecA,0,0,0
+5846615,yrfI,heat shock protein 33,0,0,0
+4369479,fecA,Fe(III) dicitrate transporter FecA,0,0,1
+4364311,PA3896,2-hydroxyacid dehydrogenase,0,0,0
+5824938,arcC,carbamate kinase,0,0,0
+5756405,PA5113,hypothetical protein,0,0,0
+4481065,PA4000,hypothetical protein,0,0,0
+5756969,PA5113,hypothetical protein,0,0,0
+4478879,PA3998,hypothetical protein,0,0,0
+5759905,PA5114,hypothetical protein,0,0,1
+5762535,PA5116,transcriptional regulator,0,0,0
+4477809,lis,lipoyl synthase,0,0,0
+5764248,typA,regulatory protein TypA,0,0,0
+5765483,thiI,thiamine biosynthesis protein ThiI,0,0,0
+4470314,holA,DNA polymerase III subunit delta,0,0,0
+4463515,PA3983,hypothetical protein,0,0,0
+5796038,mutY,A/G-specific adenine glycosylase,0,0,0
+5771510,PA5123,hypothetical protein,0,0,0
+4452653,PA3973,transcriptional regulator,0,0,1
+5778978,pgm,2%2C3-bisphosphoglycerate-independent phosphoglycerate mutase,0,0,0
+5782656,PA5134,carboxyl-terminal protease,0,0,0
+4445402,PA3965,transcriptional regulator,0,0,0
+5783328,PA5134,carboxyl-terminal protease,0,0,0
+5786391,PA5137,hypothetical protein,0,0,1
+5786654,PA5137,hypothetical protein,0,0,1
+5786666,PA5137,hypothetical protein,0,0,0
+4431847,PA3950,ATP-dependent RNA helicase,0,0,0
+5793472,PA5145,hypothetical protein,0,0,0
+4463036,PA3983,hypothetical protein,0,0,0
+5553496,PA4948,hypothetical protein,0,0,0
+5554548,PA4949,hypothetical protein,0,0,0
+5561766,rhdA,thiosulfate:cyanide sulfurtransferase,0,0,0
+4730666,pchG,pyochelin biosynthetic protein PchG,0,0,0
+5563618,fimW,cyclic-di-GMP receptor FimW,0,0,0
+4722269,PA4218,transporter,0,0,0
+5569711,PA4961,hypothetical protein,0,0,0
+5572727,parC,DNA topoisomerase IV subunit A,0,0,0
+5575990,PA4966,hypothetical protein,0,0,1
+4713887,phzA1,phenazine biosynthesis protein,0,0,1
+5665991,hemE,uroporphyrinogen decarboxylase,0,0,0
+5578902,cpdA,cAMP phosphodiesterase,0,0,0
+4708870,mexI,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+4704721,ppgL,gluconolactonase PpgL,0,0,0
+5589870,PA4978,hypothetical protein,0,0,2
+5589884,PA4978,hypothetical protein,0,0,2
+4695077,bfiS,protein BfiS,0,0,0
+4689919,PA4192,ABC transporter ATP-binding protein,0,0,0
+5596618,PA4982,two-component sensor,0,0,0
+4685111,PA4188,hypothetical protein,0,0,0
+5601171,PA4986,oxidoreductase,0,0,0
+4684282,PA4187,major facilitator superfamily transporter,0,0,0
+4712850,phzM,phenazine-specific methyltransferase,0,0,0
+4802456,recB,exodeoxyribonuclease V subunit beta,0,0,0
+5525077,PA4926,hypothetical protein,0,0,1
+4795503,sbcD,exonuclease SbcD,0,0,0
+4786898,PA4279,pantothenate kinase,0,0,0
+4786023,PA4278,hypothetical protein,0,0,0
+4784207,PA4276.1,,0,0,0
+4783815,secE,preprotein translocase subunit SecE,0,0,0
+5529446,PA4928,hypothetical protein,0,0,0
+4781923,PA4272.1,,0,0,0
+4780229,rpoB,DNA-directed RNA polymerase subunit beta,0,0,0
+5536409,PA4933,hypothetical protein,0,0,1
+4741319,pchR,transcriptional regulator PchR,0,0,0
+4766372,rplD,50S ribosomal protein L4,0,0,0
+4765380,rplB,50S ribosomal protein L2,0,0,0
+4762278,rplN,50S ribosomal protein L14,0,0,0
+4760090,rplF,50S ribosomal protein L6,0,0,0
+4754052,rplQ,50S ribosomal protein L17,0,0,0
+4753489,katA,catalase,0,0,0
+5538332,PA4936,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,0,0,0
+4747506,PA4233,major facilitator superfamily transporter,0,0,0
+4744128,pchC,pyochelin biosynthetic protein PchC,0,0,1
+4743988,pchD,2%2C3-dihydroxybenzoate-AMP ligase,0,0,2
+5540695,rnr,exoribonuclease R,0,0,0
+4780220,rpoB,DNA-directed RNA polymerase subunit beta,0,0,0
+4639237,PA4145a,hypothetical protein,0,0,0
+4638780,PA4145a,hypothetical protein,0,0,1
+5639285,aceF,dihydrolipoamide acetyltransferase,0,0,0
+4630613,PA4140,hypothetical protein,0,0,0
+4630118,PA4139,hypothetical protein,0,0,0
+5640143,aceF,dihydrolipoamide acetyltransferase,0,0,0
+4618781,PA4130,sulfite/nitrite reductase,0,0,0
+4616088,hpcG,2-oxo-hepta-3-ene-1%2C7-dioic acid hydratase,0,0,0
+5646254,PA5020,acyl-CoA dehydrogenase,0,0,0
+4615299,PA4126,major facilitator superfamily transporter,0,0,1
+4614391,PA4126,major facilitator superfamily transporter,0,0,0
+5607232,PA4991,hypothetical protein,0,0,0
+5650312,PA5022,potassium efflux protein KefA,0,0,0
+5653296,PA5023,hypothetical protein,0,0,2
+4612454,hpcC,5-carboxy-2-hydroxymuconate semialdehyde dehydrogenase,0,0,0
+4611587,hpcC,5-carboxy-2-hydroxymuconate semialdehyde dehydrogenase,0,0,0
+5658091,PA5027,hypothetical protein,0,0,0
+4608083,aph,aminoglycoside 3-N-acetyltransferase,0,0,0
+4603068,PA4115,hypothetical protein,0,0,0
+4592995,ampR,transcriptional regulator AmpR,0,0,0
+5659916,PA5029,transcriptional regulator,0,0,0
+4583962,PA4100,dehydrogenase,0,0,0
+4576790,PA4094,transcriptional regulator,0,0,0
+4612741,hpcB,homoprotocatechuate 2%2C3-dioxygenase,0,0,0
+5611116,PA4995,acyl-CoA dehydrogenase,0,0,2
+5616031,PA4998,hypothetical protein,0,0,0
+5626614,PA5007,hypothetical protein,0,0,0
+4683374,PA4186,hypothetical protein,0,0,4
+4682788,PA4186,hypothetical protein,0,0,0
+4681460,PA4185,transcriptional regulator,0,0,0
+5627583,PA5008,hypothetical protein,0,0,0
+5631850,waaF,heptosyltransferase II,0,0,0
+4678264,PA4181,hypothetical protein,0,0,2
+4669386,PA4173,hypothetical protein,0,0,0
+5634244,glnE,bifunctional glutamine-synthetase adenylyltransferase/deadenyltransferase,0,0,0
+5636570,aceE,pyruvate dehydrogenase subunit E1,0,0,0
+4663489,PA4167,2%2C5-diketo-D-gluconate reductase B,0,0,1
+4661878,PA4165,transcriptional regulator,0,0,0
+4661768,PA4165,transcriptional regulator,0,0,0
+4660005,PA4163,amidase,0,0,3
+4655021,fepB,iron-enterobactin transporter periplasmic binding protein,0,0,2
+4650864,PA4156,TonB-dependent receptor,0,0,1
+4650442,PA4156,TonB-dependent receptor,0,0,0
+4650261,PA4155,hypothetical protein,0,0,0
+4649804,PA4155,hypothetical protein,0,0,2
+4644723,acoB,acetoin catabolism protein AcoB,0,0,1
+4642902,PA4149,hypothetical protein,0,0,0
+5635246,glnE,bifunctional glutamine-synthetase adenylyltransferase/deadenyltransferase,0,0,0
+1234682,PA1143,hypothetical protein,0,0,2
+1231983,PA1140,hypothetical protein,0,0,0
+1227610,PA1136,transcriptional regulator,0,0,2
+1223717,PA1131,major facilitator superfamily transporter,0,0,1
+1223640,PA1131,major facilitator superfamily transporter,0,0,1
+1213253,tpbB,diguanylate cyclase,0,0,0
+1212499,PA1118,hypothetical protein,0,0,1
+1206885,PA1113,ABC transporter ATP-binding protein/permease,0,0,0
+1201136,PA1108,major facilitator superfamily transporter,0,0,0
+1201049,PA1108,major facilitator superfamily transporter,0,0,0
+1195229,PA1103,flagellar assembly protein FliH,0,0,0
+1158665,braF,ABC transporter ATP-binding protein,0,0,0
+1148929,PA1061,hypothetical protein,0,0,0
+3129801,PA2771,hypothetical protein,0,0,0
+1144235,PA1054,monovalent cation/H+ antiporter subunit A,0,0,0
+1142911,PA1054,monovalent cation/H+ antiporter subunit A,0,0,0
+1142564,PA1054,monovalent cation/H+ antiporter subunit A,0,0,0
+1142095,PA1054,monovalent cation/H+ antiporter subunit A,0,0,0
+1136165,PA1048,hypothetical protein,0,0,0
+1135186,PA1047,esterase,0,0,0
+1131309,PA1045,ATP-dependent DNA helicase DinG,0,0,0
+1129312,PA1044,hypothetical protein,0,0,0
+1120024,quiP,acyl-homoserine lactone acylase QuiP,0,0,1
+1118309,PA1031,DNA recombination protein RmuC,0,0,0
+1115803,PA1028,oxidoreductase,0,0,0
+1115013,PA1028,oxidoreductase,0,0,0
+1109618,PA1023,short-chain dehydrogenase,0,0,0
+1145228,PA1056,monovalent cation/H+ antiporter subunit D,0,0,0
+1359696,PA1252,bifunctional Delta(1)-pyrroline-2-carboxylate/Delta(1)-piperideine-2-carboxylate reductase,0,0,0
+1337595,PA1236,major facilitator superfamily transporter,0,0,0
+1333667,PA1232,hypothetical protein,0,0,1
+1331091,PA1229,transcriptional regulator,0,0,1
+1330296,PA1228,hypothetical protein,0,0,0
+1322169,PA1220,hypothetical protein,0,0,0
+1319405,PA1217,2-isopropylmalate synthase,0,0,1
+1313786,PA1213,hypothetical protein,0,0,0
+1312336,PA1212,major facilitator superfamily transporter,0,0,0
+1310052,PA1209,hypothetical protein,0,0,2
+1305335,PA1205,quercetin 2%2C3-dioxygenase,0,0,1
+1300943,PA1200,hypothetical protein,0,0,0
+1297601,PA1196,transcriptional regulator,0,0,1
+1242472,toxA,exotoxin A,0,0,1
+1292391,PA1190,hypothetical protein,0,0,0
+1291386,PA1189,Zn-dependent metalloprotease,0,0,1
+1290449,PA1188,hypothetical protein,0,0,0
+1290257,PA1188,hypothetical protein,0,0,0
+1289670,PA1187,acyl-CoA dehydrogenase,0,0,0
+1288873,PA1187,acyl-CoA dehydrogenase,0,0,0
+1286166,PA1184,transcriptional regulator,0,0,2
+1283855,PA1182,transcriptional regulator,0,0,1
+1279134,phoQ,two-component sensor PhoQ,0,0,1
+1273866,napA,nitrate reductase catalytic subunit,0,0,2
+1265755,PA1166,hypothetical protein,0,0,1
+1261275,ndvB,glycosyl transferase,0,0,1
+1257232,PA1158,two-component sensor,0,0,0
+1253235,nrdA,ribonucleotide-diphosphate reductase subunit alpha,0,0,0
+1292815,PA1191,hypothetical protein,0,0,0
+1038086,PA0951,hypothetical protein,0,0,2
+1037000,wrbA,NAD(P)H dehydrogenase,0,0,1
+1036367,PA0948,hypothetical protein,0,0,0
+1030994,PA0942,transcriptional regulator,0,0,0
+1030323,PA0940,hypothetical protein,0,0,0
+1028191,PA0938,hypothetical protein,0,0,1
+1025546,PA0935,nucleoside triphosphate pyrophosphohydrolase,0,0,0
+1025030,relA,GTP pyrophosphokinase,0,0,1
+1018234,pirA,outer membrane receptor FepA,0,0,1
+1015960,PA0929,two-component response regulator,0,0,1
+1006924,PA0921,hypothetical protein,0,0,0
+1005951,PA0920,hypothetical protein,0,0,0
+999754,PA0916,ribosomal protein S12 methylthiotransferase RimO,0,0,0
+1107453,PA1021,enoyl-CoA hydratase,0,0,2
+991322,PA0905.1,,0,0,0
+990409,lysC,aspartokinase,0,0,0
+984047,aruB,N-succinylarginine dihydrolase,0,0,0
+983060,aruB,N-succinylarginine dihydrolase,0,0,0
+970168,acsA,acetyl-CoA synthetase,0,0,1
+968910,PA0886,C4-dicarboxylate transporter,0,0,1
+962703,PA0880,ring-cleaving dioxygenase,0,1,0
+961731,PA0879,acyl-CoA dehydrogenase,0,0,0
+960515,PA0878,hypothetical protein,0,0,0
+958155,PA0875,hypothetical protein,0,0,0
+955069,phhR,transcriptional regulator PhhR,0,0,0
+955010,phhR,transcriptional regulator PhhR,0,0,0
+948885,mliC,lysozyme inhibitor,0,0,0
+992371,PA0906,transcriptional regulator,0,0,0
+1102239,pauA,pimeloyl-CoA synthetase,0,0,1
+1094216,PA1011,hypothetical protein,0,0,0
+1093281,dapA,4-hydroxy-tetrahydrodipicolinate synthase,0,0,0
+1092453,bcp,bacterioferritin comigratory protein,0,0,0
+1092369,bcp,bacterioferritin comigratory protein,0,0,0
+1088689,nadA,quinolinate synthetase,0,0,0
+1088411,nadA,quinolinate synthetase,0,0,0
+1084297,phnA,anthranilate synthase component I,0,0,0
+1082998,pqsE,thioesterase PqsE,0,0,0
+1081849,pqsC,hypothetical protein,0,0,3
+1080038,pqsB,hypothetical protein,0,1,0
+1080025,pqsB,hypothetical protein,0,0,0
+1079201,pqsA,anthranilate--CoA ligase,0,1,0
+1043359,proS,proline--tRNA ligase,0,0,0
+1076801,cupC3,usher CupC3,0,0,0
+1075553,cupC3,usher CupC3,0,0,0
+1071717,PA0990,hypothetical protein,0,0,2
+1062263,PA0979,hypothetical protein,0,0,0
+1059002,PA0975,radical activating enzyme,0,0,0
+1058087,PA0974,hypothetical protein,0,0,0
+1054998,tolR,translocation protein TolR,0,0,0
+1053414,PA0968,hypothetical protein,0,0,0
+1053304,ruvB,Holliday junction ATP-dependent DNA helicase RuvB,0,0,0
+1053237,ruvB,Holliday junction ATP-dependent DNA helicase RuvB,0,0,0
+1053000,ruvB,Holliday junction ATP-dependent DNA helicase RuvB,0,0,0
+1051604,ruvC,crossover junction endodeoxyribonuclease RuvC,0,0,0
+1046637,PA0960,hypothetical protein,0,0,0
+1046354,PA0959,hypothetical protein,0,0,1
+1078976,pqsA,anthranilate--CoA ligase,0,0,0
+1731464,sucD,succinyl-CoA ligase subunit alpha,0,0,0
+1730259,sucC,succinyl-CoA ligase subunit beta,0,0,0
+1727878,sucB,2-oxoglutarate dehydrogenase complex dihydrolipoyllysine-residue succinyltransferase,0,0,0
+1724406,sucA,2-oxoglutarate dehydrogenase subunit E1,0,0,0
+1721111,sdhC,succinate dehydrogenase subunit C,0,0,0
+1719777,gltA,citrate synthase,0,0,0
+1717629,PA1578,hypothetical protein,0,0,0
+1717166,PA1578,hypothetical protein,0,0,0
+1712275,PA1570,transcriptional regulator,0,0,0
+1707280,PA1566,hypothetical protein,0,0,2
+1705025,PA1565,oxidoreductase,0,0,0
+1699523,aer,aerotaxis receptor Aer,0,0,1
+1684704,PA1547,hypothetical protein,0,0,0
+1361342,PA1253,semialdehyde dehydrogenase,0,0,0
+1682364,PA1545,hypothetical protein,0,0,3
+1681726,anr,transcriptional regulator Anr,0,0,0
+1675003,PA1537,Baeyer-Villiger monooxygenase,0,0,2
+1671144,dnaX,DNA polymerase III subunits gamma/tau,0,0,0
+1663930,PA1527,hypothetical protein,0,0,0
+1654197,PA1521,guanine deaminase,0,0,0
+1651453,PA1519,transporter,0,0,0
+1648605,PA1516,hypothetical protein,0,0,0
+1648545,PA1516,hypothetical protein,0,0,1
+1646550,PA1514,ureidoglycolate hydrolase,0,0,0
+1646161,PA1513,hypothetical protein,0,0,0
+1637309,PA1507,transporter,0,0,3
+1635560,moaA2,cyclic pyranopterin monophosphate synthase,0,0,0
+1683789,hemN,oxygen-independent coproporphyrinogen-III oxidase,0,0,0
+1819257,PA1669,hypothetical protein,0,0,0
+1808257,PA1660,hypothetical protein,0,0,1
+1807179,PA1658,hypothetical protein,0,0,0
+1802416,PA1655,glutathione S-transferase,0,0,0
+1801356,PA1654,aminotransferase,0,0,0
+1798589,PA1651,transporter,0,0,0
+1790831,PA1645,hypothetical protein,0,0,0
+1788330,PA1643,tRNA 2-selenouridine synthase,0,0,0
+1787676,selD,selenide%2C water dikinase,0,0,0
+1778757,kdpB,potassium-transporting ATPase subunit B,0,0,0
+1778423,kdpB,potassium-transporting ATPase subunit B,0,0,0
+1775884,kdpF,potassium-transporting ATPase subunit F,0,0,0
+1772826,PA1629,enoyl-CoA hydratase,0,0,1
+1734923,PA1592,hypothetical protein,0,0,0
+1761518,PA1617,AMP-binding protein,0,0,1
+1761405,PA1617,AMP-binding protein,0,0,0
+1761257,PA1617,AMP-binding protein,0,0,0
+1760978,PA1617,AMP-binding protein,0,0,0
+1758131,PA1613,hypothetical protein,0,0,1
+1753325,fabA,3-hydroxydecanoyl-ACP dehydratase,0,0,0
+1752602,fabB,3-oxoacyl-ACP synthase,0,0,0
+1749515,PA1607,hypothetical protein,0,0,0
+1747603,PA1605,hypothetical protein,0,0,1
+1747014,PA1604,hypothetical protein,0,0,0
+1745964,PA1602,oxidoreductase,0,0,0
+1743808,PA1601,aldehyde dehydrogenase,0,0,0
+1741887,PA1599,transcriptional regulator,0,0,0
+1737354,PA1595,hypothetical protein,0,0,0
+1769066,PA1626,major facilitator superfamily transporter,0,0,0
+1526590,PA1404,hypothetical protein,0,0,1
+1521922,PA1400,pyruvate carboxylase,0,0,0
+1519530,PA1397,two-component response regulator,0,0,0
+1517360,PA1396,two-component sensor,0,0,0
+1493036,pdxB,erythronate-4-phosphate dehydrogenase,0,0,0
+1489967,fabF2,3-oxoacyl-ACP synthase,0,0,0
+1476606,PA1365,siderophore receptor,0,0,1
+1473640,PA1361,multidrug resistance protein PmpM,0,0,0
+1471777,PA1360,hypothetical protein,0,0,0
+1465229,PA1351,ECF subfamily sigma-70 factor,0,0,0
+1462426,PA1347,transcriptional regulator,0,1,0
+1458125,PA1344,short-chain dehydrogenase,0,0,0
+1438719,PA1327,protease,0,0,0
+1630547,PA1501,hypothetical protein,0,0,1
+1425600,PA1315,transcriptional regulator,0,0,0
+1424328,PA1313,major facilitator superfamily transporter,0,0,1
+1420359,phnW,2-aminoethylphosphonate--pyruvate transaminase,0,0,0
+1407845,PA1296,2-hydroxyacid dehydrogenase,0,0,0
+1407601,PA1296,2-hydroxyacid dehydrogenase,0,1,0
+1407089,PA1296,2-hydroxyacid dehydrogenase,0,0,0
+1406603,PA1295,hypothetical protein,0,0,0
+1393787,PA1282,major facilitator superfamily transporter,0,0,0
+1386825,cobD,cobalamin biosynthesis protein CobD,0,0,1
+1383727,cobO,cob(I)yrinic acid a%2Cc-diamide adenosyltransferase,0,0,0
+1372639,PA1263,hypothetical protein,0,0,0
+1364950,PA1256,amino acid ABC transporter ATP binding protein,0,0,0
+1364818,PA1256,amino acid ABC transporter ATP binding protein,0,0,0
+1437160,ilvA2,threonine dehydratase,0,0,0
+1629652,PA1500,2-hydroxy-3-oxopropionate reductase,0,0,0
+1627192,pykF,pyruvate kinase,0,0,0
+1626936,pykF,pyruvate kinase,0,0,0
+1626640,pykF,pyruvate kinase,0,0,1
+1624165,PA1496,potassium channel,0,0,0
+1613174,PA1486,hypothetical protein,0,0,0
+1610856,PA1485,amino acid permease,0,0,2
+1610754,PA1485,amino acid permease,0,0,0
+1609568,PA1483a,hypothetical protein,0,0,0
+1605217,ccmF,cytochrome c-type biogenesis protein CcmF,0,0,0
+1603142,ccmB,heme exporter protein CcmB,0,0,0
+1602986,ccmB,heme exporter protein CcmB,0,0,0
+1602702,ccmA,cytochrome c biogenesis ATP-binding export protein CcmA,0,0,0
+1527528,PA1405,helicase,0,0,0
+1590757,motC,flagellar motor protein,0,0,0
+1584656,fleN,flagellar synthesis regulator FleN,0,0,0
+1583125,flhF,flagellar biosynthesis regulator FlhF,0,0,0
+1581612,flhA,flagellar biosynthesis protein FlhA,0,0,1
+1579581,PA1451,hypothetical protein,0,0,0
+1562833,PA1435,resistance-nodulation-cell division (RND) efflux membrane fusion protein,0,1,0
+1562581,PA1434,hypothetical protein,0,1,3
+1559820,lasI,acyl-homoserine-lactone synthase,0,0,0
+1553720,PA1428a,hypothetical protein,0,0,1
+1553452,PA1428a,hypothetical protein,0,0,0
+1547134,gbuA,guanidinobutyrase,0,0,0
+1546984,gbuA,guanidinobutyrase,0,0,1
+1536743,PA1412,hypothetical protein,0,0,0
+1529494,PA1406,hypothetical protein,0,0,0
+1593847,PA1463,hypothetical protein,0,0,0
+361372,PA0321,acetylpolyamine aminohydrolase,0,0,0
+360600,PA0321,acetylpolyamine aminohydrolase,0,0,0
+358210,PA0318,hypothetical protein,0,0,1
+351890,PA0311,hypothetical protein,0,0,0
+351218,PA0310,hypothetical protein,0,0,0
+348840,PA0307,hypothetical protein,0,0,0
+347787,PA0306,transcriptional regulator,0,0,1
+347631,PA0306,transcriptional regulator,0,0,0
+346823,PA0306,transcriptional regulator,0,0,0
+346201,PA0305,hypothetical protein,0,0,1
+345330,PA0305,hypothetical protein,0,0,0
+344578,PA0305,hypothetical protein,0,0,0
+330724,aguB,N-carbamoylputrescine amidohydrolase,0,0,1
+945906,hpd,4-hydroxyphenylpyruvate dioxygenase,0,0,0
+324626,gpuR,transcriptional activator GpuR,0,0,0
+317447,sbp,sulfate-binding protein,0,0,0
+314161,cysA,sulfate.thiosulfate ABC transporter ATP-binding protein CysA,0,0,0
+314086,cysA,sulfate.thiosulfate ABC transporter ATP-binding protein CysA,0,0,0
+309794,PA0274,hypothetical protein,0,0,1
+305956,PA0269,hypothetical protein,0,0,0
+285525,PA0254,hypothetical protein,0,0,0
+283865,PA0252,hypothetical protein,0,0,0
+274322,PA0242,hypothetical protein,0,0,0
+268754,PA0238,hypothetical protein,0,0,1
+266917,PA0236,transcriptional regulator,0,0,0
+265142,pcaK,4-hydroxybenzoate transporter PcaK,0,1,0
+261368,pcaD,3-oxoadipate enol-lactonase,0,0,0
+325100,gpuR,transcriptional activator GpuR,0,0,0
+434701,PA0392,hypothetical protein,0,0,0
+430676,metX,homoserine O-acetyltransferase,0,0,0
+428161,PA0386,coproporphyrinogen III oxidase,0,0,0
+427280,PA0385,hypothetical protein,0,0,0
+425964,PA0383,hypothetical protein,0,0,1
+423743,thiG,thiazole synthase,0,0,0
+422931,PA0378,monofunctional biosynthetic peptidoglycan transglycosylase,0,0,1
+421167,rpoH,RNA polymerase sigma factor RpoH,0,0,0
+415704,PA0371,hypothetical protein,0,0,0
+414887,PA0371,hypothetical protein,0,0,0
+414502,PA0370,hypothetical protein,0,0,0
+413023,PA0368,hypothetical protein,0,0,0
+406968,coaD,phosphopantetheine adenylyltransferase,0,0,0
+366132,PA0326,ABC transporter ATP-binding protein,0,0,0
+403671,PA0360,hypothetical protein,0,0,1
+401173,mutM,formamidopyrimidine-DNA glycosylase,0,0,0
+389353,PA0346,hypothetical protein,0,0,0
+386276,PA0343,hypothetical protein,0,0,3
+384857,thyA,thymidylate synthase,0,0,0
+382668,PA0339,hypothetical protein,0,0,1
+382410,PA0339,hypothetical protein,0,0,0
+379727,ptsP,phosphoenolpyruvate-protein phosphotransferase PtsP,0,0,0
+378962,ptsP,phosphoenolpyruvate-protein phosphotransferase PtsP,0,0,0
+378487,ygdP,RNA pyrophosphohydrolase,0,0,0
+376856,PA0334,major facilitator superfamily transporter,0,0,0
+372394,ilvA1,threonine dehydratase,0,1,0
+368088,PA0327,hypothetical protein,0,0,1
+367078,PA0326,ABC transporter ATP-binding protein,0,0,0
+406768,coaD,phosphopantetheine adenylyltransferase,0,0,0
+118607,PA0097,hypothetical protein,0,0,0
+113584,PA0093,hypothetical protein,0,0,0
+108084,PA0089,hypothetical protein,0,1,1
+6175580,PA5484,two-component sensor,0,0,0
+6174913,PA5484,two-component sensor,0,0,0
+6164195,PA5474,metalloprotease,0,0,0
+6161799,PA5472,hypothetical protein,0,0,1
+6158139,PA5468,citrate transporter,0,1,2
+6157310,PA5468,citrate transporter,0,0,0
+6154014,PA5464,hypothetical protein,0,0,0
+6153979,PA5464,hypothetical protein,0,0,0
+6153639,PA5464,hypothetical protein,0,1,0
+6144615,rmd,oxidoreductase Rmd,0,0,1
+257235,pcaF,beta-ketoadipyl CoA thiolase,0,1,1
+6137014,wbpZ,glycosyltransferase WbpZ,0,0,0
+6129552,PA5442,hypothetical protein,0,0,0
+6128369,PA5442,hypothetical protein,0,0,0
+6117752,PA5435,pyruvate carboxylase subunit B,0,0,0
+58955,exoT,exoenzyme T,0,0,0
+6104061,PA5422,hypothetical protein,0,0,1
+6103584,PA5422,hypothetical protein,0,0,1
+6096723,soxD,sarcosine oxidase subunit delta,0,0,0
+6073552,PA5395,hypothetical protein,0,0,0
+12532,glyQ,glycine--tRNA ligase subunit alpha,0,0,0
+5873,gyrB,DNA gyrase subunit B,0,0,0
+3226,recF,DNA replication and repair protein RecF,0,0,0
+776,dnaA,chromosome replication initiator DnaA,0,0,0
+6142594,wbpW,phosphomannose isomerase/mannose-1-phosphate guanylyl transferase,0,0,1
+255281,PA0225,transcriptional regulator,0,0,0
+252513,PA0222,hypothetical protein,0,0,1
+247685,PA0219,aldehyde dehydrogenase,0,0,1
+246679,PA0218,transcriptional regulator,0,0,1
+237249,mdcA,malonate decarboxylase subunit alpha,0,0,0
+224114,pntAA,NAD(P) transhydrogenase subunit alpha,0,0,0
+218223,PA0191,transcriptional regulator,0,0,0
+211976,PA0185,ABC transporter permease,0,0,1
+203421,PA0178,two-component sensor,0,0,1
+196730,PA0172,hypothetical protein,0,0,1
+195169,PA0172,hypothetical protein,0,0,0
+188210,PA0164,gamma-glutamyltranspeptidase,0,1,0
+184664,opdC,histidine porin OpdC,0,0,1
+125276,PA0103,sulfate transporter,0,0,0
+179898,PA0158,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+175837,pcaG,protocatechuate 3%2C4-dioxygenase subunit alpha,0,0,0
+174836,pcaH,protocatechuate 3%2C4-dioxygenase subunit beta,0,0,0
+163991,nuh,nonspecific ribonucleoside hydrolase,0,0,1
+163031,PA0142,8-oxoguanine deaminase,0,1,0
+151338,PA0133,HTH-type transcriptional activator BauR,0,0,0
+149344,PA0131,beta-alanine degradation protein BauB,0,0,0
+149260,PA0131,beta-alanine degradation protein BauB,0,0,1
+147149,gabP,gamma-aminobutyrate permease,0,0,1
+143853,PA0125,hypothetical protein,0,0,0
+143697,PA0124,hypothetical protein,0,0,1
+143569,PA0124,hypothetical protein,0,0,0
+141526,PA0121,hypothetical protein,0,0,1
+126244,PA0103,sulfate transporter,0,0,0
+182453,PA0158,resistance-nodulation-cell division (RND) efflux transporter,0,0,1
+845667,icp,inhibitor of cysteine peptidase,0,0,0
+844193,PA0776,hypothetical protein,0,0,0
+841305,pdxJ,pyridoxine 5'-phosphate synthase,0,0,0
+837041,lepA,elongation factor 4,0,0,0
+835763,lepA,elongation factor 4,0,0,0
+833212,mucB,sigma factor AlgU regulator MucB,0,1,0
+819690,PA0751,hypothetical protein,0,0,1
+816188,PA0748,,0,0,1
+815993,PA0747,aldehyde dehydrogenase,0,0,0
+811416,PA0744,enoyl-CoA hydratase,0,0,0
+803677,PA0736,hypothetical protein,0,0,1
+801303,PA0733,16S rRNA pseudouridine(516) synthase,0,0,4
+797968,PA0730,(R)-3-hydroxydecanoyl-ACP:CoA transacylase,0,0,0
+439344,PA0397,cation efflux system protein,0,0,2
+775632,PA0703,major facilitator superfamily transporter,0,0,0
+768184,PA0695,hypothetical protein,0,0,0
+767628,PA0695,hypothetical protein,0,0,0
+731325,PA0670,hypothetical protein,0,0,3
+730258,PA0669,error-prone DNA polymerase,0,0,0
+721350,tyrZ,tyrosine--tRNA ligase,0,0,0
+717761,PA0666,anhydro-N-acetylmuramic acid kinase,0,0,0
+716339,PA0663,hypothetical protein,0,0,1
+715866,argC,N-acetyl-gamma-glutamyl-phosphate reductase,0,0,0
+715089,argC,N-acetyl-gamma-glutamyl-phosphate reductase,0,0,0
+714467,PA0661,hypothetical protein,0,0,0
+712880,PA0659,hypothetical protein,0,0,0
+707903,speD,S-adenosylmethionine decarboxylase,0,0,0
+776704,PA0703,major facilitator superfamily transporter,0,0,0
+943948,PA0863,oxidoreductase,0,0,0
+940361,PA0861,hypothetical protein,0,0,1
+927171,PA0848,alkyl hydroperoxide reductase,0,0,0
+925647,PA0847,hypothetical protein,0,0,1
+924834,PA0846,sulfate transporter CysZ,0,0,0
+922505,PA0845,neutral ceramidase,0,0,0
+921144,plcH,hemolytic phospholipase C,0,0,0
+920874,plcH,hemolytic phospholipase C,0,0,1
+920046,plcH,hemolytic phospholipase C,0,0,1
+919121,plcR,phospholipase C accessory protein PlcR,0,0,0
+919075,plcR,phospholipase C accessory protein PlcR,0,0,0
+910725,pta,phosphate acetyltransferase,0,0,0
+909272,PA0834,acyltransferase,0,0,0
+849272,PA0781,hypothetical protein,0,0,2
+906856,PA0832,hypothetical protein,0,1,0
+905583,PA0830,hypothetical protein,0,0,0
+904317,PA0829,hydrolase,0,0,0
+901542,ssrA,,0,0,0
+894787,PA0816,transcriptional regulator,0,0,0
+892805,PA0814,hypothetical protein,0,0,0
+891891,PA0813,hypothetical protein,0,0,2
+882628,PA0804,oxidoreductase,0,0,0
+879755,PA0801,hypothetical protein,0,0,0
+877813,PA0799,helicase,0,0,3
+875078,prpB,2-methylisocitrate lyase,0,0,1
+867958,prpD,2-methylcitrate dehydratase,0,0,0
+854706,putA,bifunctional proline dehydrogenase/pyrroline-5-carboxylate dehydrogenase,0,0,0
+851237,PA0781,hypothetical protein,0,0,0
+907277,PA0832,hypothetical protein,0,0,0
+552767,PA0493,acetyl-CoA carboxylase biotin carboxyl carrier protein subunit,0,0,0
+552589,PA0492,hypothetical protein,0,0,0
+551459,PA0491,transcriptional regulator,0,0,0
+548376,PA0486,serine/threonine protein kinase,0,0,1
+540021,PA0479,transcriptional regulator,0,0,2
+536816,PA0476,permease,0,0,0
+534232,PA0473,glutathione S-transferase,0,0,1
+527676,PA0467,hypothetical protein,0,0,0
+510384,PA0451a,amino acid ABC transporter substrate-binding protein,0,0,1
+508041,PA0451,hypothetical protein,0,0,1
+498671,PA0444,allantoate amidohydrolase,0,0,0
+497390,PA0443,transporter,0,0,3
+496141,dht,D-hydantoinase/dihydropyrimidinase,0,0,0
+703639,trpG,anthranilate synthase component II,0,0,0
+494693,PA0440,oxidoreductase,0,0,0
+492939,PA0439,dihydropyrimidine dehydrogenase,0,0,1
+490129,codA,cytosine deaminase,0,0,0
+484827,PA0433,hypothetical protein,0,0,0
+481608,metF,5%2C10-methylenetetrahydrofolate reductase,0,2,1
+468450,PA0421,hypothetical protein,0,1,0
+466433,PA0419,16S ribosomal RNA methyltransferase RsmE,0,0,1
+465614,PA0418,hypothetical protein,0,0,3
+462495,chpB,methylesterase,0,0,0
+456262,chpA,chemotactic signal transduction system protein,0,0,0
+450660,pilI,twitching motility protein PilI,0,0,0
+450524,pilI,twitching motility protein PilI,0,0,1
+448257,tonB3,transporter TonB,0,0,0
+442585,PA0400,cystathionine gamma-lyase,0,0,1
+496080,dht,D-hydantoinase/dihydropyrimidinase,0,0,1
+703624,trpG,anthranilate synthase component II,0,0,0
+681497,PA0622,bacteriophage protein,0,0,0
+675787,PA0614,hypothetical protein,0,0,1
+670815,PA0608,phosphoglycolate phosphatase,0,0,1
+666738,PA0604,ABC transporter,0,0,1
+664966,PA0603,ABC transporter ATP-binding protein,0,0,0
+659576,PA0599,hypothetical protein,0,0,0
+658799,PA0598,hypothetical protein,0,0,3
+653738,surA,chaperone SurA,0,0,0
+652971,surA,chaperone SurA,0,0,0
+652389,pdxA,4-hydroxythreonine-4-phosphate dehydrogenase,0,0,0
+650307,PA0591,protein ApaG,0,0,0
+649528,apaH,bis(5'-nucleosyl)-tetraphosphatase,0,0,0
+564929,PA0506,acyl-CoA dehydrogenase,0,0,1
+631158,PA0575,hypothetical protein,0,0,0
+619532,PA0562,hydrolase,0,0,2
+617666,PA0560,hypothetical protein,0,0,1
+615397,PA0557,hypothetical protein,0,1,0
+611106,epd,D-erythrose 4-phosphate dehydrogenase,0,0,0
+605387,PA0547,transcriptional regulator,0,0,0
+601718,PA0544,hypothetical protein,0,0,0
+598920,PA0540,hypothetical protein,0,0,0
+595323,PA0536,hypothetical protein,0,0,0
+589902,PA0530,class III pyridoxal phosphate-dependent aminotransferase,0,0,0
+586152,dnr,transcriptional regulator Dnr,0,0,4
+584011,PA0525,denitrification protein NorD,0,0,0
+575084,PA0513,heme d1 biosynthesis protein NirG,0,0,0
+572522,nirN,cytochrome C,0,0,0
+638048,dnaG,DNA primase,0,0,0
+3071849,PA2716,FMN oxidoreductase,0,1,0
+3064519,PA2710,hypothetical protein,0,0,2
+3063339,cysK,cysteine synthase A,0,0,0
+3047158,PA2693,acyl-CoA thioesterase,0,0,0
+3043361,PA2689,hypothetical protein,0,0,0
+3042886,PA2689,hypothetical protein,0,1,0
+3035792,PA2685,hypothetical protein,0,0,0
+3035452,PA2684,hypothetical protein,0,0,0
+3030334,PA2682,hypothetical protein,0,0,2
+3025162,PA2678,ABC transporter permease,0,0,0
+3024483,PA2677,type II secretion protein,0,0,0
+3019476,PA2671,hypothetical protein,0,0,0
+3019103,PA2671,hypothetical protein,0,0,0
+1829568,PA1679,hypothetical protein,0,0,1
+3018206,PA2670,hypothetical protein,0,0,0
+3017828,PA2670,hypothetical protein,0,0,0
+3016736,PA2668,,0,0,0
+3015272,PA2665,anaerobic nitric oxide reductase transcriptional regulator,0,0,0
+3008868,PA2660,hypothetical protein,0,0,0
+3005638,PA2655,hypothetical protein,0,0,0
+2995380,nuoM,NADH-quinone oxidoreductase subunit M,0,0,0
+2992881,nuoL,NADH-quinone oxidoreductase subunit L,0,0,0
+2990744,nuoH,NADH-quinone oxidoreductase subunit H,0,0,0
+2987925,nuoG,NADH-quinone oxidoreductase subunit G,0,0,0
+2987335,nuoF,NADH dehydrogenase I subunit F,0,0,0
+2983788,nuoB,NADH-quinone oxidoreductase subunit B,0,0,0
+2983647,nuoB,NADH-quinone oxidoreductase subunit B,0,0,0
+3018886,PA2671,hypothetical protein,0,0,0
+3180618,PA2827,methionine sulfoxide reductase B,0,2,1
+3175585,PA2821,glutathione S-transferase,0,0,1
+3170729,PA2816,hypothetical protein,0,0,1
+3167872,PA2814,hypothetical protein,0,0,0
+3165169,PA2811,ABC transporter permease,0,0,2
+3160161,PA2804,hypothetical protein,0,1,0
+3159343,PA2803,hypothetical protein,0,0,0
+3149948,PA2793,hypothetical protein,0,0,0
+3147883,PA2790,hypothetical protein,0,0,2
+3139122,PA2782,hypothetical protein,0,0,0
+3137979,PA2780,hypothetical protein,0,0,0
+3136917,PA2778,hypothetical protein,0,0,0
+3133719,PA2776,hypothetical protein,0,0,1
+3072857,cpo,chloroperoxidase,0,0,1
+3132239,PA2774,hypothetical protein,0,0,1
+3130279,PA2771,hypothetical protein,0,0,0
+6260437,PA5567,tRNA modification GTPase TrmE,0,0,0
+3128995,PA2770,isomerase,0,0,0
+3126480,PA2767,enoyl-CoA hydratase,0,0,0
+3126320,PA2767,enoyl-CoA hydratase,0,0,0
+3118075,PA2757,hypothetical protein,0,0,1
+3106410,thrS,threonine--tRNA ligase,0,0,0
+3104777,infC,translation initiation factor IF-3,0,0,0
+3100105,himA,integration host factor subunit alpha,0,0,0
+3087219,PA2729,hypothetical protein,0,0,0
+3081245,PA2727,,0,1,0
+3080663,PA2727,,0,0,1
+3073871,PA2719,hypothetical protein,0,0,0
+3133479,PA2775.1,,0,0,0
+2882962,PA2550,acyl-CoA dehydrogenase,0,0,0
+2882368,PA2550,acyl-CoA dehydrogenase,0,0,1
+2880839,PA2549,hypothetical protein,0,0,0
+2875461,PA2543,hypothetical protein,0,0,0
+2867232,PA2539,hypothetical protein,0,0,0
+2858906,PA2531,aminotransferase,0,0,0
+2857732,PA2530,hypothetical protein,0,0,2
+2856966,PA2529,hypothetical protein,0,0,0
+2853143,PA2527,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+2850372,PA2526,resistance-nodulation-cell division (RND) efflux transporter,0,0,0
+2847764,PA2525,hypothetical protein,0,0,0
+2839519,czcA,resistance-nodulation-cell division (RND) divalent metal cation efflux transporter CzcA,0,0,0
+2834056,xylZ,toluate 1%2C2-dioxygenase electron transfer subunit,0,0,0
+2981715,PA2636,hypothetical protein,0,1,0
+2813293,oprN,multidrug efflux outer membrane protein OprN,0,0,0
+2808774,mexE,resistance-nodulation-cell division (RND) multidrug efflux membrane fusion protein MexE,0,0,2
+2807087,PA2491,oxidoreductase,0,0,1
+2805350,PA2489,transcriptional regulator,0,0,1
+2804663,PA2488,transcriptional regulator,0,0,0
+2803377,PA2485,hypothetical protein,0,0,0
+2800972,PA2482,cytochrome C,0,0,2
+2794993,PA2477,thiol:disulfide interchange protein,0,0,0
+2789374,PA2471,hypothetical protein,0,0,0
+2787339,PA2469,transcriptional regulator,0,0,1
+2786438,foxI,ECF sigma factor FoxI,0,0,1
+2785171,foxA,ferrioxamine receptor FoxA,0,0,1
+2784111,foxA,ferrioxamine receptor FoxA,0,0,0
+2820457,PA2503,hypothetical protein,0,0,0
+2981433,PA2635,hypothetical protein,0,1,2
+2980337,PA2635,hypothetical protein,0,0,1
+2972726,purB,adenylosuccinate lyase,0,0,0
+2969999,trmU,tRNA-specific 2-thiouridylase MnmA,0,0,0
+2958114,ftsK,DNA translocase FtsK,0,0,0
+2957814,ftsK,DNA translocase FtsK,0,0,0
+2954108,serS,serine--tRNA ligase,0,0,0
+2952732,cysG,siroheme synthase,0,0,0
+2950547,PA2609,hypothetical protein,0,0,0
+2948618,PA2605,sulfurtransferase TusD,0,0,0
+2943869,PA2600,hypothetical protein,0,0,1
+2935978,qteE,quorum threshold expression protein QteE,0,0,1
+2934851,PA2592,spermidine/putrescine-binding protein,0,0,0
+2890181,PA2556,transcriptional regulator,0,0,0
+2928723,PA2588,transcriptional regulator,0,0,0
+2927339,pqsH,2-heptyl-3-hydroxy-4(1H)-quinolone synthase,0,0,0
+2925994,gacA,response regulator GacA,0,0,0
+2924014,uvrC,excinuclease ABC subunit C,0,0,1
+2923584,pgsA,CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase,0,0,0
+2922287,PA2583,sensor/response regulator hybrid protein,0,0,0
+2921893,PA2583,sensor/response regulator hybrid protein,0,0,0
+2921872,PA2583,sensor/response regulator hybrid protein,0,0,0
+2919627,PA2583,sensor/response regulator hybrid protein,0,0,1
+2914133,PA2577,transcriptional regulator,0,0,3
+2914088,PA2577,transcriptional regulator,0,0,0
+2909269,PA2573,chemotaxis transducer,0,0,0
+2906372,PA2571,two-component sensor,0,0,0
+2906002,PA2570.1,,0,0,0
+2934271,PA2591,transcriptional regulator,0,0,1
+3487195,metZ,O-succinylhomoserine sulfhydrylase,0,1,0
+3484148,xcpP,type II secretion system protein N,0,0,0
+3466198,PA3088,NAD kinase,0,0,0
+3451291,PA3077,two-component response regulator,0,0,0
+3442455,PA3069,hypothetical protein,0,1,1
+3433005,pelA,hypothetical protein,0,0,0
+3422830,pelG,pellicle/biofilm biosynthesis Wzx-like polysaccharide transporter PelG,0,0,0
+3421441,PA3057,hypothetical protein,0,0,0
+3408404,PA3044,two-component sensor,0,0,0
+3402270,PA3039,transporter,0,0,1
+3400226,PA3037,hypothetical protein,0,0,0
+3397327,PA3033,hypothetical protein,0,0,0
+3396646,snr1,cytochrome C Snr1,0,0,0
+3182680,PA2829,hypothetical protein,0,0,0
+3394646,mobA,molybdenum cofactor guanylyltransferase,0,0,0
+3390847,PA3026,hypothetical protein,0,0,0
+3386838,PA3024,carbohydrate kinase,0,0,2
+3386718,PA3024,carbohydrate kinase,0,0,3
+3380151,PA3019,ABC transporter ATP-binding protein,0,0,1
+3372474,topA,DNA topoisomerase I,0,0,0
+3369872,PA3010,hypothetical protein,0,0,1
+3369561,PA3010,hypothetical protein,0,0,0
+3364869,PA3003,hypothetical protein,0,0,0
+3361524,mfd,transcription-repair coupling factor,0,0,1
+3361058,mfd,transcription-repair coupling factor,0,0,0
+3357451,nqrA,Na(+)-translocating NADH-quinone reductase subunit A,0,0,0
+3345065,PA2986,hypothetical protein,0,1,0
+3395770,snr1,cytochrome C Snr1,0,0,0
+3628545,PA3241,hypothetical protein,0,0,0
+3621309,PA3233,hypothetical protein,0,0,0
+3611709,azoR3,FMN-dependent NADH-azoreductase,0,2,0
+3599911,trkH,potassium uptake protein TrkH,0,0,0
+3596225,PA3206,two-component sensor,0,2,2
+3595720,PA3205,hypothetical protein,0,0,0
+3592048,PA3200,hypothetical protein,0,0,0
+3591762,PA3199,hypothetical protein,0,0,0
+3591520,PA3199,hypothetical protein,0,0,0
+3589665,PA3197,hypothetical protein,0,0,0
+3586493,edd,phosphogluconate dehydratase,0,0,0
+3584898,glk,glucokinase,0,0,0
+3567664,PA3177,hypothetical protein,0,0,0
+3487291,metZ,O-succinylhomoserine sulfhydrylase,0,0,0
+3559967,PA3169,methylthioribose-1-phosphate isomerase,0,0,0
+3556755,gyrA,DNA gyrase subunit A,0,0,0
+3554797,pheA,bifunctional chorismate mutase/prephenate dehydratase,0,0,0
+3553653,hisC2,histidinol-phosphate aminotransferase,0,0,0
+3524310,PA3140,hypothetical protein,0,0,2
+3522445,uvrB,excinuclease ABC subunit B,0,0,0
+3520801,uvrB,excinuclease ABC subunit B,0,0,0
+3512836,PA3131,aldolase,0,0,0
+3498834,PA3116,aspartate-semialdehyde dehydrogenase,0,0,0
+3498120,fimV,motility protein FimV,0,0,0
+3492108,folC,folylpolyglutamate synthetase,0,0,0
+3492073,folC,folylpolyglutamate synthetase,0,0,0
+3491419,folC,folylpolyglutamate synthetase,0,0,0
+3490495,PA3109,hypothetical protein,0,0,0
+3564457,PA3174,transcriptional regulator,0,0,0
+3262774,cbiD,cobalt-precorrin-5B C(1)-methyltransferase,0,0,0
+3261136,PA2906,oxidoreductase,0,0,1
+3260515,PA2906,oxidoreductase,0,0,0
+3260153,PA2906,oxidoreductase,0,0,0
+3255417,PA2901,hypothetical protein,0,0,0
+3254666,PA2900,hypothetical protein,0,0,1
+3250334,PA2895,hypothetical protein,0,0,0
+3245588,atuF,geranyl-CoA carboxylase subunit alpha,0,0,0
+3240422,atuB,citronellol catabolism dehydrogenase,0,1,1
+3237119,atuR,atu genes repressor,0,0,0
+3236238,PA2884,hypothetical protein,0,0,0
+3230161,pyrF,orotidine 5'-phosphate decarboxylase,0,0,0
+3226849,PA2873,protein-glutamine gamma-glutamyltransferase,0,0,0
+3342635,PA2984,hypothetical protein,0,0,0
+3225596,PA2873,protein-glutamine gamma-glutamyltransferase,0,0,0
+3224338,PA2871,hypothetical protein,0,0,0
+3221507,PA2868,hypothetical protein,0,0,0
+3218865,mttC,secretion protein MttC,0,0,0
+3217539,PA2865,glycosylase,0,0,1
+3214301,lipA,lactonizing lipase,0,0,0
+3213802,ligT,2'-5' RNA ligase,0,0,0
+3211565,PA2858,hypothetical protein,0,0,0
+3211493,PA2858,hypothetical protein,0,0,0
+3210321,PA2858,hypothetical protein,0,0,0
+3188495,PA2835,major facilitator superfamily transporter,0,0,2
+3188153,PA2835,major facilitator superfamily transporter,0,0,1
+3184795,PA2831,hypothetical protein,0,0,1
+3226804,PA2873,protein-glutamine gamma-glutamyltransferase,0,0,0
+3341958,PA2984,hypothetical protein,0,0,0
+3336351,murB,UDP-N-acetylenolpyruvoylglucosamine reductase,0,0,0
+3333121,rne,ribonuclease E,0,0,0
+3333083,rne,ribonuclease E,0,0,0
+3330553,PA2973,peptidase,0,0,0
+3329294,PA2972,hypothetical protein,0,0,0
+3329072,PA2972,hypothetical protein,0,0,0
+3328598,PA2971,hypothetical protein,0,0,0
+3325720,fabG,3-oxoacyl-[acyl-carrier-protein] reductase FabG,0,0,0
+3318845,rgsA,,0,0,0
+3317347,PA2957,transcriptional regulator,0,0,1
+3316597,PA2956,hypothetical protein,0,0,2
+3313310,PA2953,electron transfer flavoprotein-ubiquinone oxidoreductase,0,0,0
+3266169,PA2911,TonB-dependent receptor,0,0,0
+3300664,cobN,cobaltochelatase subunit CobN,0,0,0
+3299243,PA2942.1,,0,0,0
+3297277,PA2941,hypothetical protein,0,0,0
+3293723,PA2938,transporter,0,0,0
+3289163,PA2933,major facilitator superfamily transporter,0,0,0
+3287550,morB,morphinone reductase,0,0,0
+3284412,PA2928,hypothetical protein,0,0,1
+3279101,hisJ,histidine ABC transporter substrate-binding protein HisJ,0,0,0
+3279044,hisJ,histidine ABC transporter substrate-binding protein HisJ,0,0,0
+3273085,PA2917,transcriptional regulator,0,0,2
+3272352,PA2916,hypothetical protein,0,0,0
+3270288,PA2914,ABC transporter permease,0,0,1
+3269224,PA2913,hypothetical protein,0,0,0
+3268784,PA2912,ABC transporter ATP-binding protein,0,0,0
+3302590,cobN,cobaltochelatase subunit CobN,0,0,0
+2122863,PA1940,hypothetical protein,0,0,2
+2111762,PA1931,ferredoxin,0,0,2
+2096864,PA1921,hypothetical protein,0,1,1
+2096704,PA1921,hypothetical protein,0,0,1
+2094451,nrdD,anaerobic ribonucleoside triphosphate reductase,0,0,0
+2094116,nrdG,class III (anaerobic) ribonucleoside-triphosphate reductase activating protein NrdG,0,0,0
+2093820,nrdG,class III (anaerobic) ribonucleoside-triphosphate reductase activating protein NrdG,0,0,0
+2093217,PA1918,hypothetical protein,0,0,0
+2091873,PA1918,hypothetical protein,0,0,0
+2086551,PA1913,hypothetical protein,0,0,0
+2084242,femA,ferric-mycobactin receptor FemA,0,0,0
+2083493,femA,ferric-mycobactin receptor FemA,0,0,0
+2083147,femA,ferric-mycobactin receptor FemA,0,0,0
+2781886,PA2465,hypothetical protein,0,0,1
+2068097,PA1897,hypothetical protein,0,0,1
+2067888,PA1896,hypothetical protein,0,0,0
+2065410,PA1894,hypothetical protein,0,0,0
+2056580,polB,DNA polymerase II,0,0,1
+2053419,PA1883,NADH-quinone oxidoreductase subunit A,0,0,0
+2043302,PA1874,hypothetical protein,0,0,1
+2036920,PA1874,hypothetical protein,0,0,1
+2034842,PA1872,hypothetical protein,0,0,0
+2033257,lasA,protease LasA,0,0,0
+2020888,modC,molybdenum ABC transporter ATP-binding protein ModC,0,0,0
+2014958,PA1855,hypothetical protein,0,0,0
+2014808,PA1854,hypothetical protein,0,0,0
+2014594,PA1854,hypothetical protein,0,2,1
+2082130,femA,ferric-mycobactin receptor FemA,0,1,0
+2197409,fahA,fumarylacetoacetase,0,0,0
+2196139,fahA,fumarylacetoacetase,0,0,1
+2191090,PA2004,hypothetical protein,0,0,1
+2190458,bdhA,3-hydroxybutyrate dehydrogenase,0,0,2
+2190182,bdhA,3-hydroxybutyrate dehydrogenase,0,0,0
+2187140,atoB,acetyl-CoA acetyltransferase,0,0,0
+2186830,dhcB,dehydrocarnitine CoA transferase subunit B,0,0,1
+2186148,dhcA,dehydrocarnitine CoA transferase subunit A,0,0,0
+2185604,dhcA,dehydrocarnitine CoA transferase subunit A,0,0,0
+2185218,dhcR,transcriptional regulator DhcR,0,0,0
+2180353,PA1993,hypothetical protein,0,0,0
+2176373,pqqH,peptidase,0,0,1
+2174692,pqqE,coenzyme PQQ synthesis protein E,0,0,2
+2123055,PA1940,hypothetical protein,0,0,0
+2172902,pqqB,coenzyme PQQ synthesis protein B,0,0,3
+2172467,pqqB,coenzyme PQQ synthesis protein B,0,0,0
+2166390,eraR,response regulator EraR,0,0,0
+2159283,PA1975,hypothetical protein,0,1,0
+2158779,PA1974,hypothetical protein,0,0,0
+2152953,braZ,branched-chain amino acid transport system 3 carrier protein,0,0,0
+2149520,PA1966,hypothetical protein,0,0,0
+2138520,PA1952,hypothetical protein,0,0,1
+2138499,PA1952,hypothetical protein,0,0,2
+2138231,PA1952,hypothetical protein,0,0,0
+2134424,rbsR,ribose operon repressor RbsR,0,0,0
+2132832,rbsA,ribose transporter RbsA,0,0,0
+2132676,rbsA,ribose transporter RbsA,0,0,3
+2124640,PA1941,hypothetical protein,0,0,0
+2173648,pqqC,pyrroloquinoline-quinone synthase,0,0,0
+1924621,PA1779,assimilatory nitrate reductase,0,0,0
+1923696,PA1779,assimilatory nitrate reductase,0,0,1
+1918507,cmaX,transporter,0,0,1
+1915370,ppsA,phosphoenolpyruvate synthase,0,0,1
+1911755,PA1767,hypothetical protein,0,0,0
+1910240,PA1766,hypothetical protein,0,0,0
+1905806,PA1763,hypothetical protein,0,0,1
+1905100,PA1762,hypothetical protein,0,0,0
+1898626,pabB,para-aminobenzoate synthase component I,0,0,0
+1894961,cysB,transcriptional regulator CysB,0,0,0
+1886909,PA1742,amidotransferase,0,0,0
+1885963,PA1741,hypothetical protein,0,0,0
+1885641,PA1740,hypothetical protein,0,0,0
+2009781,PA1850,transcriptional regulator,0,0,3
+1882132,PA1737,3-hydroxyacyl-CoA dehydrogenase,0,0,0
+1879278,PA1736,acetyl-CoA acetyltransferase,0,0,1
+1875388,PA1732,hypothetical protein,0,0,4
+1870165,mucR,signaling protein,0,0,0
+1868034,bglX,beta-glucosidase,0,0,0
+1867283,bglX,beta-glucosidase,0,0,2
+1853816,popB,translocator protein PopB,0,0,1
+1848032,popN,type III secretion outer membrane protein PopN,0,0,0
+1847284,popN,type III secretion outer membrane protein PopN,0,0,1
+1844012,pscQ,type III secretion system protein,0,0,0
+1839118,PA1689,hypothetical protein,0,0,0
+1838292,PA1689,hypothetical protein,0,0,0
+1835432,alkA,DNA-3-methyladenine glycosidase II,0,0,0
+1884876,PA1740,hypothetical protein,0,1,1
+1995594,cysI,sulfite reductase,0,0,2
+1992092,PA1833,oxidoreductase,0,0,0
+1991418,PA1832,protease,0,0,0
+1988290,PA1829,hypothetical protein,0,0,0
+1986086,PA1827,short-chain dehydrogenase,0,0,0
+1984843,PA1825,hypothetical protein,0,0,0
+1983204,PA1823,NADH pyrophosphatase,0,0,0
+1979841,nhaB,Na(+)/H(+) antiporter NhaB,0,0,0
+1979692,nhaB,Na(+)/H(+) antiporter NhaB,0,0,1
+1975461,ldcA,lysine-specific pyridoxal 5'-phosphate-dependent carboxylase LdcA,0,0,0
+1971212,mltD,membrane-bound lytic murein transglycosylase D,0,0,0
+1971118,mltD,membrane-bound lytic murein transglycosylase D,0,0,3
+1970278,mltD,membrane-bound lytic murein transglycosylase D,0,0,3
+1925565,PA1779,assimilatory nitrate reductase,0,0,0
+1965479,PA1809,ABC transporter permease,0,0,0
+1965169,PA1809,ABC transporter permease,0,0,0
+1964460,PA1808,ABC transporter permease,0,0,0
+1964335,PA1808,ABC transporter permease,0,0,0
+1962392,PA1807,ABC transporter ATP-binding protein,0,1,1
+1953272,tig,trigger factor,0,0,0
+1945915,cysS,cysteine--tRNA ligase,0,0,0
+1942605,ppiB,peptidyl-prolyl cis-trans isomerase B,0,0,0
+1938047,PA1788,hypothetical protein,0,0,0
+1937086,acnB,aconitate hydratase B,0,0,0
+1931669,nasA,nitrate transporter,0,0,3
+1931304,nasA,nitrate transporter,0,0,0
+1929318,PA1782,serine/threonine-protein kinase,0,0,0
+1926792,nirB,assimilatory nitrite reductase large subunit,0,0,1
+1967248,PA1810,ABC transporter,0,0,0
+2573483,PA2332,transcriptional regulator,0,0,0
+2573326,PA2331,hypothetical protein,0,0,0
+2563270,PA2323,glyceraldehyde-3-phosphate dehydrogenase,0,0,1
+2556078,PA2317,oxidoreductase,0,0,0
+2553730,PA2315,hypothetical protein,0,0,3
+2551718,PA2314,major facilitator superfamily transporter,0,0,1
+2550385,PA2312,transcriptional regulator,0,1,1
+2548073,PA2309,hypothetical protein,0,0,1
+2545559,ambA,protein AmbA,0,0,0
+2540045,ambD,protein AmbD,0,0,1
+2538032,ambE,protein AmbE,0,0,0
+2517172,PA2289,hypothetical protein,0,0,0
+2513414,PA2285,hypothetical protein,0,0,0
+2203495,liuB,methylcrotonyl-CoA carboxylase subunit beta,0,1,1
+2509694,PA2281,transcriptional regulator,0,0,0
+2508543,arsC,low molecular weight phosphatase,0,0,0
+2504295,PA2274,hypothetical protein,0,0,0
+2495597,PA2265,gluconate dehydrogenase,0,0,2
+2493497,PA2264,hypothetical protein,0,0,0
+2492343,PA2263,2-hydroxyacid dehydrogenase,0,0,0
+2490940,PA2262,2-ketogluconate transporter,0,0,0
+2485455,pvcC,paerucumarin biosynthesis protein PvcC,0,0,0
+2484207,pvcC,paerucumarin biosynthesis protein PvcC,0,0,1
+2479555,PA2252,AGCS sodium/alanine/glycine symporter,0,0,0
+2475918,bkdB,branched-chain alpha-keto acid dehydrogenase complex lipoamide acyltransferase,0,0,1
+2475408,bkdA2,2-oxoisovalerate dehydrogenase subunit beta,0,0,0
+2470738,pslM,FAD-binding dehydrogenase,0,0,0
+2513018,PA2284,hypothetical protein,0,0,0
+2755759,PA2455,hypothetical protein,0,0,1
+2754304,PA2451,,0,0,0
+2750736,PA2449,transcriptional regulator,0,0,1
+2748996,PA2448,hypothetical protein,0,0,1
+2748424,PA2448,hypothetical protein,0,0,0
+2744530,gcvP2,glycine dehydrogenase,0,0,0
+2740825,gcvT2,glycine cleavage system protein T2,0,0,1
+2733352,PA2437,hypothetical protein,0,0,0
+2714093,pvdL,peptide synthase,0,0,0
+2697262,PA2414,L-sorbosone dehydrogenase,0,0,0
+2695605,pvdH,diaminobutyrate--2-oxoglutarate aminotransferase,0,0,0
+2695087,pvdH,diaminobutyrate--2-oxoglutarate aminotransferase,0,0,0
+2692756,PA2409,ABC transporter permease,0,0,0
+2578425,PA2335,TonB-dependent receptor,0,0,0
+2689200,PA2404,hypothetical protein,0,0,0
+2649070,PA2393,dipeptidase,0,0,0
+2644102,pvdT,pyoverdine biosynthesis protein PvdT,0,0,1
+2636236,PA2384,hypothetical protein,0,0,1
+2630607,PA2378,aldehyde dehydrogenase,0,0,0
+2628412,PA2377,hypothetical protein,0,0,1
+2615414,PA2365,hypothetical protein,0,0,0
+2609946,PA2361,hypothetical protein,0,0,1
+2606943,PA2359,transcriptional regulator,0,0,0
+2603343,PA2355,FMNH2-dependent monooxygenase,0,0,0
+2598862,PA2352,glycerophosphoryl diester phosphodiesterase,0,0,1
+2586456,mtlD,mannitol dehydrogenase,0,0,1
+2586266,PA2341,maltose ABC transporter ATP-binding protein,0,0,0
+2581226,mtlR,transcriptional regulator MtlR,0,0,0
+2689394,PA2405,hypothetical protein,0,1,1
+2327572,PA2116,hypothetical protein,0,0,0
+2325905,PA2114,major facilitator superfamily transporter,0,0,0
+2325383,PA2114,major facilitator superfamily transporter,0,0,1
+2307981,PA2097,flavin-binding monooxygenase,0,0,0
+2301855,PA2091,hypothetical protein,0,0,0
+2296547,PA2087,hypothetical protein,0,0,1
+2290805,kynB,kynurenine formamidase KynB,0,0,3
+2290698,kynB,kynurenine formamidase KynB,0,1,0
+2290523,kynB,kynurenine formamidase KynB,0,0,0
+2288916,PA2079,amino acid permease,0,0,0
+2288683,PA2079,amino acid permease,0,0,0
+2284558,PA2077,hypothetical protein,0,0,0
+2283231,PA2076,transcriptional regulator,0,0,0
+2470208,pslM,FAD-binding dehydrogenase,0,0,0
+2271611,PA2070,hypothetical protein,0,0,0
+2266999,PA2068,major facilitator superfamily transporter,0,0,3
+2260874,PA2063,hypothetical protein,0,0,0
+2260409,PA2062,pyridoxal-phosphate dependent protein,0,0,1
+2256206,PA2059,ABC transporter permease,0,0,0
+2246432,cynS,cyanate hydratase,0,0,0
+2244586,PA2050,RNA polymerase sigma factor,0,0,2
+2241246,PA2047,transcriptional regulator,0,0,0
+2236252,PA2043,hypothetical protein,0,0,1
+2225522,PA2035,thiamine pyrophosphate protein,0,0,0
+2225253,PA2035,thiamine pyrophosphate protein,0,0,1
+2216534,PA2024,ring-cleaving dioxygenase,0,1,0
+2214656,PA2022,UDP-glucose 6-dehydrogenase,0,0,0
+2206710,liuR,liu genes regulator,0,0,0
+2281248,PA2075,hypothetical protein,0,0,0
+2457561,pslD,biofilm formation protein PslD,0,2,0
+2452391,PA2229,hypothetical protein,0,0,0
+2437909,PA2217,aldehyde dehydrogenase,0,0,1
+2437193,PA2216,hypothetical protein,0,0,0
+2425994,PA2207,hypothetical protein,0,0,0
+2424084,PA2205,hypothetical protein,0,0,2
+2421151,PA2201,hypothetical protein,0,0,0
+2411362,exoY,adenylate cyclase,0,0,1
+2399707,PA2178,hypothetical protein,0,0,0
+2398295,PA2177,sensor/response regulator hybrid protein,0,0,0
+2392033,PA2167,hypothetical protein,0,0,0
+2385007,PA2163,4-alpha-glucanotransferase,0,0,1
+2384751,PA2163,4-alpha-glucanotransferase,0,1,0
+2336555,PA2124,dehydrogenase,0,0,0
+2381402,PA2160,glycosyl hydrolase,0,0,0
+2378193,PA2158,alcohol dehydrogenase,0,0,0
+2377482,PA2158,alcohol dehydrogenase,0,0,2
+2377422,PA2157,hypothetical protein,0,0,2
+2377275,PA2157,hypothetical protein,0,0,0
+2372778,glgB,1%2C4-alpha-glucan branching protein GlgB,0,1,0
+2372349,glgB,1%2C4-alpha-glucan branching protein GlgB,0,0,1
+2372035,glgB,1%2C4-alpha-glucan branching protein GlgB,0,0,0
+2367072,PA2151,alpha-1%2C4-glucan:maltose-1-phosphate maltosyltransferase,0,0,0
+2357064,PA2142,short-chain dehydrogenase,0,0,0
+2353369,PA2138,multifunctional non-homologous end joining protein LigD,0,0,0
+2346967,cupA4,fimbrial subunit CupA4,0,0,0
+2345482,cupA3,usher CupA3,0,0,1
+2344798,cupA3,usher CupA3,0,0,0
+2384225,PA2162,malto-oligosyltrehalose synthase,0,0,1

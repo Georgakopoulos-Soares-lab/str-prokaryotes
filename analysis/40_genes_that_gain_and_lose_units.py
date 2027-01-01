@@ -2,7 +2,8 @@
 python 40_genes_that_gain_and_lose_units.py <7_Intermediate_files/clinical> <output folder>
 Reads recent_changes.csv.gz (39_recent_changes.py) and product_groups.csv.gz (protein names in KEGG and Gene Ontology groups).
 Expected numbers: rate of loss (gain) of repeats of the same type and number of units, times the activity of the species.
-Writes rates_by_units.csv, functions.csv, repeats.csv.gz and genes.csv.gz."""
+A change shifts the reading frame if its net length is not a multiple of three bases, whatever the length of the unit.
+Writes rates_by_units.csv, functions.csv, frame_contrast.csv, repeats.csv.gz and genes.csv.gz."""
 import os,sys,numpy as np,pandas as pd
 from scipy import stats
 from scipy.optimize import minimize_scalar
@@ -17,7 +18,9 @@ def expected(c):
     y=np.minimum(g[c],CAP); r=pd.Series(1.,index=g.species.unique()); s=[g.type,g.n]; m=pd.MultiIndex.from_arrays(s)
     for _ in range(30): w=g.opp*g.species.map(r).values; base=(y.groupby(s).sum()/w.groupby(s).sum()).reindex(m).values; r=y.groupby(g.species).sum()/pd.Series(g.opp.values*base,index=g.index).groupby(g.species).sum()
     return y.astype(float),g.opp.values*base*g.species.map(r).values.astype(float)
-g['L'],g['EL']=expected('loss'); g['G'],g['EG']=expected('gain'); g['cls']=g['product'].map({p:genecls.cls(p) for p in g['product'].unique()}); g['frame']=np.where(g.k%3==0,'in frame','frame shift')
+g['loss_keep'],g['gain_keep']=g.loss-g.loss_shift,g.gain-g.gain_shift
+for a_,b_ in (('shift','S'),('keep','K')): g['L'+b_],g['EL'+b_]=expected('loss_'+a_); g['G'+b_],g['EG'+b_]=expected('gain_'+a_)
+g['L'],g['EL']=expected('loss'); g['G'],g['EG']=expected('gain'); g['cls']=g['product'].map({p:genecls.cls(p) for p in g['product'].unique()}); print('changes',int(g.loss.sum()+g.gain.sum()),'shifting',int(g.loss_shift.sum()+g.gain_shift.sum()),'after the cap',int(g[['L','G']].values.sum()))
 print('repeats',g.groupby(['species','start']).ngroups,'genes',g.groupby(['species','tag']).ngroups,'losses',g.loss.sum(),'gains',g.gain.sum()); rng=np.random.default_rng(5)
 # rates by number of units, intervals from resampling genes
 R=[]
@@ -27,13 +30,18 @@ for (ty,n),x in g.groupby(['type','n']):
 pd.DataFrame(R,columns='repeat_type units repeats genomes_compared losses gains losses_per_10000 losses_low losses_high gains_per_10000 gains_low gains_high share_of_gains share_low share_high'.split()).to_csv(OUTD+'/rates_by_units.csv',index=False)
 # functions: observed over expected changes, intervals and p-values from resampling genes
 u=g.groupby(['species','tag']).agg(gene=('gene','first'),product=('product','first'),cls=('cls','first'),L=('L','sum'),G=('G','sum'),EL=('EL','sum'),EG=('EG','sum'),losses=('loss','sum'),gains=('gain','sum'),repeats=('start','nunique')).reset_index(); W=rng.poisson(1,(2000,len(u))).astype(np.float32)
-fr={f:x.groupby(['species','tag'])[['L','G','EL','EG']].sum().reindex(pd.MultiIndex.from_frame(u[['species','tag']])).fillna(0).values.astype(np.float32) for f,x in g.groupby('frame')}; ALL=u[['L','G','EL','EG']].values.astype(np.float32)
+fr={f:g.groupby(['species','tag'])[['L'+s,'G'+s,'EL'+s,'EG'+s]].sum().reindex(pd.MultiIndex.from_frame(u[['species','tag']])).fillna(0).values.astype(np.float32) for f,s in (('in frame','K'),('frame shift','S'))}; ALL=u[['L','G','EL','EG']].values.astype(np.float32)
 def test(m,V=ALL):
     i=np.flatnonzero(m); v=V[i]; o=v.sum(0); b=W[:,i]@v; f=lambda q:np.stack([np.log((q[...,0]+.5)/(q[...,2]+.5)),np.log((q[...,1]+.5)/(q[...,3]+.5)),np.log((q[...,0]+q[...,1]+.5)/(q[...,2]+q[...,3]+.5))],-1); r=f(o); rb=f(b); se=rb.std(0); d=r[1]-r[0]; sd=(rb[:,1]-rb[:,0]).std(); s=u.iloc[i].assign(o=v[:,0]+v[:,1],e=v[:,2]+v[:,3]).groupby('species')[['o','e']].sum(); s=s[s.e>=5]; P=lambda x,q:2*stats.norm.sf(abs(x/q))
     return dict(genes=len(i),species=u.species.iloc[i].nunique(),losses=o[0],gains=o[1],expected_losses=o[2],expected_gains=o[3],ratio=np.exp(r[2]),ratio_low=np.exp(r[2]-1.96*se[2]),ratio_high=np.exp(r[2]+1.96*se[2]),ratio_losses=np.exp(r[0]),ratio_gains=np.exp(r[1]),balance=np.exp(d),balance_low=np.exp(d-1.96*sd),balance_high=np.exp(d+1.96*sd),p=P(r[2],se[2]),p_balance=P(d,sd),species_above_1=int((s.o>s.e).sum()),species_compared=len(s))
 rows=[dict(source='Gene class',name=c,repeats='all',**test((u.cls==c).values)) for c in sorted(u.cls.unique())]+[dict(source='Gene class',name=c,repeats=f,**test((u.cls==c).values,fr[f])) for f in fr for c in sorted(u.cls.unique())]
 CON=['Translation','Replication, repair, recombination','RNA synthesis and decay','Cell wall, division','Metabolic enzymes']; con=u.cls.isin(CON).values; unk=(u.cls=='Hypothetical or uncharacterized').values
 for nm,m in (('Conserved functions',con),('Unknown function',unk),('Other functions',~con&~unk)): rows+=[dict(source='Three groups',name=nm,repeats=f,**test(m,V)) for f,V in [('all',ALL),*fr.items()]]
+# frameshifting against frame-preserving changes in the same genes: ratio of the two observed/expected ratios, from resampling genes and species
+lr=lambda v:np.log((v[...,0]+v[...,1]+.5)/(v[...,2]+v[...,3]+.5)); FC=[]; sp=u.species.values; SP=np.unique(sp)
+for nm,m in (('Conserved functions',con),('Unknown function',unk),('Other functions',~con&~unk)):
+    i=np.flatnonzero(m); a,b=fr['frame shift'][i],fr['in frame'][i]; d0=lr(a.sum(0))-lr(b.sum(0)); d=lr(W[:,i]@a)-lr(W[:,i]@b); sa,sb=[np.array([v[sp[i]==s].sum(0) for s in SP]) for v in (a,b)]; w=np.array([np.bincount(rng.integers(0,len(SP),len(SP)),minlength=len(SP)) for _ in range(2000)]); e=lr(w@sa)-lr(w@sb); pc=lambda v:np.exp(np.percentile(v,[2.5,97.5])); FC.append((nm,len(i),np.exp(d0),*pc(d),2*stats.norm.sf(abs(d0/d.std())),*pc(e)))
+FC=pd.DataFrame(FC,columns='genes_with number_of_genes shift_over_keep low_genes high_genes p_genes low_species high_species'.split()); FC.to_csv(OUTD+'/frame_contrast.csv',index=False); print(FC.to_string())
 S=pd.read_csv(IN+'/product_groups.csv.gz'); S=S[S['product'].isin(set(u['product']))]
 for (a,b),x in S.groupby(['source','name']):
     m=u['product'].isin(set(x['product'])).values

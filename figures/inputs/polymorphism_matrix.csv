@@ -1,0 +1,23 @@
+locus,PCC 10605,UTEX 3221,UTEX 3222,AL20115,AL20118,0216,FACHB-4101,IPPAS B-1201,ZR-1,ZR-2,ZR-3,ZR-7,direct_repeat
+3,occupied,occupied,occupied,occupied,occupied,occupied,empty,,occupied,occupied,occupied,occupied,TAAACTAA
+15,occupied,empty,occupied,occupied,occupied,occupied,,occupied,occupied,occupied,empty,occupied,TTATTAA
+18,empty,occupied,occupied,occupied,occupied,occupied,empty,empty,occupied,empty,occupied,empty,TTAATAA
+10,occupied,empty,empty,occupied,occupied,,empty,empty,occupied,occupied,occupied,occupied,TTAATAA
+8,occupied,,occupied,empty,empty,occupied,empty,,empty,occupied,empty,occupied,TAATTAA
+6,occupied,occupied,empty,empty,empty,occupied,empty,,empty,occupied,empty,occupied,
+23,empty,occupied,empty,occupied,occupied,empty,empty,,occupied,empty,occupied,empty,TTAATTA
+27,,empty,occupied,occupied,occupied,occupied,,,,empty,occupied,empty,
+26,empty,empty,empty,occupied,occupied,empty,empty,,occupied,empty,occupied,empty,TAAACTAA
+24,,,empty,occupied,occupied,empty,empty,empty,occupied,,occupied,,TTATTCA
+13,occupied,empty,empty,empty,empty,,empty,empty,empty,occupied,empty,occupied,TTAGTAA
+4,occupied,empty,empty,empty,empty,,empty,empty,empty,occupied,empty,occupied,TTAATAA
+19,empty,occupied,empty,occupied,occupied,empty,empty,,empty,empty,empty,empty,TTAATAA
+35,,empty,empty,empty,empty,,occupied,,empty,occupied,empty,occupied,TTAATAA
+20,empty,occupied,occupied,empty,empty,empty,,empty,empty,empty,empty,empty,TTACTAA
+30,empty,occupied,occupied,empty,empty,empty,empty,empty,,empty,,empty,TTAATAA
+21,empty,occupied,empty,empty,empty,empty,empty,empty,empty,empty,empty,empty,TTTTATAA
+17,,occupied,empty,,,empty,empty,,,,,,TTAATAA
+28,empty,empty,occupied,empty,empty,empty,empty,empty,empty,empty,empty,empty,TTAAGAT
+32,empty,empty,empty,empty,empty,empty,occupied,empty,empty,empty,empty,empty,TTATTAA
+33,empty,empty,empty,empty,empty,empty,occupied,empty,empty,empty,empty,empty,TTATTAA
+38,empty,empty,empty,empty,empty,empty,empty,occupied,empty,empty,empty,empty,TTAAGAA

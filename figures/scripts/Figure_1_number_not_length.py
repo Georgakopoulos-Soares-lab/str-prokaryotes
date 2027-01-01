@@ -19,7 +19,7 @@ def dna(x0,x1,y,c='#9A9A9A',lw=1.0): bg.plot([x0,x1],[y,y],color=c,lw=lw,solid_c
 L('a',1.5,5)
 dna(8,74,13); units(17,13,5,w=9.8,h=4.2)
 for i in range(5): bg.text(17+9.8*i+4.78,13,'GGCAGTA',fontsize=5,color='white',ha='center',va='center')
-T(21.8,8.0,'unit',ha='center'); bg.plot([17.2,26.4],[9.9,9.9],color=INK,lw=.5); T(53,8.0,'STR array: 5–9 bp unit, at least four copies',ha='center')
+T(21.8,8.0,'unit',ha='center'); bg.plot([17.2,26.4],[9.9,9.9],color=INK,lw=.5); T(53,8.0,'STR locus: 5–9 bp unit, at least four copies',ha='center')
 T(8,20.5,'Number of repeats in a genome',fontweight='bold')
 for y,n,s in ((26,3,3),(31,13,4)):
     dna(8,38,y); r=np.random.default_rng(s); xs=np.linspace(11,35,n)+r.uniform(-.7,.7,n)*(1 if n>5 else 3); 
@@ -91,7 +91,7 @@ for p,a,b_,n in runs:
     if n>=10 and p not in set(q[q.dom=='Archaea'].ph):
         A=np.linspace(a+step*.4,b_-step*.4,40); ax.plot(1.385*np.cos(A),1.385*np.sin(A),color=INK,lw=.7,solid_capstyle='butt'); m=(a+b_)/2; dg=np.degrees(m); top_=np.sin(m)>0; ax.text(1.425*np.cos(m),1.425*np.sin(m),p,fontsize=5.6,rotation=dg-90 if top_ else dg+90,rotation_mode='anchor',ha='center',va='bottom' if top_ else 'top')
 aa=[a for t,a in ang.items() if q.loc[t].dom=='Archaea']; A=np.linspace(max(aa)+step*.4,min(aa)-step*.4,40); ax.plot(1.385*np.cos(A),1.385*np.sin(A),color=INK,lw=.7); m=np.mean(aa); ax.text(1.425*np.cos(m),1.425*np.sin(m),'Archaea',fontsize=5.6,fontweight='bold',rotation=np.degrees(m)-90,rotation_mode='anchor',ha='center',va='bottom')
-cax=fig.add_axes([88/180,1-(116.2)/H,26/180,2.2/H]); cb=fig.colorbar(mpl.cm.ScalarMappable(nrm,cm),cax=cax,orientation='horizontal'); cb.set_ticks([-3,-2,-1,0,1,2,3],labels=['⅛','¼','½','1','2','4','8']); cb.outline.set_visible(False); cax.tick_params(length=1.5,labelsize=5.6); bg.text(88,111.6,'Arrays relative to expected',fontsize=6,va='center')
+cax=fig.add_axes([88/180,1-(116.2)/H,26/180,2.2/H]); cb=fig.colorbar(mpl.cm.ScalarMappable(nrm,cm),cax=cax,orientation='horizontal'); cb.set_ticks([-3,-2,-1,0,1,2,3],labels=['⅛','¼','½','1','2','4','8']); cb.outline.set_visible(False); cax.tick_params(length=1.5,labelsize=5.6); bg.text(88,111.6,'STR loci relative to expected',fontsize=6,va='center')
 bg.text(127,111.6,'Species in the order (log scale)',fontsize=6,va='center')
 for x,(l,c) in zip((127,143,156.5),(('Complete',nf.FIN),('Drafts',nf.ISO),('MAGs',nf.MAG))): bg.add_patch(Rectangle((x,114.0),2.2,2.2,fc=c,lw=0)); bg.text(x+3,115.2,l,fontsize=5.8,va='center')
 
@@ -102,18 +102,18 @@ L('c',1.5,62); a=axm(14,66,50,47)
 hb=a.hexbin(AL.bp/1e6,np.where(AL.arr==0,.4,AL.arr),xscale='log',yscale='log',gridsize=(40,26),mincnt=1,bins='log',cmap='Greys',linewidths=0,extent=(np.log10(.4),np.log10(16),np.log10(.3),np.log10(5000)),vmin=.35,rasterized=True)
 for l in LSH:
     q=AL[AL.layer==l]; bn=np.quantile(q.bp/1e6,np.linspace(0,1,13)); m_=q.groupby(pd.cut(q.bp/1e6,bn,include_lowest=True),observed=True).agg(x=('bp',lambda v:v.median()/1e6),y=('arr',lambda v:np.exp(np.log(v+.5).mean())-.5)); a.plot(m_.x,m_.y.clip(lower=.4),color=LSH[l][1],marker=LSH[l][2],ms=3,lw=1,label=LSH[l][0],mec='white',mew=.3)
-nf.logt(a,'x',[.5,1,2,5,10]); nf.logt(a,'y',[.4,1,10,100,1000],['0','1','10','100','1,000']); a.set_xlim(.4,16); a.set_ylim(.3,5000); a.set_xlabel('Genome size (Mb)'); a.set_ylabel('STR arrays per genome'); a.legend(loc='upper left',title='Geometric mean',title_fontsize=6,alignment='left')
+nf.logt(a,'x',[.5,1,2,5,10]); nf.logt(a,'y',[.4,1,10,100,1000],['0','1','10','100','1,000']); a.set_xlim(.4,16); a.set_ylim(.3,5000); a.set_xlabel('Genome size (Mb)'); a.set_ylabel('STR loci per genome'); a.legend(loc='upper left',title='Geometric mean',title_fontsize=6,alignment='left')
 cx=axm(66.5,72,1.8,30); cb=fig.colorbar(hb,cax=cx); cb.outline.set_linewidth(.4); cb.set_ticks([1,10,100,1000]); cb.set_ticklabels(['1','10','100','1,000']); cb.minorticks_off(); cx.tick_params(labelsize=5.6,length=1.5); cx.set_title('species',fontsize=5.6,pad=3,loc='left')
 L('d',1.5,125); b=axm(14,129,55,37)
 t=PE['temperature']; t=t[t.set=='all']; b.fill_between(t.t,2**t.lo,2**t.hi,color='#D9D5EB',lw=0,zorder=1); b.plot(t.t,2**t.e,'o-',ms=3.6,lw=1,color=nf.FIN,zorder=2); b.text(.98,.95,f'{int(t.n.sum()):,} species',transform=b.transAxes,ha='right',va='top',fontsize=6)
-b.axhline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); nf.logt(b,'y',[.25,.5,1,2]); b.set_xticks([0,20,40,60,80,100]); b.set_xlabel('Growth temperature (°C)'); b.set_ylabel('STR arrays relative to\nexpectation')
+b.axhline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); nf.logt(b,'y',[.25,.5,1,2]); b.set_xticks([0,20,40,60,80,100]); b.set_xlabel('Growth temperature (°C)'); b.set_ylabel('STR loci relative to\nexpectation')
 # e: number against length
 B_=PE['classes']; B_=B_[B_.set=='all']; L('e',81,125)
 PR=['Genome size','Growth temperature','Toxin-antitoxin','Restriction-modification','Transposase, integrase','Phage']; PN=['Genome size','Growth temperature','Toxin–antitoxin genes','Restriction–modification genes','Transposase, integrase genes','Phage genes']; yb=np.arange(6)[::-1]
-for j,(o,tt) in enumerate((('Number of arrays','Number of arrays'),('Units per array','Units per array'))):
+for j,(o,tt) in enumerate((('Number of arrays','Number of STR loci'),('Units per array','Share of long STR loci'))):
     e=axm(118+j*31,129,28,37)
     q=B_[B_.outcome==o].set_index('pred').loc[PR]; nf.forest(e,q.b,q.b-1.96*q.se,q.b+1.96*q.se,yb,nf.FIN,'o',fill=(q.p<.05).values,ms=4)
     e.axvline(0,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); e.set_xlim(-.2,.52); e.set_xticks([0,.25,.5],['0','0.25','0.5']); e.set_ylim(-.6,5.6); e.set_title(tt,fontsize=6.5); e.tick_params(axis='y',length=0); e.set_yticks(yb,PN if j==0 else [])
-    for i in range(1,6,2): e.axhspan(i-.5,i+.5,color='#F4F4F4',lw=0,zorder=-1)
+    for i in range(1,6,2): e.axhspan(i-.5,i+.5,color=nf.ROWB,lw=0,zorder=-1)
 T(147.5,173.5,'Effect (s.d. per s.d.)',ha='center',fontsize=7)
 finish(fig,'Figure_1_number_not_length')

@@ -1,0 +1,593 @@
+locus_tag,product,group,length_bp,rna_reads,ribosome_footprints,log2_footprints_per_transcript
+FJOH_RS00040,low molecular weight protein-tyrosine-phosphatase,short,468,442.0,107.0,-1.423431556711663
+FJOH_RS00070,FtsB family cell division protein,short,333,192.0,43.0,-1.5194983112574079
+FJOH_RS00115,Lrp/AsnC family transcriptional regulator,short,459,99.0,116.0,0.6414035547805357
+FJOH_RS00180,50S ribosomal protein L20,short,345,18142.0,4839.0,-1.3092989621693962
+FJOH_RS00190,carboxymuconolactone decarboxylase family protein,short,435,177.0,68.0,-0.7538773499119289
+FJOH_RS00245,hypothetical protein,short,360,4702.0,868.0,-1.8356202959440597
+FJOH_RS00280,hypothetical protein,short,303,105.0,42.0,-0.6989524603359385
+FJOH_RS00330,helix-turn-helix domain-containing protein,short,405,109.0,69.0,-0.26630192437654426
+FJOH_RS00360,sterol desaturase family protein,short,441,203.0,251.0,0.854670800566645
+FJOH_RS00395,VOC family protein,short,396,231.0,208.0,0.43855159710836994
+FJOH_RS00460,tRNA (cytidine(34)-2'-O)-methyltransferase,short,456,61.0,120.0,1.624115829073305
+FJOH_RS00475,GxxExxY protein,short,414,212.0,8.0,-4.233384687688683
+FJOH_RS00490,DUF5522 domain-containing protein,neighbour,363,116.0,33.0,-1.207694100458171
+FJOH_RS00495,four helix bundle protein,family,378,117.0,19.0,-1.956464618620833
+FJOH_RS00500,bifunctional adenosylcobinamide kinase/adenosylcobinamide-phosphate guanylyltransferase,neighbour,510,108.0,59.0,-0.2663065748228034
+FJOH_RS00510,IS200/IS605 family transposase,short,432,134.0,9.0,-3.1761886017899243
+FJOH_RS00560,inner membrane protein YiaA,short,399,1599.0,439.0,-1.2280371161195867
+FJOH_RS00615,type B 50S ribosomal protein L31,short,255,15238.0,2742.0,-1.874659734553525
+FJOH_RS00635,winged helix-turn-helix transcriptional regulator,short,348,342.0,69.0,-1.7498165782799073
+FJOH_RS00670,hypothetical protein,short,291,810.0,84.0,-2.7797940947388597
+FJOH_RS00675,cell division protein ZapA,short,294,246.0,105.0,-0.6410015457639766
+FJOH_RS00710,type II 3-dehydroquinate dehydratase,short,414,70.0,121.0,1.3534686478434816
+FJOH_RS00735,DUF493 family protein,short,297,341.0,360.0,0.6609975729594026
+FJOH_RS00765,HU family DNA-binding protein,short,273,6557.0,3523.0,-0.2698482173310714
+FJOH_RS00780,START-like domain-containing protein,short,393,1982.0,696.0,-0.7736028376562468
+FJOH_RS00790,hypothetical protein,short,258,962.0,41.0,-3.902357937367126
+FJOH_RS00965,hypothetical protein,short,405,567.0,14.0,-4.676703501273888
+FJOH_RS01020,hypothetical protein,short,381,149.0,36.0,-1.5914739723032414
+FJOH_RS01045,DUF4442 domain-containing protein,short,453,198.0,196.0,0.5551839054184293
+FJOH_RS01050,DUF4870 domain-containing protein,short,456,168.0,76.0,-0.5224487094471056
+FJOH_RS01180,GNAT family N-acetyltransferase,short,459,63.0,3.0,-4.006893138140453
+FJOH_RS01205,PH domain-containing protein,short,381,743.0,251.0,-1.01415502772133
+FJOH_RS01240,Txe/YoeB family addiction module toxin,short,282,187.0,30.0,-2.475167606781653
+FJOH_RS01245,DUF2683 family protein,short,249,204.0,86.0,-0.6450015014962754
+FJOH_RS01280,winged helix-turn-helix domain-containing protein,short,291,218.0,42.0,-1.72792873699869
+FJOH_RS01420,hypothetical protein,short,267,303.0,1079.0,2.4135695442235385
+FJOH_RS01430,peroxiredoxin,short,459,87.0,276.0,2.238661429346333
+FJOH_RS01435,6-carboxytetrahydropterin synthase,short,411,89.0,103.0,0.7897173871079571
+FJOH_RS01460,YciI family protein,short,339,238.0,257.0,0.7093704464821257
+FJOH_RS01470,META domain-containing protein,short,438,258.0,164.0,-0.08101459357942987
+FJOH_RS01495,hypothetical protein,short,240,340.0,37.0,-2.9647256221629408
+FJOH_RS01515,carboxymuconolactone decarboxylase family protein,short,351,220.0,323.0,1.042688066032774
+FJOH_RS01775,cupin domain-containing protein,short,426,362.0,96.0,-1.3874417597455848
+FJOH_RS01840,hypothetical protein,short,330,204.0,287.0,0.9986395871037184
+FJOH_RS01885,UpxY family transcription antiterminator,short,465,241.0,34.0,-2.1976324380625605
+FJOH_RS01915,CoA-binding protein,short,366,91.0,62.0,-0.04306019550492635
+FJOH_RS01965,30S ribosomal protein S11,short,384,1786.0,6667.0,2.4698179918407592
+FJOH_RS01970,30S ribosomal protein S13,short,375,717.0,5091.0,3.4398956769602225
+FJOH_RS01985,50S ribosomal protein L15,short,453,855.0,7322.0,3.6806901467221294
+FJOH_RS02000,50S ribosomal protein L18,short,351,1648.0,4880.0,2.1054382665480595
+FJOH_RS02010,30S ribosomal protein S8,short,399,1387.0,5697.0,2.6340126844852114
+FJOH_RS02015,30S ribosomal protein S14,short,270,1864.0,4396.0,1.8230697919335404
+FJOH_RS02025,50S ribosomal protein L24,short,315,576.0,2609.0,2.744830481506591
+FJOH_RS02030,50S ribosomal protein L14,short,369,680.0,4633.0,3.328472751268201
+FJOH_RS02035,30S ribosomal protein S17,short,261,709.0,1814.0,1.9537467355914195
+FJOH_RS02045,50S ribosomal protein L16,short,426,940.0,5950.0,3.2517865638277548
+FJOH_RS02055,50S ribosomal protein L22,short,414,589.0,2665.0,2.778761781612167
+FJOH_RS02060,30S ribosomal protein S19,short,279,365.0,4356.0,4.169971933639888
+FJOH_RS02070,50S ribosomal protein L23,short,291,845.0,3832.0,2.772356161518621
+FJOH_RS02085,30S ribosomal protein S10,short,306,5198.0,5891.0,0.7441516312078997
+FJOH_RS02095,30S ribosomal protein S7,short,477,464.0,6562.0,4.408457952836585
+FJOH_RS02100,30S ribosomal protein S12,short,384,1086.0,6995.0,3.2930234662995885
+FJOH_RS02235,type II toxin-antitoxin system RelE/ParE family toxin,short,288,84.0,7.0,-2.9650630928318864
+FJOH_RS02250,type II toxin-antitoxin system HicB family antitoxin,short,351,394.0,36.0,-3.007007449650174
+FJOH_RS02255,type II toxin-antitoxin system HicA family toxin,short,243,145.0,0.0,-7.838818805144403
+FJOH_RS02350,SprT-like domain-containing protein,neighbour,597,565.0,121.0,-1.6286955562400147
+FJOH_RS02355,four helix bundle protein,family,372,856.0,9.0,-5.867059655987501
+FJOH_RS02360,SDR family NAD(P)-dependent oxidoreductase,neighbour,678,557.0,227.0,-0.8055575512873597
+FJOH_RS02390,ExbD/TolR family protein,short,396,471.0,72.0,-2.1231826912705323
+FJOH_RS02420,MarR family winged helix-turn-helix transcriptional regulator,short,462,247.0,81.0,-1.0521664231957333
+FJOH_RS02425,helix-turn-helix domain-containing protein,short,417,566.0,179.0,-1.0464751016828193
+FJOH_RS02430,MerR family transcriptional regulator,short,363,144.0,13.0,-2.7993095874166003
+FJOH_RS02635,nuclear transport factor 2 family protein,short,477,91.0,17.0,-1.6630208604174175
+FJOH_RS02670,YMGG-like glycine zipper-containing protein,short,444,125.0,17.0,-2.2937609494572597
+FJOH_RS02695,nucleotide pyrophosphohydrolase,short,327,327.0,122.0,-0.8139731267404468
+FJOH_RS02785,hypothetical protein,short,318,231.0,75.0,-0.9836898095341722
+FJOH_RS02790,nuclear transport factor 2 family protein,short,366,70.0,79.0,0.8309899989339978
+FJOH_RS02800,deoxycytidylate deaminase,short,432,90.0,111.0,1.025445458085004
+FJOH_RS02810,tellurite resistance TerB family protein,short,432,4124.0,2852.0,0.1907821934991035
+FJOH_RS02885,T9SS type A sorting domain-containing protein,short,339,4391.0,180.0,-4.012637537173621
+FJOH_RS02910,DUF4296 domain-containing protein,short,480,206.0,45.0,-1.660050047831735
+FJOH_RS02935,Lrp/AsnC family transcriptional regulator,short,471,184.0,102.0,-0.2791823854835061
+FJOH_RS02990,DUF3098 domain-containing protein,short,258,309.0,162.0,-0.39448485124989996
+FJOH_RS03075,hypothetical protein,short,438,392.0,76.0,-1.800921048952941
+FJOH_RS03095,HopJ type III effector protein,short,345,220.0,269.0,0.9007516690779065
+FJOH_RS03115,hypothetical protein,short,357,223.0,78.0,-0.9271428603548229
+FJOH_RS03130,6-pyruvoyl trahydropterin synthase family protein,short,453,283.0,200.0,0.10941091118933444
+FJOH_RS03225,type IV pilin protein,short,435,81.0,31.0,-0.7367695233134541
+FJOH_RS03315,helix-turn-helix domain-containing protein,short,396,550.0,180.0,-0.9127282982169093
+FJOH_RS03355,hypothetical protein,short,297,2043.0,768.0,-0.8417183405038512
+FJOH_RS03360,PepSY-like domain-containing protein,short,297,621.0,3139.0,2.8884626061111525
+FJOH_RS03365,hypothetical protein,short,291,737.0,2384.0,2.2478051906882026
+FJOH_RS03370,hypothetical protein,short,297,471.0,6773.0,4.427206288362658
+FJOH_RS03375,hypothetical protein,short,297,757.0,7685.0,3.951426889066307
+FJOH_RS03415,hypothetical protein,short,243,275.0,1394.0,2.956003771659359
+FJOH_RS03440,helix-turn-helix domain-containing protein,short,405,495.0,42.0,-2.9401313305478793
+FJOH_RS03460,methylmalonyl-CoA epimerase,short,405,83.0,123.0,1.162507197941734
+FJOH_RS03570,peptide chain release factor 1,short,372,1213.0,46.0,-4.0623842633847405
+FJOH_RS03585,GNAT family N-acetyltransferase,short,441,106.0,19.0,-2.1199304419194083
+FJOH_RS03600,helix-turn-helix domain-containing protein,short,414,1206.0,124.0,-2.68261998269262
+FJOH_RS03625,hypothetical protein,short,357,446.0,426.0,0.5865112261874051
+FJOH_RS03640,hypothetical protein,short,375,1049.0,218.0,-1.5918426249048068
+FJOH_RS03645,roadblock/LC7 domain-containing protein,short,321,118.0,91.0,0.4912204393325989
+FJOH_RS03680,roadblock/LC7 domain-containing protein,short,357,91.0,116.0,0.8171235566703058
+FJOH_RS03685,hypothetical protein,short,381,201.0,147.0,0.02445240008717701
+FJOH_RS03690,TraR/DksA family transcriptional regulator,short,381,3247.0,1121.0,-0.9292985188375065
+FJOH_RS03755,DUF58 domain-containing protein,neighbour,864,481.0,219.0,-0.4860889505337534
+FJOH_RS03760,four helix bundle protein,family,357,660.0,107.0,-2.0908791922479177
+FJOH_RS03765,BatD family protein,neighbour,1632,714.0,413.0,-0.19605679286509056
+FJOH_RS03860,hypothetical protein,short,423,2044.0,717.0,-0.8783098148374279
+FJOH_RS03870,DinB family protein,short,456,778.0,270.0,-0.9620654700609611
+FJOH_RS03885,guanylate kinase,neighbour,573,365.0,206.0,-0.2566333706324851
+FJOH_RS03890,four helix bundle protein,family,366,689.0,15.0,-5.070595649058099
+FJOH_RS03895,nicotinate (nicotinamide) nucleotide adenylyltransferase,neighbour,582,959.0,61.0,-3.362199248632505
+FJOH_RS03960,PKD domain-containing protein,short,357,99.0,24.0,-1.5092567722468966
+FJOH_RS04010,hypothetical protein,short,408,9523.0,192.0,-4.9653048746833415
+FJOH_RS04025,hypothetical protein,short,357,1879.0,237.0,-2.399962858029961
+FJOH_RS04180,hypothetical protein,short,438,324.0,108.0,-0.8854389227049341
+FJOH_RS04220,regulatory protein RecX,short,471,88.0,31.0,-1.0067442238739508
+FJOH_RS04250,putative signal transducing protein,short,408,77.0,16.0,-1.6210869690682106
+FJOH_RS04270,hypothetical protein,short,264,106.0,134.0,1.0694052046636213
+FJOH_RS04275,F0F1 ATP synthase subunit epsilon,short,282,1068.0,319.0,-1.1634334517335325
+FJOH_RS04315,aspartate 1-decarboxylase,short,351,212.0,241.0,0.787413945375976
+FJOH_RS04360,DUF805 domain-containing protein,short,366,70.0,8.0,-2.6174488590051923
+FJOH_RS04365,TM2 domain-containing protein,short,240,122.0,14.0,-2.492567220542345
+FJOH_RS04370,TM2 domain-containing protein,short,279,367.0,522.0,1.1009908445089596
+FJOH_RS04375,DUF805 domain-containing protein,short,372,205.0,821.0,2.7898316354623076
+FJOH_RS04410,DUF4286 family protein,short,312,108.0,272.0,1.8914929753160692
+FJOH_RS04445,protease complex subunit PrcB family protein,short,447,68.0,0.0,-5.872479875220852
+FJOH_RS04475,hypothetical protein,short,276,216.0,50.0,-1.4977417081690387
+FJOH_RS04550,rhodanese-like domain-containing protein,short,396,64.0,40.0,-0.2768659543088456
+FJOH_RS04640,gliding motility lipoprotein GldH,short,480,93.0,171.0,1.44723308233982
+FJOH_RS04710,IS200/IS605 family transposase,short,435,525.0,23.0,-4.179078529982676
+FJOH_RS04740,hypothetical protein,short,288,66.0,21.0,-2.5939976914925835
+FJOH_RS04770,hypothetical protein,short,306,401.0,176.0,-0.6947185490521935
+FJOH_RS04775,Panacea domain-containing protein,short,459,776.0,177.0,-1.532168924714228
+FJOH_RS04780,hypothetical protein,short,399,208.0,56.0,-1.393178231018025
+FJOH_RS04805,Panacea domain-containing protein,short,471,292.0,521.0,1.4184306061190455
+FJOH_RS04830,BrxA/BrxB family bacilliredoxin,short,411,8028.0,3809.0,-0.4409309709792444
+FJOH_RS04865,Fur family transcriptional regulator,short,393,102.0,173.0,1.4096697821138218
+FJOH_RS04885,hypothetical protein,short,399,64.0,16.0,-1.1648658864598775
+FJOH_RS04910,hypothetical protein,short,366,74.0,35.0,-1.1823058855537962
+FJOH_RS04925,GxxExxY protein,short,405,372.0,23.0,-3.3438030804729046
+FJOH_RS04950,hypothetical protein,short,378,77.0,9.0,-2.44903165315559
+FJOH_RS05000,c-type cytochrome,short,399,415.0,163.0,-0.7765169823918888
+FJOH_RS05015,FeoA family protein,short,240,143.0,53.0,-0.8055789283952981
+FJOH_RS27195,hypothetical protein,short,249,216.0,10.0,-3.805010733969338
+FJOH_RS05060,ribonuclease P protein component,short,399,155.0,31.0,-1.6399674234793586
+FJOH_RS05125,hypothetical protein,short,414,6297.0,1160.0,-1.8401255947838766
+FJOH_RS05135,hypothetical protein,short,453,1052.0,3225.0,2.233312782179505
+FJOH_RS05145,hypothetical protein,short,384,136.0,222.0,1.343652876225285
+FJOH_RS05230,hypothetical protein,short,468,122.0,12.0,-2.62616984045968
+FJOH_RS05240,rRNA maturation RNase YbeY,short,420,790.0,142.0,-1.9567233358442815
+FJOH_RS05260,DUF6327 family protein,short,255,130.0,36.0,-1.2475440891916199
+FJOH_RS05265,hypothetical protein,short,351,120.0,61.0,-0.3352810580611007
+FJOH_RS05270,YtxH domain-containing protein,short,327,3399.0,1353.0,-0.7382446344121086
+FJOH_RS05275,hypothetical protein,short,480,840.0,1717.0,1.669726506458219
+FJOH_RS05290,hypothetical protein,short,297,366.0,14.0,-4.016239775497896
+FJOH_RS05295,dihydroneopterin aldolase,short,360,541.0,99.0,-1.8880743834170495
+FJOH_RS05320,ribose 5-phosphate isomerase B,short,432,214.0,276.0,1.0184103938157663
+FJOH_RS05325,DUF1294 domain-containing protein,short,270,95.0,11.0,-2.644730390384258
+FJOH_RS05395,hypothetical protein,short,249,820.0,122.0,-2.1090381114438808
+FJOH_RS05460,hypothetical protein,short,435,183.0,98.0,-0.3830096004094057
+FJOH_RS05485,bactofilin family protein,short,396,310.0,111.0,-0.8839454964095991
+FJOH_RS05495,hypothetical protein,short,393,438.0,56.0,-2.376023474846636
+FJOH_RS05530,GNAT family N-acetyltransferase,short,447,102.0,72.0,0.009424912679470555
+FJOH_RS05540,dUTP diphosphatase,short,435,126.0,463.0,2.4408844733360193
+FJOH_RS05570,30S ribosome-binding factor RbfA,short,393,176.0,118.0,0.016812893100043264
+FJOH_RS05630,3-hydroxyacyl-ACP dehydratase,short,372,205.0,135.0,0.03588138858284338
+FJOH_RS05670,phosphopantetheine-binding protein,short,258,525.0,550.0,0.629837027660175
+FJOH_RS05695,acyl-CoA thioesterase,short,450,68.0,56.0,0.29600288320161294
+FJOH_RS05715,hypothetical protein,short,405,112.0,143.0,0.894262648787302
+FJOH_RS05720,hypothetical protein,short,321,140.0,15.0,-2.8907595711753626
+FJOH_RS05725,hypothetical protein,short,408,108.0,28.0,-1.2804839559601497
+FJOH_RS05730,hypothetical protein,short,432,88.0,98.0,0.6407292338809073
+FJOH_RS05750,acyl carrier protein,short,255,562.0,165.0,-1.220003733116209
+FJOH_RS05845,OsmC family protein,short,465,76.0,22.0,-1.1540743816078152
+FJOH_RS05850,helix-turn-helix domain-containing protein,short,420,530.0,76.0,-2.1686918569095526
+FJOH_RS05890,hypothetical protein,short,405,133.0,75.0,-0.25122248664426516
+FJOH_RS05900,DUF6249 domain-containing protein,short,348,1255.0,264.0,-1.626964621689492
+FJOH_RS05905,ribonuclease HI,short,477,176.0,26.0,-2.4662533807665414
+FJOH_RS06005,helix-turn-helix domain-containing protein,short,390,1111.0,113.0,-3.053662093892631
+FJOH_RS06015,DUF4870 domain-containing protein,short,327,95.0,9.0,-2.7155691859519506
+FJOH_RS06110,SUF system Fe-S cluster assembly protein,short,324,379.0,572.0,1.1682128120962592
+FJOH_RS06115,SufE family protein,short,426,360.0,207.0,-0.2414978504619808
+FJOH_RS06120,hypothetical protein,short,426,98.0,88.0,0.47384740879090553
+FJOH_RS06135,Fe-S cluster assembly protein SufD,neighbour,1317,1694.0,904.0,-0.3496271028397704
+FJOH_RS06140,four helix bundle protein,family,369,3606.0,16.0,-7.190585817668558
+FJOH_RS06145,Fe-S cluster assembly ATPase SufC,neighbour,747,571.0,2550.0,2.7418580306384173
+FJOH_RS06160,HesB/IscA family protein,short,330,600.0,857.0,1.1044731061127202
+FJOH_RS06360,hypothetical protein,short,312,287.0,64.0,-1.5387460029902842
+FJOH_RS06400,hypothetical protein,short,402,118.0,13.0,-2.4904314271698205
+FJOH_RS06430,NADH-quinone oxidoreductase subunit NuoK,short,321,342.0,357.0,0.7076432550740034
+FJOH_RS06480,NADH-quinone oxidoreductase subunit A,short,366,1795.0,660.0,-0.861046167145279
+FJOH_RS06500,toxin-antitoxin system YwqK family antitoxin,short,348,1638.0,316.0,-1.7796879613693342
+FJOH_RS06520,hypothetical protein,short,333,82.0,193.0,1.869024921194627
+FJOH_RS06540,hypothetical protein,short,354,116.0,48.0,-0.6431486378812866
+FJOH_RS06675,helix-turn-helix domain-containing protein,short,384,1186.0,121.0,-2.704243453290271
+FJOH_RS06770,RNA recognition motif domain-containing protein,short,345,1919.0,174.0,-2.903210261498149
+FJOH_RS06830,hypothetical protein,short,351,1006.0,99.0,-2.726103137241992
+FJOH_RS06850,large conductance mechanosensitive channel protein MscL,short,381,322.0,1303.0,2.6384224104659846
+FJOH_RS06865,immunity 22 family protein,short,402,115.0,12.0,-2.8696566800605026
+FJOH_RS06875,2Fe-2S iron-sulfur cluster-binding family protein,short,318,2069.0,921.0,-0.6744687618955715
+FJOH_RS06880,hypothetical protein,short,480,1084.0,271.0,-1.508716610337234
+FJOH_RS06885,NifU family protein,short,240,421.0,1093.0,1.9468141500730116
+FJOH_RS06955,HPF/RaiA family ribosome-associated protein,short,315,2352.0,850.0,-0.9247939067971035
+FJOH_RS06970,thioredoxin,short,318,9848.0,6101.0,0.027635117211016153
+FJOH_RS07095,DUF423 domain-containing protein,short,387,136.0,245.0,1.6446380541040526
+FJOH_RS07125,MmcQ/YjbR family DNA-binding protein,short,372,234.0,54.0,-1.762586346166638
+FJOH_RS07130,DUF4260 domain-containing protein,short,351,109.0,62.0,-0.2074505131123224
+FJOH_RS07135,GNAT family N-acetyltransferase,short,402,167.0,44.0,-1.482401803246372
+FJOH_RS07145,GxxExxY protein,short,378,328.0,3.0,-6.2064043420394315
+FJOH_RS07205,mevalonate kinase family protein,neighbour,939,511.0,1150.0,1.7554363677310676
+FJOH_RS07210,four helix bundle protein,family,351,261.0,8.0,-4.568258262863647
+FJOH_RS07215,diphosphomevalonate/mevalonate 3%2C5-bisphosphate decarboxylase family protein,neighbour,1107,332.0,229.0,0.025224434655599537
+FJOH_RS07220,TspO/MBR family protein,short,477,394.0,127.0,-1.0711668534946701
+FJOH_RS07395,thioredoxin family protein,short,468,734.0,940.0,0.9467764257186123
+FJOH_RS07400,thioredoxin domain-containing protein,short,453,80.0,11.0,-2.1133890753155384
+FJOH_RS07500,hypothetical protein,short,405,1070.0,2243.0,1.7064067163391299
+FJOH_RS07510,30S ribosomal protein S15,short,267,29336.0,3339.0,-2.5416323559326544
+FJOH_RS07520,GAF domain-containing protein,short,456,255.0,419.0,1.306033270272483
+FJOH_RS07530,exosortase F system-associated membrane protein,short,447,180.0,14.0,-3.324928618750242
+FJOH_RS07535,HYC_CC_PP family protein,short,399,850.0,314.0,-0.8153344468829419
+FJOH_RS07545,heavy-metal-associated domain-containing protein,short,345,602.0,168.0,-1.2890528935028829
+FJOH_RS07630,2TM domain-containing protein,short,345,409.0,64.0,-2.0285066041821653
+FJOH_RS07635,isoamylase early set domain-containing protein,short,297,166.0,52.0,-0.9981598098989798
+FJOH_RS07785,RrF2 family transcriptional regulator,short,411,373.0,59.0,-2.0500493861207985
+FJOH_RS07920,nucleoside deaminase,short,444,71.0,33.0,-0.4671365520580611
+FJOH_RS07960,HU family DNA-binding protein,short,291,2073.0,2988.0,1.1086193691335466
+FJOH_RS07970,hypothetical protein,short,240,1944.0,370.0,-1.773791928445904
+FJOH_RS07975,DUF2085 domain-containing protein,short,339,108.0,67.0,-0.1358195030841388
+FJOH_RS07980,single-stranded DNA-binding protein,short,441,265.0,245.0,0.5440972368325857
+FJOH_RS07995,heavy-metal-associated domain-containing protein,short,378,2668.0,631.0,-1.4882568481552514
+FJOH_RS08015,50S ribosomal protein L21,short,444,1462.0,3243.0,1.7361209409618705
+FJOH_RS08020,50S ribosomal protein L27,short,261,9393.0,4062.0,-0.6256597632498871
+FJOH_RS08135,hypothetical protein,short,255,2309.0,106.0,-3.8327721703696476
+FJOH_RS08195,group III truncated hemoglobin,short,399,652.0,15.0,-4.979826966368496
+FJOH_RS08200,hypothetical protein,short,288,216.0,62.0,-1.251315091643688
+FJOH_RS08235,Rieske (2Fe-2S) protein,short,414,1904.0,161.0,-3.027663309175404
+FJOH_RS08240,transcription elongation factor GreA,short,477,566.0,540.0,0.5154319296818758
+FJOH_RS08245,HIT family protein,short,390,833.0,225.0,-1.282031542646135
+FJOH_RS08260,DUF3127 domain-containing protein,short,372,1795.0,2528.0,1.1445651713784228
+FJOH_RS08320,lipocalin-like domain-containing protein,short,432,485.0,76.0,-2.0789392693859097
+FJOH_RS08345,30S ribosomal protein S9,short,387,784.0,7178.0,3.7784507358040202
+FJOH_RS08350,50S ribosomal protein L13,short,456,2891.0,7183.0,1.9007165575061808
+FJOH_RS08410,thioredoxin family protein,short,303,593.0,217.0,-0.8175447474224654
+FJOH_RS08445,ribosome assembly cofactor RimP,short,465,722.0,262.0,-0.7689169922077644
+FJOH_RS08470,SPOR domain-containing protein,short,390,496.0,41.0,-3.0272205130996412
+FJOH_RS08550,helix-turn-helix domain-containing protein,short,243,312.0,14.0,-3.8512378817253414
+FJOH_RS08580,glycine cleavage system protein GcvH,short,381,1449.0,1700.0,0.8551276313064209
+FJOH_RS08585,VanZ family protein,short,384,1442.0,41.0,-4.539642374771348
+FJOH_RS08615,cytochrome C oxidase subunit IV family protein,short,351,9549.0,2238.0,-1.5114626723810416
+FJOH_RS08685,hypothetical protein,short,276,185.0,38.0,-1.8089015693041484
+FJOH_RS08810,phage holin family protein,short,345,805.0,466.0,-0.0674387394309324
+FJOH_RS08865,VOC family protein,short,435,87.0,145.0,1.457175420004308
+FJOH_RS08920,DUF1573 domain-containing protein,short,438,13502.0,6781.0,-0.35277231531662095
+FJOH_RS08940,hypothetical protein,short,381,1034.0,46.0,-3.8748708005987638
+FJOH_RS08975,DUF983 domain-containing protein,short,363,6376.0,1607.0,-1.4969089905076574
+FJOH_RS09000,hypothetical protein,short,360,505.0,69.0,-2.2683463105117174
+FJOH_RS09025,DUF6370 family protein,short,321,65.0,371.0,3.104406324738927
+FJOH_RS09050,ferritin-like domain-containing protein,short,456,113.0,12.0,-2.5735923336087843
+FJOH_RS09110,Co2+/Mg2+ efflux protein ApaG,short,387,553.0,133.0,-1.3718878119909048
+FJOH_RS09200,Sec-independent protein translocase subunit TatA/TatB,short,348,787.0,271.0,-0.8977301526608376
+FJOH_RS09215,hypothetical protein,short,399,464.0,877.0,1.5832364339171459
+FJOH_RS09300,gliding motility protein GldC,short,336,2039.0,514.0,-1.4686564102882531
+FJOH_RS09345,division/cell wall cluster transcriptional repressor MraZ,short,474,697.0,144.0,-1.656355406228949
+FJOH_RS09355,FtsL-like putative cell division protein,short,348,95.0,86.0,0.33178707753938064
+FJOH_RS09410,GatB/YqeY domain-containing protein,short,450,3194.0,1847.0,-0.19578427598648226
+FJOH_RS09440,hypothetical protein,short,435,132.0,38.0,-1.1352853950494066
+FJOH_RS09455,Mpo1 family 2-hydroxy fatty acid dioxygenase,short,465,75.0,33.0,-0.5307939189371687
+FJOH_RS09495,hypothetical protein,short,282,764.0,306.0,-0.8037697614602767
+FJOH_RS09500,hypothetical protein,short,387,78.0,3.0,-4.351777120593497
+FJOH_RS09555,chaperonin GroEL,neighbour,1632,3393.0,34084.0,3.9126224446356956
+FJOH_RS09560,four helix bundle protein,family,351,623.0,79.0,-2.430933631783645
+FJOH_RS09565,co-chaperone GroES,neighbour,276,872.0,6940.0,3.6190566054617683
+FJOH_RS09570,preprotein translocase subunit SecG,short,339,1064.0,3424.0,2.4613292033080563
+FJOH_RS09590,GxxExxY protein,short,372,117.0,6.0,-3.5876622805945417
+FJOH_RS09640,DUF983 domain-containing protein,short,384,348.0,167.0,-0.582041229292344
+FJOH_RS09675,hypothetical protein,short,306,6918.0,1729.0,-1.3741823858938895
+FJOH_RS09680,hypothetical protein,short,309,240.0,21.0,-2.8532276674125856
+FJOH_RS09735,helix-turn-helix domain-containing protein,short,414,225.0,51.0,-1.5511357753829227
+FJOH_RS09810,RrF2 family transcriptional regulator,short,414,372.0,203.0,-0.24227306818630834
+FJOH_RS09820,TPM domain-containing protein,short,438,446.0,179.0,-0.769059890702415
+FJOH_RS09830,MerR family transcriptional regulator,short,333,122.0,74.0,-0.12392999113282445
+FJOH_RS09925,hypothetical protein,short,342,163.0,7.0,-4.84072738454661
+FJOH_RS10050,ribosome hibernation-promoting factor%2C HPF/YfiA family,short,303,521.0,811.0,1.3480897022907463
+FJOH_RS10090,50S ribosomal protein L11,short,438,1458.0,12917.0,3.730154684296073
+FJOH_RS10105,50S ribosomal protein L7/L12,short,372,4706.0,15186.0,2.322842073498427
+FJOH_RS10120,DUF3467 domain-containing protein,short,312,1478.0,735.0,-0.38043459441668337
+FJOH_RS10210,DUF1810 domain-containing protein,short,462,1381.0,138.0,-2.721540191017469
+FJOH_RS10450,gamma-glutamylcyclotransferase family protein,short,351,104.0,27.0,-1.4299551282674698
+FJOH_RS10665,helix-turn-helix domain-containing protein,short,411,1094.0,175.0,-2.038625137141501
+FJOH_RS10745,hypothetical protein,short,366,760.0,5.0,-6.6212668769842615
+FJOH_RS10800,hypothetical protein,short,279,111.0,64.0,-0.1583552885067686
+FJOH_RS11005,acyl-CoA thioesterase,short,399,159.0,100.0,-0.2292208925192648
+FJOH_RS11030,diacylglycerol kinase,short,375,2785.0,149.0,-3.6289206730150223
+FJOH_RS11040,DUF6952 family protein,short,258,853.0,95.0,-2.574080866235579
+FJOH_RS11045,thioredoxin family protein,short,309,174.0,689.0,2.5289458987647766
+FJOH_RS11060,GNAT family N-acetyltransferase,short,447,65.0,18.0,-1.3413113195834612
+FJOH_RS11065,tetratricopeptide repeat protein,short,342,251.0,158.0,-0.08005064386188011
+FJOH_RS11140,DoxX family membrane protein,short,375,173.0,105.0,-0.024304263910885582
+FJOH_RS11190,nuclear transport factor 2 family protein,short,369,170.0,25.0,-2.166512784258713
+FJOH_RS11240,hypothetical protein,short,450,281.0,114.0,-0.6648498142308732
+FJOH_RS11250,helix-turn-helix domain-containing protein,short,411,749.0,163.0,-1.5944180902285925
+FJOH_RS11295,DUF1456 family protein,short,465,1282.0,304.0,-1.542393775982444
+FJOH_RS11330,type II toxin-antitoxin system RelE/ParE family toxin,short,303,90.0,6.0,-4.173691219403609
+FJOH_RS11380,50S ribosomal protein L19,short,351,11526.0,3185.0,-1.2485163137112067
+FJOH_RS11415,cupin domain-containing protein,short,351,251.0,178.0,0.10348373031014174
+FJOH_RS11430,cytochrome c,short,309,97.0,324.0,2.3501400913892208
+FJOH_RS11435,GreA/GreB family elongation factor,short,399,1172.0,606.0,-0.3103521748399854
+FJOH_RS11450,tRNA-binding protein,short,336,518.0,38.0,-3.30553000353517
+FJOH_RS11465,PUR family DNA/RNA-binding protein,short,369,5921.0,1493.0,-1.4013210911141236
+FJOH_RS11485,preprotein translocase subunit YajC,short,276,3362.0,700.0,-1.6821757801103423
+FJOH_RS11580,Fur family transcriptional regulator,short,459,603.0,528.0,0.4026609435686104
+FJOH_RS11680,sugar 3%2C4-ketoisomerase,short,393,97.0,13.0,-2.2371404466506974
+FJOH_RS11720,hypothetical protein,short,450,83.0,41.0,-0.2689450286914887
+FJOH_RS11805,membrane protein insertion efficiency factor YidD,short,240,143.0,81.0,-0.30823124804501406
+FJOH_RS11810,cysteine--tRNA ligase,neighbour,1479,544.0,693.0,0.8878284530796662
+FJOH_RS11815,four helix bundle protein,family,390,158.0,29.0,-1.815230126149851
+FJOH_RS11820,GTP cyclohydrolase I FolE,neighbour,672,377.0,658.0,1.4078917283416306
+FJOH_RS11855,DUF1573 domain-containing protein,short,381,138.0,692.0,2.902861692809107
+FJOH_RS11910,DUF6265 family protein,short,480,929.0,118.0,-2.398652188226998
+FJOH_RS11925,DUF6934 family protein,short,468,139.0,2.0,-5.374760642962151
+FJOH_RS11950,GreA/GreB family elongation factor,short,381,112.0,5.0,-4.489611505711422
+FJOH_RS11975,helix-turn-helix domain-containing protein,short,249,566.0,8.0,-5.634128394743908
+FJOH_RS12025,hypothetical protein,short,354,1580.0,23.0,-5.553600803559714
+FJOH_RS12050,response regulator,short,450,221.0,173.0,0.18629198838198402
+FJOH_RS12140,helix-turn-helix domain-containing protein,short,408,475.0,42.0,-2.890767448539927
+FJOH_RS12145,hypothetical protein,short,387,1040.0,285.0,-1.3014132633072937
+FJOH_RS12155,T9SS type A sorting domain-containing protein,short,354,157.0,10.0,-4.338365436907524
+FJOH_RS12160,T9SS type A sorting domain-containing protein,short,399,243.0,102.0,-0.7977450076513882
+FJOH_RS12245,hypothetical protein,short,357,97.0,69.0,0.09338515498177728
+FJOH_RS12270,hypothetical protein,short,444,4108.0,407.0,-2.7372230100433597
+FJOH_RS12280,DUF2805 domain-containing protein,short,279,2163.0,208.0,-2.9083440560428127
+FJOH_RS12300,DoxX family protein,short,357,165.0,1.0,-6.5314029162759075
+FJOH_RS12335,RidA family protein,short,384,625.0,297.0,-0.4939047118711195
+FJOH_RS12375,OsmC family protein,short,402,1553.0,476.0,-1.1396061492301635
+FJOH_RS12430,hypothetical protein,short,411,272.0,40.0,-2.261670724600748
+FJOH_RS12435,DUF4268 domain-containing protein,short,441,4109.0,71.0,-5.198511242298962
+FJOH_RS12470,type II toxin-antitoxin system RelE/ParE family toxin,short,294,323.0,12.0,-4.333093979276206
+FJOH_RS12500,ribosomal maturation YjgA family protein,short,402,80.0,11.0,-2.642741969903142
+FJOH_RS12510,hypothetical protein,short,408,1086.0,176.0,-2.0593038130638717
+FJOH_RS12530,RrF2 family transcriptional regulator,short,450,218.0,31.0,-2.423769022481526
+FJOH_RS12590,DUF4834 family protein,short,288,171.0,509.0,2.163510394546651
+FJOH_RS12615,hypothetical protein,short,300,880.0,291.0,-0.9746687790394092
+FJOH_RS12675,thioredoxin-dependent thiol peroxidase,short,453,347.0,174.0,-0.3914595074961588
+FJOH_RS12695,hypothetical protein,short,423,200.0,43.0,-1.458861817783256
+FJOH_RS12715,membrane protein,short,327,223.0,206.0,0.3837752956826043
+FJOH_RS12750,hypothetical protein,short,300,159.0,31.0,-1.9135682370016056
+FJOH_RS12760,DUF6787 family protein,short,318,184.0,64.0,-0.8661140448605903
+FJOH_RS12795,4Fe-4S dicluster domain-containing protein,short,351,1576.0,1172.0,0.23012785759696164
+FJOH_RS12880,hypothetical protein,short,372,340.0,109.0,-1.042882073432185
+FJOH_RS12890,winged helix-turn-helix transcriptional regulator,short,351,71.0,103.0,1.1474711503484765
+FJOH_RS12910,type II toxin-antitoxin system RelE/ParE family toxin,short,315,143.0,8.0,-3.458726998909437
+FJOH_RS13105,hypothetical protein,short,246,152.0,62.0,-0.6753808469461173
+FJOH_RS13110,type II toxin-antitoxin system RelE/ParE family toxin,short,282,91.0,25.0,-1.2028253015426487
+FJOH_RS13115,Holliday junction resolvase RuvX,short,417,82.0,68.0,0.30548626717840865
+FJOH_RS13200,hypothetical protein,short,471,386.0,15.0,-4.085677646523805
+FJOH_RS13205,hypothetical protein,short,348,585.0,58.0,-2.660984851611364
+FJOH_RS13210,DoxX family protein,short,423,201.0,26.0,-2.4999842348297814
+FJOH_RS13225,hypothetical protein,short,459,87.0,98.0,0.8900150905668657
+FJOH_RS13230,DUF3817 domain-containing protein,short,312,225.0,114.0,-0.3997294555990665
+FJOH_RS13245,peptide-methionine (R)-S-oxide reductase MsrB,short,447,196.0,365.0,1.4945759852066989
+FJOH_RS13260,YbaB/EbfC family nucleoid-associated protein,short,321,3308.0,507.0,-2.1339467972294663
+FJOH_RS13310,DUF3037 domain-containing protein,short,384,589.0,58.0,-2.762736741498656
+FJOH_RS13340,helix-turn-helix domain-containing protein,short,396,1268.0,91.0,-3.2320839578917226
+FJOH_RS13415,OsmC family protein,short,420,123.0,191.0,1.2282648025333591
+FJOH_RS13465,acyl-CoA-binding protein,short,270,295.0,37.0,-2.4046294178191943
+FJOH_RS13490,ribosome silencing factor,short,372,735.0,336.0,-0.5764894106128886
+FJOH_RS13500,hypothetical protein,short,393,1045.0,496.0,-0.40886670955410537
+FJOH_RS13515,helix-turn-helix domain-containing protein,short,413,800.0,157.0,-1.7387557671990734
+FJOH_RS13555,hypothetical protein,short,447,759.0,1960.0,2.1312017201623257
+FJOH_RS13610,DUF1398 domain-containing protein,short,390,512.0,537.0,0.6623705889822659
+FJOH_RS13630,acyl-CoA thioesterase,short,438,702.0,497.0,0.1105647865442202
+FJOH_RS13760,DUF6965 family protein,short,255,464.0,73.0,-2.1366668492291034
+FJOH_RS13840,hypothetical protein,short,372,380.0,80.0,-1.6254275333273702
+FJOH_RS13875,hypothetical protein,short,372,97.0,6.0,-3.1920610197283743
+FJOH_RS13880,helix-turn-helix domain-containing protein,short,264,134.0,12.0,-3.1122129873553277
+FJOH_RS14020,hypothetical protein,short,390,144.0,5.0,-4.2190097268235025
+FJOH_RS14115,putative quinol monooxygenase,short,297,182.0,17.0,-2.7671680388629447
+FJOH_RS14150,ankyrin repeat domain-containing protein,short,384,5752.0,2107.0,-0.8566449253618766
+FJOH_RS14225,DUF1569 domain-containing protein,short,468,223.0,30.0,-2.3926556867092907
+FJOH_RS14230,nuclear transport factor 2 family protein,short,435,96.0,21.0,-1.4904490568715447
+FJOH_RS14390,BlaI/MecI/CopY family transcriptional regulator,short,369,65.0,71.0,0.7536913185135955
+FJOH_RS14440,DUF2853 family protein,short,342,121.0,31.0,-1.3313970010856542
+FJOH_RS14515,nuclear transport factor 2 family protein,short,471,118.0,90.0,0.14622887757152364
+FJOH_RS14525,hypothetical protein,short,480,303.0,105.0,-0.9641961024507268
+FJOH_RS14555,Lrp/AsnC family transcriptional regulator,short,480,4401.0,1493.0,-0.9472438959913951
+FJOH_RS14575,hypothetical protein,short,414,6461.0,6848.0,0.7411983355264468
+FJOH_RS14625,helix-turn-helix domain-containing protein,short,408,848.0,30.0,-4.186350920796014
+FJOH_RS14680,DoxX family protein,short,375,139.0,114.0,0.34452190178644515
+FJOH_RS14695,DUF2200 domain-containing protein,short,348,308.0,53.0,-2.012660656727693
+FJOH_RS14725,VOC family protein,short,393,702.0,61.0,-3.0711955432876046
+FJOH_RS14735,translation initiation factor,short,333,76.0,120.0,1.2701296768566863
+FJOH_RS26270,hypothetical protein,short,462,66.0,30.0,-0.500622508042385
+FJOH_RS14765,hypothetical protein,short,408,142.0,38.0,-1.3962344974108734
+FJOH_RS14770,hypothetical protein,short,429,196.0,27.0,-2.377405311142063
+FJOH_RS14780,DUF3817 domain-containing protein,short,294,554.0,185.0,-1.0032023558593683
+FJOH_RS14810,hypothetical protein,short,420,296.0,292.0,0.5644588370385653
+FJOH_RS14815,helix-turn-helix domain-containing protein,short,396,509.0,80.0,-2.090786943260727
+FJOH_RS14820,hypothetical protein,short,315,498.0,182.0,-0.8579081319821262
+FJOH_RS15000,hypothetical protein,short,270,86.0,7.0,-2.9131052299436164
+FJOH_RS15035,hypothetical protein,short,429,473.0,305.0,-0.06303883373100237
+FJOH_RS15085,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE,short,408,173.0,98.0,-0.31427417877489744
+FJOH_RS15100,DUF4258 domain-containing protein,short,375,118.0,98.0,0.40064613895163453
+FJOH_RS15120,GIY-YIG nuclease family protein,short,306,181.0,5.0,-4.464429395533619
+FJOH_RS15125,thiol-disulfide oxidoreductase DCC family protein,short,444,5386.0,38.0,-6.501711289253076
+FJOH_RS15140,type I restriction enzyme HsdR N-terminal domain-containing protein,short,453,90.0,22.0,-1.4778607088883453
+FJOH_RS15160,hypothetical protein,short,414,303.0,7.0,-5.548229596560058
+FJOH_RS15205,DUF4348 domain-containing protein,short,393,1529.0,146.0,-2.846307672882366
+FJOH_RS15490,ArsR/SmtB family transcription factor,short,330,1517.0,26.0,-5.2675750261953835
+FJOH_RS15730,helix-turn-helix domain-containing protein,short,249,601.0,8.0,-5.747216825858845
+FJOH_RS15750,DUF6520 family protein,short,294,99.0,94.0,0.6131295095950907
+FJOH_RS15760,DUF6965 family protein,short,297,431.0,171.0,-0.7297655661438678
+FJOH_RS15795,hypothetical protein,short,246,443.0,45.0,-2.673192763604709
+FJOH_RS15870,DUF6527 family protein,short,429,182.0,6.0,-4.413168317687924
+FJOH_RS26835,hypothetical protein,short,372,2490.0,211.0,-2.9537281384635734
+FJOH_RS15940,heme-binding domain-containing protein,short,471,313.0,16.0,-3.8685882576692934
+FJOH_RS16060,DUF6660 family protein,short,324,492.0,34.0,-3.2894841340075622
+FJOH_RS16095,winged helix-turn-helix transcriptional regulator,short,444,127.0,68.0,-0.29825837947999084
+FJOH_RS16115,winged helix-turn-helix transcriptional regulator,short,339,61.0,15.0,-1.6446722826798326
+FJOH_RS16325,helix-turn-helix domain-containing protein,short,414,361.0,75.0,-1.6312430638426676
+FJOH_RS16535,VOC family protein,short,456,98.0,43.0,-0.4580805267517271
+FJOH_RS16625,hypothetical protein,short,453,3633.0,1999.0,-0.2923961544175033
+FJOH_RS16670,IS1595 family transposase,short,462,84.0,19.0,-1.593524054835043
+FJOH_RS16675,hypothetical protein,short,378,4190.0,779.0,-2.056336688237159
+FJOH_RS26640,hypothetical protein,short,360,81.0,45.0,-0.24064704646609544
+FJOH_RS16915,type VI secretion system tube protein TssD,short,387,2306.0,1150.0,-0.4165046092174938
+FJOH_RS17080,DMT family transporter,short,327,380.0,228.0,-0.1301179532967652
+FJOH_RS17095,GNAT family N-acetyltransferase,short,447,130.0,274.0,1.651351529233639
+FJOH_RS17145,DoxX family protein,short,387,2180.0,698.0,-1.0226948507961688
+FJOH_RS17160,DoxX family membrane protein,short,435,107.0,95.0,0.5190884844816654
+FJOH_RS17195,DUF1634 domain-containing protein,short,408,292.0,110.0,-0.7808415024128728
+FJOH_RS17250,hypothetical protein,short,354,94.0,9.0,-3.7848626326976587
+FJOH_RS17345,DUF6660 family protein,short,324,394.0,94.0,-1.4696281428750853
+FJOH_RS17410,response regulator,short,429,3399.0,633.0,-1.8546885435316103
+FJOH_RS17455,hypothetical protein,short,444,350.0,19.0,-3.550653390722285
+FJOH_RS17465,cupin domain-containing protein,short,408,615.0,193.0,-1.100813604673817
+FJOH_RS17470,(R)-mandelonitrile lyase,short,417,63.0,20.0,-0.9969762649704369
+FJOH_RS17485,PaaI family thioesterase,short,453,194.0,848.0,2.681641539421204
+FJOH_RS17500,hypothetical protein,short,387,242.0,149.0,-0.15583416888292298
+FJOH_RS17515,lysozyme inhibitor LprI family protein,short,405,303.0,136.0,-0.6035392965179375
+FJOH_RS17525,ArsR/SmtB family transcription factor,short,303,192.0,81.0,-0.6471556260175065
+FJOH_RS17555,5-carboxymethyl-2-hydroxymuconate Delta-isomerase,short,345,216.0,48.0,-1.632506481288371
+FJOH_RS17685,hypothetical protein,short,417,822.0,813.0,0.6935350798629772
+FJOH_RS17690,hypothetical protein,short,411,104.0,15.0,-2.274427733901248
+FJOH_RS17715,bacillithiol system redox-active protein YtxJ,short,390,178.0,121.0,0.06845928158684633
+FJOH_RS17815,SsrA-binding protein SmpB,short,456,502.0,125.0,-1.3837571325368503
+FJOH_RS17845,YggS family pyridoxal phosphate-dependent enzyme,neighbour,660,127.0,72.0,-0.2231620597243421
+FJOH_RS17850,four helix bundle protein,family,348,101.0,4.0,-4.65330426755903
+FJOH_RS17855,exonuclease domain-containing protein,neighbour,1362,165.0,24.0,-2.1161603928576773
+FJOH_RS17940,DNA-directed RNA polymerase subunit omega,short,318,1596.0,876.0,-0.2300640496145979
+FJOH_RS17955,DUF6913 domain-containing protein,short,459,148.0,32.0,-1.5892087714944596
+FJOH_RS18000,DUF6495 family protein,short,474,361.0,127.0,-0.9415520351586074
+FJOH_RS18005,50S ribosomal protein L9,short,441,4222.0,5697.0,1.0372173370485183
+FJOH_RS18010,30S ribosomal protein S18,short,297,802.0,3237.0,2.5970281523672583
+FJOH_RS18015,30S ribosomal protein S6,short,342,1753.0,3001.0,1.3544740237132011
+FJOH_RS18035,DUF2147 domain-containing protein,short,429,459.0,446.0,0.6002782108056685
+FJOH_RS18060,OsmC family protein,short,396,80.0,87.0,0.7249655277201925
+FJOH_RS18065,GNAT family N-acetyltransferase,short,285,535.0,93.0,-1.933901868358947
+FJOH_RS18075,antibiotic biosynthesis monooxygenase family protein,short,303,406.0,62.0,-2.1384011053094945
+FJOH_RS18080,23S rRNA (pseudouridine(1915)-N(3))-methyltransferase RlmH,short,474,69.0,72.0,0.7184945885956528
+FJOH_RS18105,DUF6934 family protein,short,474,122.0,4.0,-4.77473303475472
+FJOH_RS18115,hypothetical protein,short,459,120.0,43.0,-0.828292352920487
+FJOH_RS18145,ATP-dependent Clp protease adaptor ClpS,short,276,2300.0,371.0,-2.0183785476398204
+FJOH_RS18160,hypothetical protein,short,453,61.0,49.0,0.2580980545827661
+FJOH_RS18165,hypothetical protein,short,327,65.0,24.0,-0.8863145937958802
+FJOH_RS18190,hypothetical protein,short,309,68.0,6.0,-3.055790440265765
+FJOH_RS18240,DUF3995 domain-containing protein,short,426,380.0,8.0,-5.0618433273601795
+FJOH_RS18285,hypothetical protein,short,294,86.0,2.0,-4.891925295063129
+FJOH_RS18350,hypothetical protein,short,459,362.0,4.0,-5.647641332845372
+FJOH_RS18380,hypothetical protein,short,330,1814.0,56.0,-4.386722119438573
+FJOH_RS18400,DUF6520 family protein,short,270,213.0,108.0,-0.3340822726599133
+FJOH_RS18435,DUF6965 family protein,short,291,546.0,150.0,-1.0912849005472685
+FJOH_RS18440,response regulator,short,447,497.0,12.0,-4.800668420335767
+FJOH_RS26315,YbbC/YhhH family protein,short,348,71.0,15.0,-1.5673995096512516
+FJOH_RS18705,hypothetical protein,short,453,3123.0,327.0,-2.6763087244773582
+FJOH_RS18745,DUF6922 domain-containing protein,short,318,101.0,21.0,-1.7889783037408737
+FJOH_RS18755,hypothetical protein,short,342,81.0,14.0,-2.2785591853354883
+FJOH_RS18780,helix-turn-helix domain-containing protein,short,408,442.0,247.0,-0.25641313197737436
+FJOH_RS18785,hypothetical protein,short,252,75.0,60.0,0.26462317166812693
+FJOH_RS18885,helix-turn-helix domain-containing protein,short,417,60.0,62.0,1.0264318796288625
+FJOH_RS18940,ASCH domain-containing protein,short,375,209.0,30.0,-2.2125905326118596
+FJOH_RS18965,DUF5958 family protein,short,435,460.0,35.0,-3.1541544874742784
+FJOH_RS18995,helix-turn-helix transcriptional regulator,short,471,1449.0,472.0,-1.0752787678656626
+FJOH_RS19040,helix-turn-helix domain-containing protein,short,417,207.0,110.0,-0.3368095312432031
+FJOH_RS19195,hypothetical protein,short,456,3831.0,77.0,-5.079297560003486
+FJOH_RS19275,helix-turn-helix domain-containing protein,short,417,270.0,383.0,1.1332354844823893
+FJOH_RS19340,carboxymuconolactone decarboxylase family protein,short,453,830.0,18.0,-4.887739988711333
+FJOH_RS19425,Hsp20/alpha crystallin family protein,short,453,1710.0,63024.0,5.787283162939301
+FJOH_RS19490,hypothetical protein,short,300,136.0,17.0,-2.3282838478135814
+FJOH_RS27270,DUF6965 family protein,short,321,296.0,83.0,-1.2575415736867426
+FJOH_RS19575,hypothetical protein,short,246,812.0,337.0,-0.6449302710345286
+FJOH_RS19730,3-hydroxyacyl-ACP dehydratase FabZ family protein,short,438,227.0,24.0,-2.7977662971356074
+FJOH_RS19765,winged helix-turn-helix transcriptional regulator,short,363,142.0,136.0,0.48986497504526544
+FJOH_RS19790,response regulator,short,456,152.0,177.0,0.8431291771185636
+FJOH_RS19875,Lrp/AsnC family transcriptional regulator,short,453,765.0,261.0,-0.9703301065652727
+FJOH_RS19920,winged helix-turn-helix transcriptional regulator,short,348,275.0,34.0,-2.3656942512573917
+FJOH_RS19930,winged helix-turn-helix transcriptional regulator,short,366,115.0,22.0,-1.671196957871506
+FJOH_RS20110,response regulator,short,405,117.0,12.0,-2.982427362766886
+FJOH_RS20170,RNA methyltransferase,short,459,158.0,26.0,-2.1263682991726207
+FJOH_RS20270,MgtC/SapB family protein,short,423,313.0,38.0,-2.700609532953935
+FJOH_RS20310,response regulator transcription factor,short,366,77.0,198.0,2.0095568245032904
+FJOH_RS20360,hypothetical protein,short,339,373.0,27.0,-3.178170467688203
+FJOH_RS20470,RidA family protein,short,390,295.0,15.0,-3.5544222733759803
+FJOH_RS20505,DoxX family protein,short,402,105.0,210.0,1.6763760730314943
+FJOH_RS20570,hypothetical protein,short,330,106.0,5.0,-3.6908685159216432
+FJOH_RS20755,response regulator,short,405,63.0,44.0,0.07266917624214979
+FJOH_RS20820,OsmC family protein,short,417,146.0,834.0,3.0413928567546447
+FJOH_RS20860,winged helix-turn-helix transcriptional regulator,short,345,79.0,154.0,1.6343550135644038
+FJOH_RS21030,DUF2271 domain-containing protein,short,471,192.0,386.0,1.6280972126458195
+FJOH_RS21375,DUF3861 domain-containing protein,short,294,190.0,56.0,-1.126006549406635
+FJOH_RS21400,DUF2024 family protein,short,264,65.0,22.0,-1.067505844851232
+FJOH_RS21425,TlpA family protein disulfide reductase,short,477,62.0,84.0,1.013082682046223
+FJOH_RS21455,IS200/IS605 family transposase,short,462,201.0,129.0,-0.04579391010233752
+FJOH_RS21530,SpoIIAA family protein,short,381,254.0,30.0,-2.4342156374890727
+FJOH_RS21645,YhcH/YjgK/YiaL family protein,short,450,66.0,270.0,2.628420929092895
+FJOH_RS21735,YegP family protein,short,333,3444.0,2006.0,-0.20791609943861059
+FJOH_RS22135,hypothetical protein,short,459,215.0,53.0,-1.6191206001792517
+FJOH_RS22245,hypothetical protein,short,462,248.0,109.0,-0.565418021527582
+FJOH_RS22260,DoxX family protein,short,381,198.0,125.0,-0.19195830463499633
+FJOH_RS22440,hypothetical protein,short,249,319.0,70.0,-1.6027216810444722
+FJOH_RS22445,KTSC domain-containing protein,short,441,4253.0,822.0,-1.729505845162933
+FJOH_RS22455,TlpA family protein disulfide reductase,short,339,563.0,285.0,-0.4967471075390058
+FJOH_RS22475,hypothetical protein,short,255,146.0,15.0,-3.1802987139035133
+FJOH_RS22495,hypothetical protein,short,303,1095.0,13.0,-5.7388609586394
+FJOH_RS22620,helix-turn-helix transcriptional regulator,short,264,187.0,59.0,-1.0028186661830192
+FJOH_RS22640,DUF6520 family protein,short,270,470.0,189.0,-0.746040144451467
+FJOH_RS22650,hypothetical protein,short,291,181.0,82.0,-0.6460545772567042
+FJOH_RS22700,DUF3024 domain-containing protein,short,348,77.0,93.0,1.0154659112813158
+FJOH_RS22755,hypothetical protein,short,363,150.0,44.0,-1.0747171695030613
+FJOH_RS22785,hypothetical protein,short,390,1090.0,83.0,-3.069535217381716
+FJOH_RS22820,Hsp20/alpha crystallin family protein,short,453,2106.0,49650.0,5.124476961280713
+FJOH_RS22840,DoxX family protein,short,315,139.0,0.0,-7.368126354992525
+FJOH_RS22890,transposase,short,291,75.0,10.0,-2.4794821721242286
+FJOH_RS23055,hypothetical protein,short,396,1580.0,256.0,-2.0484564333580204
+FJOH_RS23140,hypothetical protein,short,279,335.0,179.0,-0.27402084578348
+FJOH_RS23345,hypothetical protein,short,411,63.0,11.0,-1.9253164417774897
+FJOH_RS23370,SH3 domain-containing protein,short,294,186.0,48.0,-1.2854592990013023
+FJOH_RS23375,type II toxin-antitoxin system RelE/ParE family toxin,short,294,354.0,12.0,-4.216882574185484
+FJOH_RS23380,type II toxin-antitoxin system ParD family antitoxin,short,249,129.0,25.0,-3.3847474396072887
+FJOH_RS23385,LysM peptidoglycan-binding domain-containing protein,short,372,76.0,95.0,0.9232758245929414
+FJOH_RS23470,hypothetical protein,short,333,849.0,178.0,-1.62082589325187
+FJOH_RS23650,protease complex subunit PrcB family protein,short,426,170.0,187.0,0.6866432125416768
+FJOH_RS23690,RidA family protein,short,381,705.0,853.0,1.0522679245525983
+FJOH_RS23800,GNAT family N-acetyltransferase,short,432,271.0,43.0,-1.980651735528265
+FJOH_RS23865,DUF3291 domain-containing protein,short,465,212.0,26.0,-2.620756133027843
+FJOH_RS24050,DUF1810 domain-containing protein,short,450,105.0,39.0,-0.8355869199703152
+FJOH_RS24060,Lrp/AsnC family transcriptional regulator,short,453,337.0,59.0,-1.8737224042840086
+FJOH_RS24085,DUF4293 domain-containing protein,short,417,46838.0,755.0,-5.383558284090828
+FJOH_RS24195,hypothetical protein,short,399,67.0,40.0,-0.24389684220372065
+FJOH_RS24215,3-hydroxyacyl-ACP dehydratase FabZ family protein,short,414,66.0,83.0,0.9137774934681856
+FJOH_RS24285,SRPBCC family protein,short,468,525.0,113.0,-1.6851882969162524
+FJOH_RS24370,PaaI family thioesterase,short,432,201.0,119.0,-0.2115766158096545
+FJOH_RS24475,helix-turn-helix domain-containing protein,short,399,1590.0,188.0,-2.572586348431448
+FJOH_RS24545,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,neighbour,2391,279.0,1107.0,2.5260334153807684
+FJOH_RS24550,four helix bundle protein,family,354,107.0,4.0,-4.370236422930738
+FJOH_RS24555,thiolase family protein,neighbour,1182,112.0,852.0,3.457287330431272
+FJOH_RS24580,META domain-containing protein,short,438,84.0,170.0,1.659423826390056
+FJOH_RS24605,hypothetical protein,short,282,505.0,97.0,-1.8006165000410486
+FJOH_RS24610,Dps family protein,short,480,3633.0,988.0,-1.3200321072248038
+FJOH_RS24640,hypothetical protein,short,378,191.0,12.0,-3.3003819004945645
+FJOH_RS24645,pyrophosphohydrolase domain-containing protein,short,381,459.0,506.0,0.9612903320959786
+FJOH_RS24670,hypothetical protein,short,459,239.0,262.0,0.7785090540150499
+FJOH_RS24705,arsenate reductase (glutaredoxin),short,345,63.0,137.0,1.618167910269068
+FJOH_RS24995,response regulator,short,450,68.0,73.0,0.7826902317062102
+FJOH_RS25005,lipocalin family protein,short,417,93.0,110.0,0.9197229930926994
+FJOH_RS25135,hypothetical protein,short,378,800.0,147.0,-1.7461643288607973
+FJOH_RS25150,ACT domain-containing protein,short,393,536.0,31.0,-3.544909660350285
+FJOH_RS25165,rhodanese-like domain-containing protein,short,312,2087.0,847.0,-0.7420244507386395
+FJOH_RS25185,helix-turn-helix domain-containing protein,short,402,703.0,146.0,-1.727078690522939
+FJOH_RS25190,hypothetical protein,short,438,101.0,64.0,-0.07321695828350422
+FJOH_RS25195,Panacea domain-containing protein,short,450,63.0,77.0,0.9009215412766071
+FJOH_RS25230,DUF6691 family protein,short,480,101.0,133.0,0.9054465466084937
+FJOH_RS25245,MarR family winged helix-turn-helix transcriptional regulator,short,462,63.0,51.0,0.28119992969712665
+FJOH_RS25300,gamma-glutamylcyclotransferase family protein,short,321,89.0,210.0,1.824110341863909
+FJOH_RS25360,2TM domain-containing protein,short,393,73.0,112.0,1.2344046485479676
+FJOH_RS25405,DinB family protein,short,459,83.0,218.0,1.982702561094056
+FJOH_RS25415,SMU1112c/YaeR family gloxylase I-like metalloprotein,short,390,286.0,70.0,-1.4623357889978494
+FJOH_RS25430,IS1096 element passenger TnpR family protein,neighbour,543,1180.0,1207.0,0.6517759461764913
+FJOH_RS25435,four helix bundle protein,family,360,352.0,5.0,-5.393775540344656
+FJOH_RS25440,nucleoid-associated protein,neighbour,1059,11681.0,1147.0,-2.738888798353699
+FJOH_RS25510,30S ribosomal protein S20,short,252,22473.0,2226.0,-2.7521845556999778
+FJOH_RS25640,DUF5615 family PIN-like protein,short,336,649.0,27.0,-4.576689623052646
+FJOH_RS25670,DUF1573 domain-containing protein,short,417,276.0,44.0,-2.1884612365264653
+FJOH_RS25710,nucleoside-diphosphate kinase,short,420,11011.0,4939.0,-0.5525781559633421
+FJOH_RS25715,DUF721 domain-containing protein,short,297,321.0,58.0,-1.803218041475464
+FJOH_RS25720,hypothetical protein,short,441,70.0,40.0,-0.13884923716239236
+FJOH_RS25755,Hpt domain-containing protein,short,345,654.0,264.0,-0.6819949628499451
+FJOH_RS25825,helix-turn-helix domain-containing protein,short,402,251.0,72.0,-1.245367345079509
+FJOH_RS25855,hypothetical protein,short,378,736.0,97.0,-2.4203379785712724
+FJOH_RS25925,RrF2 family transcriptional regulator,short,408,557.0,27.0,-3.714086929234144

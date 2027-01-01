@@ -1,0 +1,41 @@
+patient,outcome,outcome_group,Rv0678,mutations_at_follow_up,run
+01,Died,unfavorable,no mutation,,
+02,Died,unfavorable,no mutation,,
+03,Died,unfavorable,other mutation,"+GA at 139, +G at 139, 93delG",
+04,Died,unfavorable,other mutation,278T>C,
+05,Died,unfavorable,no mutation,,
+06,Completed,favorable,no mutation,,
+07,Died,unfavorable,no mutation,,
+08,Completed,favorable,no mutation,,
+09,Died,unfavorable,no mutation,,
+10,Died,unfavorable,other mutation,+TC at 141,
+11,Lost to follow-up,unknown,no mutation,,
+12,Died,unfavorable,base gained or lost in a run,+C at 142,CCC
+13,Not evaluated,unknown,no mutation,,
+14,Died,unfavorable,base gained or lost in a run,"-G at 16 (14% of reads in the genome); also 220C>G, 107C>T",GGGG
+15,Completed,favorable,no mutation,,
+16,Completed,favorable,no mutation,,
+17,Not evaluated,unknown,no mutation,,
+18,Died,unfavorable,base gained or lost in a run,+G at 193 (16%); also +G at 269,GGGGGG
+19,Failed,unfavorable,other mutation,+G at 125,
+20,Cured,favorable,no mutation,,
+21,Died,unfavorable,base gained or lost in a run,-C at 289,CCC
+22,Failed,unfavorable,other mutation,+G at 139,
+23,Died,unfavorable,no mutation,,
+24,Lost to follow-up,unknown,no mutation,,
+25,Died,unfavorable,base gained or lost in a run,+C at 142,CCC
+26,Failed,unfavorable,base gained or lost in a run,+G at 193 (57%),GGGGGG
+27,Failed,unfavorable,other mutation,137G>A,
+28,Lost to follow-up,unknown,other mutation,"+GT at 133, +G at 137, +G at 139",
+29,Died,unfavorable,other mutation,136T>C,
+30,Cured,favorable,no mutation,,
+31,Cured,favorable,no mutation,,
+32,Died,unfavorable,no mutation,,
+33,Died,unfavorable,other mutation,"263A>G, 136T>C",
+34,Lost to follow-up,unknown,no mutation,,
+35,Died,unfavorable,no mutation,,
+36,Died,unfavorable,base gained or lost in a run,+C at 142,CCC
+37,Cured,favorable,no mutation,,
+38,Failed,unfavorable,base gained or lost in a run,+C at 142,CCC
+39,Died,unfavorable,base gained or lost in a run,+C at 142,CCC
+40,Not evaluated,unknown,other mutation,-A at 292,

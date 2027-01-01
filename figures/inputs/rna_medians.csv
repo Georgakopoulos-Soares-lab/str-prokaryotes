@@ -1,0 +1,14 @@
+panel,row,group,n,median,ci95_low,ci95_high,resampled
+c,upstream junction,TIGR02436,72,0.7253,0.56,0.78,genera
+c,upstream junction,matched genes,72,0.5239,0.28,0.59,genera
+c,downstream junction,TIGR02436,72,0.6375,0.5,0.78,genera
+c,downstream junction,matched genes,72,0.6009,0.37,0.68,genera
+d,footprints per transcript,family,11,-4.5683,-5.39,-2.09,genes
+d,footprints per transcript,neighbour,22,-0.2096,-0.49,1.32,genes
+d,footprints per transcript,short,559,-1.0028,-1.23,-0.84,genes
+e,downstream / upstream,TIGR02436,72,-0.214,-0.678,-0.077,genera
+e,downstream / upstream,other gene,455,0.0413,-0.12,0.2,genera
+e,upstream gene,TIGR02436,72,0.2638,0.096,0.883,genera
+e,upstream gene,other gene,455,0.0116,-0.134,0.2,genera
+e,downstream gene,TIGR02436,72,0.0801,-0.143,0.294,genera
+e,downstream gene,other gene,455,0.1407,-0.083,0.406,genera

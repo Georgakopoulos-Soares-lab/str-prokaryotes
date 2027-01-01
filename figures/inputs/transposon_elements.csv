@@ -1,0 +1,12 @@
+panel,host,strain,element,length_bp,left_end,right_end_inverted,genes,target
+a,Cyanobacterium aponinum,PCC 10605,insertion,627,CTGACGTTACGCACTTA,CTGATGTTACGCAAAAA,46-370 TIGR02436,
+a,Cyanobacterium aponinum,UTEX 3222,decayed copy,457,,CTGACGTTACGCAGTCA,0-432 broken transposase,
+a,Iodobacter fluviatilis,PCH194,transposon,1105,CTGATGTTACGCAGTCC,CTGATGTTACGCACCCA,30-1083 transposase,
+a,Methylobacter,sp. G7,transposon,1105,CTGATGTTACGCAGCCA,CTGATGTTACGCACCCA,20-1097 transposase,
+a,Pleurocapsa,PCC 7319,"transposon, frameshift",1094,CTGACGTTACGCACTCT,CTGACGTTACGCAAAAG,30-1070 broken transposase,
+a,Pseudanabaena,sp. SR411,transposon,1134,CTGATGTTACGTGGAAG,CTGATGTTACGTGGAAG,30-1113 transposase,
+c,Synechocystis,PCC 7509,"ISL3, 22 copies in 13 cyanobacteria",1798,,,64-1735 transposase,8 bp duplicated
+c,Nostoc,PCC 7524,"ISL3, 30 copies in 12 cyanobacteria",2317,,,126-1845 transposase; 1868-2228 TIGR02436,8 bp duplicated
+c,Nostoc,LEGE 12447,"ISL3, 35 copies in 23 Nostoc genomes",277,,,,8 bp duplicated
+c,Mesoterricola,GCF_030295425.1,"IS5, 23 copies in one genome",1375,,,41-860 transposase; 965-1375 GxxExxY,CTAG
+c,Mesoterricola,GCF_030846775.1,"IS630, 7 copies in one genome",1870,,,25-1168 transposase; 1154-1808 GxxExxY,CTAG

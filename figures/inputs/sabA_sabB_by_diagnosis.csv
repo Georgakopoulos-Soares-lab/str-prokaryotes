@@ -1,0 +1,1732 @@
+assembly,bioproject,country,diagnosis,cagA,sabA,sabA_by_sequence,sabA_by_place,sabA_CT_copies,sabB,sabB_by_sequence,sabB_by_place,sabB_CT_copies
+GCA_003050665.1,PRJNA231221,Australia,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_006337405.1,PRJNA490474,Germany,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_006337485.1,PRJNA490474,Germany,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_021184145.1,PRJNA786001,USA,ulcer,present,on,on,on,7.0,off,off,off,9.0
+GCA_006338045.1,PRJNA490474,Germany,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001433495.1,PRJNA264984,Mexico,cancer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_008027395.1,PRJNA203445,Mexico,cancer,present,on,on,on,8.0,on,on,on,8.0
+GCA_008032975.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_022925815.1,PRJNA816422,China,gastritis,present,off,not read,off,6.0,not read,not read,not read,
+GCA_022921455.1,PRJNA816422,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_010917555.1,PRJNA604073,Colombia,gastritis,present,off,not read,off,8.0,off,off,not read,8.0
+GCA_030062605.1,PRJNA604073,Colombia,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_022921935.1,PRJNA816422,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_006338945.1,PRJNA490474,Germany,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_006338685.1,PRJNA490474,Germany,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_022921315.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_006337265.1,PRJNA490474,Germany,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_006337425.1,PRJNA490474,Germany,gastritis,present,on,on,on,8.0,on,not read,on,4.0
+GCA_022922415.1,PRJNA816422,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_006339065.1,PRJNA490474,Germany,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_022924995.1,PRJNA816422,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_006337875.1,PRJNA490474,Germany,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_010917675.1,PRJNA604073,Colombia,gastritis,present,on,on,on,8.0,on,on,on,10.0
+GCA_022923035.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925945.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_006337285.1,PRJNA490474,Germany,gastritis,present,on,on,on,7.0,on,not read,on,4.0
+GCA_022921575.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_010917155.1,PRJNA604073,Colombia,gastritis,absent,off,off,off,12.0,off,off,off,8.0
+GCA_006337745.1,PRJNA490474,Germany,gastritis,present,on,on,on,10.0,off,off,off,9.0
+GCA_055387935.1,PRJDB17787,Japan,ulcer,present,on,on,on,8.0,not read,not read,not read,
+GCA_006338145.1,PRJNA490474,Germany,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_035621295.1,PRJNA1056682,South Korea,ulcer,present,on,on,on,6.0,off,not read,off,6.0
+GCA_022924735.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_006337305.1,PRJNA490474,Germany,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_011456275.1,PRJNA522954,USA,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_022921995.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923055.1,PRJNA816422,China,ulcer,present,on,on,on,4.0,not read,not read,not read,
+GCA_006338815.1,PRJNA490474,Germany,gastritis,present,on,on,on,8.0,on,not read,on,4.0
+GCA_006338285.1,PRJNA490474,Germany,gastritis,present,off,off,off,9.0,off,off,off,10.0
+GCA_006339365.1,PRJNA490474,Germany,gastritis,absent,off,off,off,5.0,off,off,off,5.0
+GCA_022924475.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925275.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924875.1,PRJNA816422,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_055388165.1,PRJDB17787,Japan,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_034498235.1,PRJNA1047277,South Korea,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022922175.1,PRJNA816422,China,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_022923655.1,PRJNA816422,China,ulcer,present,on,on,on,11.0,not read,not read,not read,
+GCA_022923395.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921175.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,off,not read,off,9.0
+GCA_022922515.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925415.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_059997335.1,PRJNA1224493,India,gastritis,absent,off,off,not read,8.0,off,not read,off,8.0
+GCA_056828805.1,PRJNA1224493,India,gastritis,present,on,on,on,7.0,off,not read,off,6.0
+GCA_022488705.2,PRJNA1224493,India,gastritis,present,off,off,off,7.0,off,off,off,8.0
+GCA_022488565.2,PRJNA1224493,India,gastritis,present,off,off,off,7.0,off,off,off,8.0
+GCA_059048245.1,PRJNA1470405,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_056868465.1,PRJNA1224493,India,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_059047915.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,on,on,on,7.0
+GCA_059047425.1,PRJNA1470405,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_059048485.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_008032995.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_056829055.1,PRJNA1224493,India,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048565.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_056828725.1,PRJNA1224493,India,gastritis,present,on,on,on,5.0,on,on,on,7.0
+GCA_062113386.1,PRJNA1113199,India,gastritis,present,on,on,on,6.0,not read,not read,not read,
+GCA_021184165.1,PRJNA786001,USA,metaplasia,present,on,on,on,10.0,off,off,off,8.0
+GCA_062113387.1,PRJNA1113199,India,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_022488765.2,PRJNA1224493,India,gastritis,present,off,off,off,9.0,off,off,off,6.0
+GCA_056828785.1,PRJNA1224494,India,gastritis,present,off,off,off,9.0,off,off,off,6.0
+GCA_022488665.2,PRJNA1224493,India,gastritis,absent,off,off,off,4.0,not read,not read,not read,
+GCA_022924455.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923635.1,PRJNA816422,China,ulcer,present,on,on,on,5.0,not read,not read,not read,
+GCA_022922295.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921815.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022922775.1,PRJNA816422,China,ulcer,present,off,off,off,10.0,not read,not read,not read,
+GCA_022923015.1,PRJNA816422,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_022923915.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921875.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_022924575.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_035621315.1,PRJNA1056685,South Korea,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_022923275.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924415.1,PRJNA816422,China,ulcer,present,on,not read,on,5.0,not read,not read,not read,
+GCA_022925575.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925905.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_003855475.1,PRJNA506489,China,ulcer,present,on,not read,on,11.0,not read,not read,not read,
+GCA_008032475.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_008032615.1,PRJNA203445,Mexico,gastritis,present,on,on,on,5.0,on,on,on,7.0
+GCA_008033015.1,PRJNA203445,Mexico,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_008033035.1,PRJNA203445,Mexico,gastritis,present,off,off,off,7.0,off,off,off,7.0
+GCA_008032735.1,PRJNA203445,Mexico,cancer,present,on,on,on,7.0,on,on,on,7.0
+GCA_059048255.1,PRJNA1470405,China,gastritis,present,off,off,off,4.0,not read,not read,not read,
+GCA_062105559.1,PRJNA1224493,India,ulcer,present,off,off,off,7.0,off,off,off,8.0
+GCA_022923075.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_062105561.1,PRJNA1224493,India,gastritis,present,off,off,off,6.0,off,not read,off,6.0
+GCA_022488725.2,PRJNA1224493,India,cancer,present,off,off,not read,10.0,off,not read,off,10.0
+GCA_056828775.1,PRJNA1224493,India,gastritis,present,off,off,off,6.0,off,not read,off,6.0
+GCA_059047645.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_056828715.1,PRJNA1224493,India,gastritis,present,off,off,off,6.0,off,off,off,7.0
+GCA_022488675.2,PRJNA1224493,India,gastritis,present,off,off,off,7.0,off,off,off,6.0
+GCA_022921695.1,PRJNA816422,China,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_022925835.1,PRJNA816422,China,ulcer,present,on,on,on,4.0,not read,not read,not read,
+GCA_022924495.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923595.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925875.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924275.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_035621875.1,PRJNA1056684,South Korea,ulcer,present,on,on,on,7.0,off,off,off,7.0
+GCA_022924535.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022922055.1,PRJNA816422,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_022921355.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921895.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_006339235.1,PRJNA490474,Germany,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_004088155.1,PRJNA512253,China,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_004088075.1,PRJNA512257,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000392535.3,PRJNA196986,Malaysia,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_008033055.1,PRJNA203445,Mexico,gastritis,present,on,on,on,9.0,off,off,off,7.0
+GCA_008281125.1,PRJNA203445,Mexico,cancer,present,on,on,on,7.0,on,on,on,7.0
+GCA_008026615.1,PRJNA203445,Mexico,cancer,present,on,not read,on,8.0,on,on,not read,8.0
+GCA_022925775.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,off,off,off,5.0
+GCA_022924435.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_022924555.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_022922035.1,PRJNA816422,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_022922955.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921775.1,PRJNA816422,China,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_006338545.1,PRJNA490474,Germany,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_022923115.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925175.1,PRJNA816422,China,gastritis,present,off,off,off,8.0,on,not read,on,7.0
+GCA_022924175.1,PRJNA816422,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_022924355.1,PRJNA816422,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_022923555.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925925.1,PRJNA816422,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_022921255.1,PRJNA816422,China,ulcer,present,on,on,on,6.0,not read,not read,not read,
+GCA_022925755.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924395.1,PRJNA816422,China,ulcer,present,on,not read,on,4.0,not read,not read,not read,
+GCA_022923615.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924375.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_006337345.1,PRJNA490474,Germany,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_022923095.1,PRJNA816422,China,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_022921295.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022922975.1,PRJNA816422,China,ulcer,present,on,not read,on,7.0,not read,not read,not read,
+GCA_006337465.1,PRJNA490474,Germany,gastritis,present,off,off,off,8.0,off,not read,off,8.0
+GCA_022923675.1,PRJNA816422,China,ulcer,present,off,not read,off,11.0,not read,not read,not read,
+GCA_022925295.1,PRJNA816422,China,ulcer,present,off,off,not read,5.0,off,not read,off,5.0
+GCA_022922655.1,PRJNA816422,China,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_022922015.1,PRJNA816422,China,ulcer,present,off,off,off,5.0,not read,not read,not read,
+GCA_022921195.1,PRJNA816422,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_001433515.1,PRJNA264984,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_022925795.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_028662055.1,PRJNA929472,not applicable,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_001991095.1,PRJNA306775,Australia,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_008026815.1,PRJNA203445,Mexico,cancer,present,off,off,off,7.0,not read,not read,not read,
+GCA_008033075.1,PRJNA203445,Mexico,gastritis,present,off,off,off,6.0,off,off,off,4.0
+GCA_022921215.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921235.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925855.1,PRJNA816422,China,gastritis,present,off,not read,off,6.0,not read,not read,not read,
+GCA_022921275.1,PRJNA816422,China,ulcer,present,on,not read,on,6.0,not read,not read,not read,
+GCA_022924655.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925675.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022922915.1,PRJNA816422,China,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_022921955.1,PRJNA816422,China,ulcer,present,off,off,off,4.0,not read,not read,not read,
+GCA_059047205.1,PRJNA1470405,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_008032955.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_008026175.1,PRJNA203445,Mexico,cancer,present,on,on,on,7.0,on,not read,on,4.0
+GCA_056833495.1,PRJNA1224493,India,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_059047745.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047385.1,PRJNA1470405,China,gastritis,present,off,not read,off,6.0,off,not read,off,6.0
+GCA_059294875.1,PRJNA1470405,China,gastritis,present,on,not read,on,5.0,not read,not read,not read,
+GCA_059048645.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003640585.1,PRJNA485550,Viet Nam,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_022922995.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923515.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_035621155.1,PRJNA1056683,South Korea,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_002222575.1,PRJNA393647,China,gastritis,present,on,on,off,8.0,on,not read,on,7.0
+GCA_022923695.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_008026375.1,PRJNA203445,Mexico,cancer,present,on,on,on,11.0,on,on,on,8.0
+GCA_023024705.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_023024805.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921855.1,PRJNA816422,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_022923775.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925215.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921835.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923155.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921915.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022924515.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921795.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022923575.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022921975.1,PRJNA816422,China,gastritis,present,on,not read,on,11.0,not read,not read,not read,
+GCA_059048345.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047525.1,PRJNA1470405,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_059048605.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048125.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048525.1,PRJNA1470405,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_059047325.1,PRJNA1470405,China,gastritis,present,on,not read,on,5.0,not read,not read,not read,
+GCA_022921755.1,PRJNA816422,China,ulcer,present,on,on,on,4.0,not read,not read,not read,
+GCA_059047225.1,PRJNA1470405,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_003939085.1,PRJNA494842,Belarus,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_059047905.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022925255.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_002206465.2,PRJNA231221,USA,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_006874685.1,PRJNA494865,missing,cancer,present,off,off,off,6.0,off,off,off,9.0
+GCA_030062565.1,PRJNA604073,Colombia,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_008026995.1,PRJNA203445,Mexico,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_023024775.1,PRJNA816422,China,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_030062685.1,PRJNA604073,Colombia,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_030062585.1,PRJNA604073,Colombia,metaplasia,present,on,on,on,7.0,off,off,off,8.0
+GCA_023024765.1,PRJNA816422,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_030062645.1,PRJNA604073,Colombia,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_023024745.1,PRJNA816422,China,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_059048025.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047165.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047285.1,PRJNA1470405,China,gastritis,present,off,off,not read,12.0,off,not read,off,12.0
+GCA_059047125.1,PRJNA1470405,China,gastritis,present,on,not read,on,4.0,on,not read,on,4.0
+GCA_022969895.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_030062665.1,PRJNA604073,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_059047665.1,PRJNA1470405,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_059048145.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_023024815.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047985.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048405.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048105.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_030062625.1,PRJNA604073,Colombia,gastritis,present,on,on,on,10.0,off,off,off,6.0
+GCA_040849575.1,PRJNA1034282,Iran,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_059048465.1,PRJNA1470405,China,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_024412375.1,PRJNA479414,Portugal,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001189735.1,PRJNA287084,Malaysia,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_014497185.1,PRJNA601302,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_011175135.1,PRJNA521871,Nicaragua,gastritis,present,off,off,off,6.0,off,off,off,6.0
+GCA_001248035.1,PRJNA287109,Malaysia,gastritis,present,on,on,on,7.0,on,on,on,6.0
+GCA_059048365.1,PRJNA1470405,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040849885.1,PRJNA1034282,Iran,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498185.1,PRJNA601302,Spain,gastritis,absent,on,on,on,4.0,not read,not read,not read,
+GCA_018121495.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047765.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121195.1,PRJNA690879,China,gastritis,present,on,not read,on,5.0,not read,not read,not read,
+GCA_001189685.1,PRJNA287101,Malaysia,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_023024715.1,PRJNA816422,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001275165.1,PRJNA286981,Malaysia,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_001185045.1,PRJNA286975,Malaysia,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_001248015.1,PRJNA287081,Malaysia,gastritis,present,on,on,not read,7.0,off,off,off,6.0
+GCA_057402345.1,PRJNA1462138,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_001189775.1,PRJNA287199,Malaysia,gastritis,present,off,off,off,9.0,off,not read,off,10.0
+GCA_040848105.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_001051485.1,PRJNA286837,Malaysia,gastritis,present,on,on,on,5.0,on,on,on,11.0
+GCA_001189605.1,PRJNA287060,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120915.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_059048005.1,PRJNA1470405,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_018120245.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848405.1,PRJNA1034282,Iran,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_057402965.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121205.1,PRJNA690879,China,ulcer,present,on,not read,on,8.0,not read,not read,not read,
+GCA_001185025.1,PRJNA286973,Malaysia,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_018120555.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496615.1,PRJNA601302,Venezuela,gastritis,present,on,on,on,7.0,off,off,off,9.0
+GCA_011175315.1,PRJNA521871,Nicaragua,gastritis,present,not read,not read,not read,,off,off,off,9.0
+GCA_036455215.1,PRJNA1066305,USA,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498885.1,PRJNA601302,Argentina,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001189755.1,PRJNA287181,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850045.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024411915.1,PRJNA479414,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003639685.1,PRJNA449871,Spain,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_011175115.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_018122025.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848565.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001051495.1,PRJNA286153,Malaysia,gastritis,present,off,off,off,11.0,not read,not read,not read,
+GCA_057398585.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022015995.1,PRJNA802319,Turkey,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498785.1,PRJNA601302,Brazil,cancer,present,off,off,off,10.0,off,off,off,9.0
+GCA_040849625.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,6.0,off,not read,off,6.0
+GCA_018120155.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001248025.1,PRJNA287064,Malaysia,gastritis,present,on,on,off,5.0,on,not read,on,5.0
+GCA_011175075.1,PRJNA521871,Nicaragua,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_040861105.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,9.0,not read,not read,not read,
+GCA_014497885.1,PRJNA601302,Venezuela,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_057402545.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001185015.1,PRJNA286979,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412815.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018121505.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121075.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120995.1,PRJNA690879,China,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_018119635.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_018122215.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850025.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018120295.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018119935.1,PRJNA690879,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849105.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,on,on,on,10.0
+GCA_011175375.1,PRJNA521871,Nicaragua,metaplasia,present,off,off,off,7.0,off,off,off,6.0
+GCA_040861165.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,on,on,on,10.0
+GCA_040861985.1,PRJNA1073547,Sweden,metaplasia,present,off,off,not read,8.0,not read,not read,not read,
+GCA_024406435.1,PRJNA479414,Portugal,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018119915.1,PRJNA690879,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_057402975.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018119695.1,PRJNA690879,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_057403785.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_040849065.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014497305.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018119945.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850085.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_057399505.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849945.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040850185.1,PRJNA1034282,Iran,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040861405.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,11.0,on,on,on,11.0
+GCA_003639795.1,PRJNA449871,Spain,metaplasia,absent,on,on,on,5.0,not read,not read,not read,
+GCA_011175045.1,PRJNA521871,Nicaragua,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498275.1,PRJNA601302,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412855.1,PRJNA479414,Israel,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_057404125.1,PRJNA1462138,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_018120775.1,PRJNA690879,China,ulcer,present,on,not read,on,4.0,not read,not read,not read,
+GCA_018121295.1,PRJNA690879,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_024411815.1,PRJNA479414,Iran,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_024406675.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848365.1,PRJNA1034282,Iran,metaplasia,present,on,on,on,5.0,not read,not read,not read,
+GCA_001189655.1,PRJNA287077,Malaysia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018122275.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849985.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_040849535.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_057399745.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014498305.1,PRJNA601302,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024406735.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848945.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_040849645.1,PRJNA1034282,Iran,gastritis,absent,off,not read,off,6.0,off,off,not read,3.0
+GCA_040862245.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,10.0,on,on,on,8.0
+GCA_057398765.1,PRJNA1462138,China,gastritis,present,off,not read,off,7.0,off,off,off,9.0
+GCA_013624245.1,PRJNA632997,Bangladesh,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_040849915.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849975.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849145.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_024412355.1,PRJNA479414,Portugal,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849195.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040847665.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,on,not read,on,10.0
+GCA_024412535.1,PRJNA479414,Portugal,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_024411895.1,PRJNA479414,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406635.1,PRJNA479414,Portugal,gastritis,absent,off,off,off,10.0,not read,not read,not read,
+GCA_014496385.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403445.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057404265.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861825.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_057402685.1,PRJNA1462138,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_018119875.1,PRJNA690879,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_053144315.1,PRJNA1060242,China,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_053144395.1,PRJNA1060242,China,ulcer,present,on,not read,on,5.0,not read,not read,not read,
+GCA_011174985.1,PRJNA521871,Nicaragua,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_024406375.1,PRJNA479414,Portugal,gastritis,absent,on,on,on,4.0,not read,not read,not read,
+GCA_003639265.1,PRJNA449871,Spain,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_057402945.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412515.1,PRJNA479414,Portugal,ulcer,absent,on,on,on,8.0,not read,not read,not read,
+GCA_040847965.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,off,off,not read,6.0
+GCA_059047595.1,PRJNA1470405,China,gastritis,present,off,off,off,4.0,not read,not read,not read,
+GCA_040849705.1,PRJNA1034282,Iran,ulcer,present,on,on,on,4.0,not read,not read,not read,
+GCA_015904435.1,PRJNA681870,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403095.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861005.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,off,off,off,9.0
+GCA_040849185.1,PRJNA1034282,Iran,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120685.1,PRJNA690879,China,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018120785.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_001189765.1,PRJNA287183,Malaysia,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_001185095.1,PRJNA286972,Malaysia,gastritis,present,on,on,off,11.0,on,not read,on,7.0
+GCA_001538305.2,PRJNA295642,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001189815.1,PRJNA287308,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402725.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120805.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862185.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_014497285.1,PRJNA601302,Spain,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_014498745.1,PRJNA601302,Brazil,ulcer,present,off,off,off,8.0,off,off,off,7.0
+GCA_040848865.1,PRJNA1034282,Iran,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_018121855.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848225.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_001446315.2,PRJNA295616,Malaysia,gastritis,present,off,off,not read,6.0,not read,not read,not read,
+GCA_018120355.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018122095.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406305.1,PRJNA479414,Portugal,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003640095.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498845.1,PRJNA601302,Brazil,gastritis,absent,on,on,on,8.0,not read,not read,not read,
+GCA_040861225.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,8.0,off,off,off,9.0
+GCA_057403425.1,PRJNA1462138,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_040849565.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,off,off,not read,11.0
+GCA_040848145.1,PRJNA1034282,Iran,ulcer,present,off,off,not read,11.0,off,not read,off,11.0
+GCA_018121655.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849085.1,PRJNA1034282,Iran,ulcer,present,on,on,on,10.0,not read,not read,not read,
+GCA_001420425.2,PRJNA295350,Malaysia,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_001446325.2,PRJNA295619,Malaysia,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_018121135.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849785.1,PRJNA1034282,Iran,ulcer,present,on,on,on,7.0,on,on,on,10.0
+GCA_018120125.1,PRJNA690879,China,gastritis,absent,on,on,on,4.0,not read,not read,not read,
+GCA_057402085.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_014497985.1,PRJNA601302,Venezuela,gastritis,present,off,off,off,7.0,not read,not read,not read,
+GCA_057403465.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497525.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849225.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412915.1,PRJNA479414,Israel,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003382505.1,PRJNA449871,Spain,cancer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_001484155.2,PRJNA298381,Malaysia,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_040848525.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849965.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_011175085.1,PRJNA521871,Nicaragua,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018121475.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014498205.1,PRJNA601302,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412695.1,PRJNA479414,Israel,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_018120035.1,PRJNA690879,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_057402235.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403275.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001940085.1,PRJNA342930,Singapore,cancer,present,on,on,on,4.0,not read,not read,not read,
+GCA_040861305.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,10.0,off,off,off,6.0
+GCA_040848345.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040861645.1,PRJNA1073547,Sweden,gastritis,absent,on,on,on,10.0,not read,not read,not read,
+GCA_037861965.1,PRJNA807891,India,gastritis,present,on,on,on,10.0,off,off,off,5.0
+GCA_001939585.1,PRJNA342930,Singapore,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406475.1,PRJNA479414,Portugal,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_057398715.1,PRJNA1462138,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671955.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,off,off,not read,9.0
+GCA_001484135.2,PRJNA298383,Malaysia,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_018120095.1,PRJNA690879,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040861325.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_057399045.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001484185.2,PRJNA298387,Malaysia,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_040847865.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,off,off,off,6.0
+GCA_057403525.1,PRJNA1462138,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_057402565.1,PRJNA1462138,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_011175215.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,7.0,on,on,on,6.0
+GCA_001248105.1,PRJNA287195,Malaysia,gastritis,present,on,on,not read,7.0,off,not read,off,6.0
+GCA_001901635.1,PRJNA342930,Singapore,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497725.1,PRJNA601302,Argentina,gastritis,present,on,on,on,7.0,on,on,on,4.0
+GCA_014497335.1,PRJNA601302,Spain,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_040862225.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,9.0,off,off,off,9.0
+GCA_018121375.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011175145.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_040848705.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,off,off,off,5.0
+GCA_057404365.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011175275.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,8.0,off,off,off,8.0
+GCA_041698665.1,PRJNA1145883,Viet Nam,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_053144455.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120065.1,PRJNA690879,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_057399385.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406595.1,PRJNA479414,Portugal,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403355.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001940175.1,PRJNA342930,Singapore,cancer,present,on,on,off,4.0,not read,not read,not read,
+GCA_040849635.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001446375.2,PRJNA295620,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848765.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403885.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848985.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_057398925.1,PRJNA1462138,China,gastritis,present,off,off,off,12.0,not read,not read,not read,
+GCA_040849125.1,PRJNA1034282,Iran,gastritis,absent,on,on,not read,4.0,on,not read,on,4.0
+GCA_040848905.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_024406555.1,PRJNA479414,Portugal,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_011175325.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,8.0,off,off,off,9.0
+GCA_053144555.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847425.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_057404345.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040849265.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498165.1,PRJNA601302,Spain,gastritis,absent,on,on,on,8.0,not read,not read,not read,
+GCA_014496805.1,PRJNA601302,Mexico,gastritis,present,on,on,on,7.0,off,not read,off,6.0
+GCA_014497935.1,PRJNA601302,Venezuela,gastritis,absent,off,off,off,10.0,not read,not read,not read,
+GCA_057399145.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_040862385.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,6.0,off,off,off,8.0
+GCA_040849045.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040850105.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018121715.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057398665.1,PRJNA1462138,China,gastritis,present,on,not read,on,8.0,not read,not read,not read,
+GCA_024406345.1,PRJNA479414,Portugal,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_040847545.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,on,on,on,8.0
+GCA_040849345.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_001940185.1,PRJNA342930,Singapore,cancer,present,on,not read,on,7.0,not read,not read,not read,
+GCA_024412295.1,PRJNA479414,Portugal,ulcer,absent,on,on,on,7.0,not read,not read,not read,
+GCA_024406535.1,PRJNA479414,Portugal,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_014497275.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001185035.1,PRJNA286980,Malaysia,gastritis,present,off,off,off,10.0,on,on,on,8.0
+GCA_011175395.1,PRJNA521871,Nicaragua,metaplasia,present,off,off,off,9.0,off,off,off,8.0
+GCA_014496815.1,PRJNA601302,Mexico,gastritis,absent,on,on,on,11.0,not read,not read,not read,
+GCA_014497655.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_057398955.1,PRJNA1462138,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024406605.1,PRJNA479414,Portugal,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_018121435.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403485.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014498755.1,PRJNA601302,Brazil,ulcer,present,off,off,off,9.0,off,off,off,7.0
+GCA_019673175.1,PRJNA482300,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_040847825.1,PRJNA1034282,Iran,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_019671775.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850125.1,PRJNA1034282,Iran,ulcer,absent,on,on,on,7.0,not read,not read,not read,
+GCA_024412155.1,PRJNA479414,Sweden,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_018120215.1,PRJNA690879,China,gastritis,absent,on,not read,on,4.0,not read,not read,not read,
+GCA_001976105.1,PRJNA351759,Malaysia,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_001446395.2,PRJNA295617,Malaysia,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_018122115.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674015.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402655.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,not read,9.0
+GCA_053143955.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001189695.1,PRJNA287105,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862205.1,PRJNA1073547,Sweden,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040862065.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,6.0,not read,not read,not read,
+GCA_057399645.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011141045.1,PRJNA203445,Mexico,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_014497195.1,PRJNA601302,Honduras,gastritis,absent,off,off,off,12.0,not read,not read,not read,
+GCA_040847465.1,PRJNA1034282,Iran,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057404105.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849005.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_013623935.1,PRJNA632997,Bangladesh,gastritis,absent,off,off,off,11.0,not read,not read,not read,
+GCA_014497415.1,PRJNA601302,Honduras,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_018120855.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_014498915.1,PRJNA601302,Argentina,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057402605.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402625.1,PRJNA1462138,China,gastritis,present,on,on,not read,5.0,not read,not read,not read,
+GCA_018120675.1,PRJNA690879,China,ulcer,present,off,not read,off,6.0,not read,not read,not read,
+GCA_001940035.1,PRJNA342930,Singapore,cancer,present,off,off,not read,6.0,on,on,off,8.0
+GCA_011140425.1,PRJNA203445,Mexico,cancer,present,on,on,on,7.0,on,on,on,8.0
+GCA_057399705.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399725.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_013624055.1,PRJNA632997,Bangladesh,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_014498895.1,PRJNA601302,Argentina,gastritis,absent,on,on,on,11.0,not read,not read,not read,
+GCA_057402805.1,PRJNA1462138,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_057398645.1,PRJNA1462138,China,gastritis,absent,off,off,off,4.0,not read,not read,not read,
+GCA_001189675.1,PRJNA287100,Malaysia,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_057401955.1,PRJNA1462138,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_057403385.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862305.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,6.0,off,off,off,7.0
+GCA_018120195.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402825.1,PRJNA1462138,China,gastritis,present,on,on,off,7.0,on,not read,on,7.0
+GCA_037862355.1,PRJNA807891,India,ulcer,present,off,off,not read,6.0,not read,not read,not read,
+GCA_003639855.1,PRJNA449871,Spain,metaplasia,absent,off,off,off,6.0,not read,not read,not read,
+GCA_040861665.1,PRJNA1073547,Sweden,metaplasia,absent,off,off,off,9.0,not read,not read,not read,
+GCA_057401985.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674475.1,PRJNA482300,China,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_057402905.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847625.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_024411435.1,PRJNA479414,France,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_057404405.1,PRJNA1462138,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_001939315.1,PRJNA342930,Singapore,cancer,present,on,not read,on,7.0,not read,not read,not read,
+GCA_057399105.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_024411855.1,PRJNA479414,Iran,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_019671715.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057403025.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057398845.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001939635.1,PRJNA342928,Singapore,cancer,present,off,off,not read,6.0,on,on,off,8.0
+GCA_018120745.1,PRJNA690879,China,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_014498855.1,PRJNA601302,Brazil,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144435.1,PRJNA1060242,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_040849745.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_057398865.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_015904375.1,PRJNA681870,Mexico,gastritis,present,on,on,on,7.0,off,not read,off,6.0
+GCA_001940015.1,PRJNA342930,Singapore,cancer,present,off,off,off,8.0,not read,not read,not read,
+GCA_057404065.1,PRJNA1462138,China,gastritis,present,on,not read,on,6.0,not read,not read,not read,
+GCA_057399805.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671245.1,PRJNA482300,China,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_018120975.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121875.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019677015.1,PRJNA482300,China,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_018120735.1,PRJNA690879,China,ulcer,present,off,off,off,9.0,not read,not read,not read,
+GCA_019673995.1,PRJNA482300,China,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_053144415.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862085.1,PRJNA1073547,Sweden,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001446385.2,PRJNA295641,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671405.1,PRJNA482300,China,gastritis,present,off,off,not read,3.0,not read,not read,not read,
+GCA_057402415.1,PRJNA1462138,China,gastritis,present,off,not read,off,6.0,not read,not read,not read,
+GCA_057404045.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121025.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847685.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849365.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,4.0,off,not read,off,4.0
+GCA_040861065.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_040849305.1,PRJNA1034282,Iran,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_040849165.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_059047445.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673955.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402325.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040862265.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_040849845.1,PRJNA1034282,Iran,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001940025.1,PRJNA342930,Singapore,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399535.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412715.1,PRJNA479414,Israel,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848885.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,on,on,on,11.0
+GCA_057402045.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018122065.1,PRJNA690879,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_024405915.1,PRJNA479414,Thailand,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_057402925.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_041698605.1,PRJNA1145883,Viet Nam,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_040861725.1,PRJNA1073547,Sweden,metaplasia,present,not read,not read,not read,,on,on,not read,5.0
+GCA_024412655.1,PRJNA479414,Israel,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497035.1,PRJNA601302,Honduras,gastritis,present,off,off,off,8.0,off,off,off,9.0
+GCA_057404325.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018119705.1,PRJNA690879,China,ulcer,present,off,off,off,8.0,off,off,off,6.0
+GCA_057399565.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848245.1,PRJNA1034282,Iran,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_057399485.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_001542465.2,PRJNA298385,Malaysia,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040850055.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403285.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018119975.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120115.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403605.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019311445.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057402585.1,PRJNA1462138,China,gastritis,absent,off,not read,off,7.0,not read,not read,not read,
+GCA_014498085.1,PRJNA601302,Spain,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_014498125.1,PRJNA601302,Spain,gastritis,absent,off,off,not read,3.0,not read,not read,not read,
+GCA_057404165.1,PRJNA1462138,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_018121385.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399425.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496895.1,PRJNA601302,Mexico,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_040849425.1,PRJNA1034282,Iran,gastritis,absent,on,on,off,7.0,off,off,on,6.0
+GCA_057403505.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_019676995.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862505.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,off,off,off,9.0
+GCA_019671635.1,PRJNA482300,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_040848965.1,PRJNA1034282,Iran,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_057402065.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861385.1,PRJNA1073547,Sweden,gastritis,present,not read,not read,not read,,off,off,not read,11.0
+GCA_011175235.1,PRJNA521871,Nicaragua,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_001976125.1,PRJNA351760,Malaysia,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_040860965.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_057402405.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057401925.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411955.1,PRJNA479414,Sweden,gastritis,present,not read,not read,not read,,off,off,not read,11.0
+GCA_040849725.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_053144375.1,PRJNA1060242,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673495.1,PRJNA482300,China,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_053144505.1,PRJNA1060242,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_057403685.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_053144355.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121615.1,PRJNA690879,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_037862315.1,PRJNA807891,India,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040861785.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,9.0,not read,not read,not read,
+GCA_040849755.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040857585.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,8.0,off,off,off,8.0
+GCA_057403945.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411965.1,PRJNA479414,Sweden,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_011140755.1,PRJNA203445,Mexico,metaplasia,present,off,off,off,8.0,not read,not read,not read,
+GCA_014497485.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_057398705.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674495.1,PRJNA482300,China,cancer,present,on,not read,on,10.0,not read,not read,not read,
+GCA_014497595.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057398565.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_018120315.1,PRJNA690879,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040861705.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,on,on,on,7.0
+GCA_018120465.1,PRJNA690879,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014497685.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040861185.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,off,off,off,9.0
+GCA_018121935.1,PRJNA690879,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_040847185.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057401905.1,PRJNA1462138,China,gastritis,present,off,off,off,11.0,not read,not read,not read,
+GCA_014496695.1,PRJNA601302,Mexico,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412805.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024406665.1,PRJNA479414,Israel,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672575.1,PRJNA482300,Japan,cancer,present,off,off,off,12.0,not read,not read,not read,
+GCA_018119615.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402305.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850145.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412425.1,PRJNA479414,Portugal,cancer,absent,not read,not read,not read,,off,off,off,9.0
+GCA_018120635.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121825.1,PRJNA690879,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_057403265.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406445.1,PRJNA479414,Portugal,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_040862005.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,5.0,off,off,off,6.0
+GCA_040848605.1,PRJNA1034282,Iran,ulcer,present,on,on,on,8.0,not read,not read,not read,
+GCA_057398525.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848785.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_024406755.1,PRJNA479414,Israel,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_040848845.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,10.0,not read,not read,not read,
+GCA_059047545.1,PRJNA1470405,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140795.1,PRJNA203445,Mexico,metaplasia,absent,off,off,off,9.0,not read,not read,not read,
+GCA_019673215.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399435.1,PRJNA1462138,China,gastritis,present,on,not read,on,8.0,not read,not read,not read,
+GCA_019671815.1,PRJNA482300,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_040860925.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_040849875.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040847765.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_057402385.1,PRJNA1462138,China,gastritis,present,off,off,off,7.0,not read,not read,not read,
+GCA_057399225.1,PRJNA1462138,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_057404025.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040860865.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,10.0,off,off,off,6.0
+GCA_014496475.1,PRJNA601302,Honduras,gastritis,present,on,on,on,11.0,on,on,on,8.0
+GCA_042851665.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,off,off,off,4.0
+GCA_014496395.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057402445.1,PRJNA1462138,China,gastritis,present,off,off,off,8.0,off,not read,off,9.0
+GCA_000966875.1,PRJNA276970,USA,cancer,present,off,off,off,8.0,not read,not read,not read,
+GCA_057403045.1,PRJNA1462138,China,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_003639455.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_037862095.1,PRJNA807891,India,ulcer,absent,on,on,on,7.0,on,on,on,7.0
+GCA_018121755.1,PRJNA690879,China,gastritis,present,off,off,off,6.0,off,off,off,9.0
+GCA_014496865.1,PRJNA601302,Canada,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_008681515.1,PRJNA513874,Mexico,cancer,present,on,on,on,10.0,not read,not read,not read,
+GCA_040862605.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_003639425.1,PRJNA449871,Spain,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_040847365.1,PRJNA1034282,Iran,ulcer,present,on,on,on,8.0,not read,not read,not read,
+GCA_057402355.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,off,4.0
+GCA_057402225.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671505.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057402865.1,PRJNA1462138,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_053144115.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_000499345.2,PRJNA219052,Russia,cancer,present,on,on,on,9.0,on,on,on,7.0
+GCA_019671205.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057402135.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_040861945.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,11.0,off,off,off,6.0
+GCA_040847645.1,PRJNA1034282,Iran,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_018119675.1,PRJNA690879,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671255.1,PRJNA482300,China,ulcer,present,off,off,off,10.0,not read,not read,not read,
+GCA_057402015.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120165.1,PRJNA690879,China,gastritis,present,off,not read,off,7.0,not read,not read,not read,
+GCA_057403215.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402505.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_057403205.1,PRJNA1462138,China,gastritis,present,on,not read,on,3.0,not read,not read,not read,
+GCA_018119775.1,PRJNA690879,China,ulcer,present,off,off,off,6.0,off,off,off,8.0
+GCA_019671445.1,PRJNA482300,China,cancer,present,on,on,on,8.0,not read,not read,not read,
+GCA_057399055.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121965.1,PRJNA690879,China,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_011140935.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,on,on,on,5.0
+GCA_009741175.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671385.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399265.1,PRJNA1462138,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_040847565.1,PRJNA1034282,Iran,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_057403545.1,PRJNA1462138,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040848325.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861505.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,8.0,off,off,off,9.0
+GCA_037861915.1,PRJNA807891,India,gastritis,absent,off,off,off,5.0,not read,not read,not read,
+GCA_040861525.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,10.0,not read,not read,not read,
+GCA_019671985.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848425.1,PRJNA1034282,Iran,ulcer,present,off,off,off,12.0,not read,not read,not read,
+GCA_040848445.1,PRJNA1034282,Iran,gastritis,present,off,off,off,9.0,off,off,off,8.0
+GCA_037862375.1,PRJNA807891,India,gastritis,present,on,on,on,11.0,on,on,on,7.0
+GCA_001542495.2,PRJNA298420,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861245.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_037862055.1,PRJNA807891,India,ulcer,present,off,off,off,8.0,off,off,off,5.0
+GCA_040862115.1,PRJNA1073547,Sweden,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003640045.1,PRJNA449871,Spain,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_014496765.1,PRJNA601302,Mexico,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673335.1,PRJNA482300,China,gastritis,present,on,not read,on,5.0,not read,not read,not read,
+GCA_040848005.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,10.0,on,not read,on,10.0
+GCA_014497735.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_040848645.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,off,off,off,6.0
+GCA_003639565.1,PRJNA449871,Spain,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_016836845.1,PRJNA698714,New Zealand,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_037861895.1,PRJNA807891,India,gastritis,present,off,off,not read,6.0,not read,not read,not read,
+GCA_057398825.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,off,8.0
+GCA_040847925.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053143995.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848305.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_014498775.1,PRJNA601302,Brazil,gastritis,present,on,on,not read,8.0,not read,not read,not read,
+GCA_042848285.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_053144015.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042855255.1,PRJDB11821,Bangladesh,gastritis,present,not read,not read,not read,,off,off,not read,9.0
+GCA_057402105.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402475.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674215.1,PRJNA482300,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496145.1,PRJNA601302,Mexico,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_019673145.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402165.1,PRJNA1462138,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_024406245.1,PRJNA479414,Sweden,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_019671575.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861145.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,7.0,not read,not read,not read,
+GCA_040849405.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_057399285.1,PRJNA1462138,China,gastritis,present,on,not read,on,9.0,not read,not read,not read,
+GCA_024406505.1,PRJNA479414,Portugal,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_057403325.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849445.1,PRJNA1034282,Iran,gastritis,present,on,not read,on,7.0,on,on,not read,7.0
+GCA_040849245.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_057402705.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496625.1,PRJNA601302,Venezuela,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671675.1,PRJNA482300,China,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_040847605.1,PRJNA1034282,Iran,ulcer,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_014497905.1,PRJNA601302,Venezuela,gastritis,present,off,off,off,9.0,off,off,off,10.0
+GCA_003639245.1,PRJNA449871,Spain,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_019673585.1,PRJNA482300,China,gastritis,absent,off,off,off,6.0,off,off,off,8.0
+GCA_057404225.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861025.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_024406415.1,PRJNA479414,Portugal,gastritis,absent,on,on,on,7.0,on,on,on,8.0
+GCA_053144535.1,PRJNA1060242,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639405.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040847725.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,on,on,on,10.0
+GCA_057402745.1,PRJNA1462138,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040847345.1,PRJNA1034282,Iran,ulcer,present,off,off,off,10.0,not read,not read,not read,
+GCA_042855235.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_057403745.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861965.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_019672015.1,PRJNA482300,China,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_000444385.1,PRJNA212351,Malaysia,ulcer,present,on,on,on,11.0,on,on,on,10.0
+GCA_040847245.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057399525.1,PRJNA1462138,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_024412275.1,PRJNA479414,Portugal,gastritis,present,on,on,on,7.0,off,off,off,7.0
+GCA_014496705.1,PRJNA601302,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019672395.1,PRJNA482300,China,gastritis,present,on,on,not read,4.0,on,not read,on,4.0
+GCA_014496155.1,PRJNA601302,Mexico,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_015904385.1,PRJNA681870,Mexico,gastritis,absent,on,on,on,11.0,not read,not read,not read,
+GCA_057403175.1,PRJNA1462138,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_016836785.1,PRJNA698714,New Zealand,ulcer,present,on,on,not read,8.0,not read,not read,not read,
+GCA_057399865.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,not read,8.0
+GCA_019677035.1,PRJNA482300,China,cancer,present,on,on,on,10.0,not read,not read,not read,
+GCA_040847985.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_011174945.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_014497825.1,PRJNA601302,Honduras,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848385.1,PRJNA1034282,Iran,ulcer,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_011140595.1,PRJNA203445,Mexico,cancer,absent,on,on,on,8.0,not read,not read,not read,
+GCA_057403665.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_008681315.1,PRJNA513874,Mexico,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_057403725.1,PRJNA1462138,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_040862325.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,6.0,off,off,off,6.0
+GCA_057404245.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040860985.1,PRJNA1073547,Sweden,metaplasia,absent,not read,not read,not read,,off,off,not read,8.0
+GCA_040847945.1,PRJNA1034282,Iran,gastritis,present,off,off,off,5.0,off,off,off,6.0
+GCA_019671875.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496325.1,PRJNA601302,Venezuela,gastritis,absent,on,on,on,8.0,not read,not read,not read,
+GCA_011175225.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_011175175.1,PRJNA521871,Nicaragua,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_003058845.1,PRJNA395900,Belgium,cancer,present,on,on,off,10.0,off,off,on,9.0
+GCA_057403125.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497635.1,PRJNA601302,Honduras,gastritis,present,off,off,off,6.0,on,on,on,7.0
+GCA_014498645.1,PRJNA601302,Brazil,gastritis,absent,off,off,off,9.0,off,off,off,9.0
+GCA_014498905.1,PRJNA601302,Brazil,gastritis,present,off,off,off,7.0,off,off,off,6.0
+GCA_019671795.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849465.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403145.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121255.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402465.1,PRJNA1462138,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_040861685.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_019673255.1,PRJNA482300,China,gastritis,present,off,off,not read,7.0,not read,not read,not read,
+GCA_057403345.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042851075.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_013624155.1,PRJNA632997,Bangladesh,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_019673525.1,PRJNA482300,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_057403815.1,PRJNA1462138,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_015904225.1,PRJNA681870,Mexico,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144135.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849025.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_019671305.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024407045.1,PRJNA479414,Greece,ulcer,present,on,on,on,9.0,not read,not read,not read,
+GCA_040848045.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861365.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_057399585.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057404085.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121015.1,PRJNA690879,China,ulcer,present,off,off,not read,9.0,not read,not read,not read,
+GCA_057398885.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057403035.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144155.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847325.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_011140515.1,PRJNA203445,Mexico,cancer,present,on,on,on,5.0,on,on,on,7.0
+GCA_019673025.1,PRJNA482300,China,gastritis,present,off,off,off,5.0,off,off,not read,9.0
+GCA_024406655.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057404205.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412335.1,PRJNA479414,Portugal,gastritis,present,on,on,on,7.0,off,off,off,10.0
+GCA_057399165.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140745.1,PRJNA203445,Mexico,metaplasia,present,on,on,on,8.0,not read,not read,not read,
+GCA_057403845.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_058072475.1,PRJNA1432486,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_009740575.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,on,on,not read,8.0
+GCA_008681415.1,PRJNA513874,Mexico,cancer,present,on,on,on,11.0,not read,not read,not read,
+GCA_040848065.1,PRJNA1034282,Iran,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_057399365.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412005.1,PRJNA479414,Sweden,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_000444495.1,PRJNA212355,Malaysia,ulcer,present,on,on,off,7.0,off,off,on,7.0
+GCA_014498265.1,PRJNA601302,Argentina,gastritis,present,on,on,on,11.0,on,on,on,8.0
+GCA_014497025.1,PRJNA601302,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848825.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671325.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496775.1,PRJNA601302,Honduras,gastritis,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_019673235.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861585.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_011140555.1,PRJNA203445,Mexico,cancer,present,off,off,off,6.0,on,on,on,5.0
+GCA_057402835.1,PRJNA1462138,China,gastritis,present,on,on,on,11.0,not read,not read,not read,
+GCA_001542505.2,PRJNA298419,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671545.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674415.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399825.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018121955.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057399765.1,PRJNA1462138,China,gastritis,present,off,not read,off,10.0,off,off,on,10.0
+GCA_040847845.1,PRJNA1034282,Iran,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_057403865.1,PRJNA1462138,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_040861205.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,8.0,not read,not read,not read,
+GCA_057398785.1,PRJNA1462138,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057398605.1,PRJNA1462138,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_018120455.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120495.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847305.1,PRJNA1034282,Iran,ulcer,present,on,on,on,7.0,on,on,on,7.0
+GCA_019673105.1,PRJNA482300,China,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_057403645.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_018120535.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057398685.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406485.1,PRJNA479414,Portugal,cancer,absent,off,off,off,6.0,not read,not read,not read,
+GCA_011141035.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_019671695.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674175.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057404385.1,PRJNA1462138,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_053144175.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497405.1,PRJNA601302,Spain,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_000740115.1,PRJNA257763,China,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_057399185.1,PRJNA1462138,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_015904645.1,PRJNA681870,Mexico,cancer,present,off,off,off,6.0,off,off,off,7.0
+GCA_042851605.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,10.0,on,on,on,8.0
+GCA_057402525.1,PRJNA1462138,China,gastritis,present,off,off,off,13.0,not read,not read,not read,
+GCA_000740095.1,PRJNA257764,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_018119895.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057404135.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497605.1,PRJNA601302,Honduras,gastritis,present,on,on,off,8.0,off,off,on,9.0
+GCA_042853505.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,not read,4.0,not read,not read,not read,
+GCA_040849865.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412615.1,PRJNA479414,Portugal,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_040862445.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_024413775.1,PRJNA479414,France,ulcer,absent,off,off,off,5.0,not read,not read,not read,
+GCA_019673515.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040862525.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_057398625.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,on,on,on,5.0
+GCA_057399025.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_022015955.1,PRJNA802317,Turkey,gastritis,present,off,not read,off,9.0,off,off,not read,9.0
+GCA_057402775.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_013624285.1,PRJNA632997,Bangladesh,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040862585.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_057399085.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040861565.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,10.0,off,off,off,8.0
+GCA_040861605.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,6.0,not read,not read,not read,
+GCA_057403005.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403895.1,PRJNA1462138,China,gastritis,present,on,not read,on,8.0,not read,not read,not read,
+GCA_013181605.1,PRJNA246661,Japan,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_019671905.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_000444305.1,PRJNA212354,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_000444365.1,PRJNA212348,Malaysia,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_057399785.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,off,6.0
+GCA_057403695.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861845.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_019673675.1,PRJNA482300,China,gastritis,present,off,off,not read,6.0,not read,not read,not read,
+GCA_019673735.1,PRJNA482300,China,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_019671225.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_024214055.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_037861975.1,PRJNA807891,India,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_014497455.1,PRJNA601302,Honduras,gastritis,present,off,not read,off,7.0,off,off,not read,7.0
+GCA_014498195.1,PRJNA601302,Argentina,gastritis,present,off,off,off,8.0,off,off,off,7.0
+GCA_057398985.1,PRJNA1462138,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_019673475.1,PRJNA482300,China,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_040847585.1,PRJNA1034282,Iran,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_016836825.1,PRJNA698714,New Zealand,ulcer,present,off,off,off,11.0,not read,not read,not read,
+GCA_014496575.1,PRJNA601302,Venezuela,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003639985.1,PRJNA449871,Spain,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_003640155.1,PRJNA449871,Spain,gastritis,absent,off,off,off,10.0,not read,not read,not read,
+GCA_057398805.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403405.1,PRJNA1462138,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040848585.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,off,off,off,4.0
+GCA_040862485.1,PRJNA1073547,Sweden,metaplasia,absent,off,off,off,8.0,not read,not read,not read,
+GCA_019311625.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018120015.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144075.1,PRJNA1060242,China,gastritis,present,off,off,not read,9.0,off,not read,off,9.0
+GCA_019671595.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671605.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024413815.1,PRJNA479414,Sweden,metaplasia,present,off,off,off,6.0,not read,not read,not read,
+GCA_009741025.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849525.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024407095.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_037861795.1,PRJNA807891,India,ulcer,present,on,on,not read,7.0,not read,not read,not read,
+GCA_019674505.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_014498245.1,PRJNA601302,Spain,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_042855175.1,PRJDB11821,Bangladesh,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_057403995.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042852195.1,PRJDB11821,Bangladesh,ulcer,present,not read,not read,not read,,off,off,not read,8.0
+GCA_042850635.1,PRJDB11821,Bangladesh,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671895.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_019671915.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403565.1,PRJNA1462138,China,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_057403225.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,off,not read,off,8.0
+GCA_009741065.1,PRJNA566177,USA,metaplasia,present,on,on,on,10.0,off,off,off,8.0
+GCA_040847105.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_011140475.1,PRJNA203445,Mexico,cancer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_040847265.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_011175035.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,8.0,on,on,on,8.0
+GCA_057402645.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011175335.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,10.0,not read,not read,not read,
+GCA_057399685.1,PRJNA1462138,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_057398875.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673415.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144295.1,PRJNA1060242,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_015904335.1,PRJNA681870,Mexico,gastritis,present,on,on,on,5.0,not read,not read,not read,
+GCA_057402265.1,PRJNA1462138,China,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_057403925.1,PRJNA1462138,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_013624175.1,PRJNA632997,Bangladesh,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_015904205.1,PRJNA681870,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040849825.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_042853935.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_057399305.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674355.1,PRJNA482300,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861045.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,off,not read,off,7.0
+GCA_057399325.1,PRJNA1462138,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_024412025.1,PRJNA479414,Sweden,metaplasia,present,on,on,not read,8.0,not read,not read,not read,
+GCA_003639545.1,PRJNA449871,Spain,metaplasia,present,on,on,on,7.0,off,off,off,6.0
+GCA_053144475.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861285.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_011175195.1,PRJNA521871,Nicaragua,metaplasia,present,off,off,off,9.0,off,off,off,6.0
+GCA_011140925.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_011140365.1,PRJNA203445,Mexico,cancer,absent,on,on,on,4.0,not read,not read,not read,
+GCA_013624275.1,PRJNA632997,Bangladesh,gastritis,present,on,on,on,8.0,off,off,off,9.0
+GCA_013623955.1,PRJNA632997,Bangladesh,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_040848125.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848185.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406335.1,PRJNA479414,Portugal,ulcer,absent,off,off,off,6.0,off,off,off,9.0
+GCA_019671185.1,PRJNA482300,China,cancer,present,off,off,off,11.0,not read,not read,not read,
+GCA_053144255.1,PRJNA1060242,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_057404285.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040857625.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_040848745.1,PRJNA1034282,Iran,ulcer,present,off,off,off,8.0,off,off,off,4.0
+GCA_053144235.1,PRJNA1060242,China,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673315.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_040862145.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,off,off,off,5.0
+GCA_024411875.1,PRJNA479414,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497085.1,PRJNA601302,Honduras,gastritis,present,off,off,off,9.0,on,not read,on,11.0
+GCA_017594985.1,PRJNA203445,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_015905065.1,PRJNA681870,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848505.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_041698645.1,PRJNA1145883,Viet Nam,gastritis,present,off,off,off,11.0,not read,not read,not read,
+GCA_053144215.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674365.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403955.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861445.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_040847745.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,11.0,off,not read,off,11.0
+GCA_019671735.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011141015.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_018122015.1,PRJNA690879,China,gastritis,absent,on,on,on,9.0,not read,not read,not read,
+GCA_040862455.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_057403985.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057403085.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861865.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040847885.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_013624315.1,PRJNA632997,Bangladesh,gastritis,present,off,off,not read,8.0,not read,not read,not read,
+GCA_015904485.1,PRJNA681870,Mexico,gastritis,present,on,on,on,8.0,off,off,off,7.0
+GCA_014497785.1,PRJNA601302,Honduras,gastritis,present,off,off,not read,9.0,off,off,off,8.0
+GCA_013183985.1,PRJNA246665,Japan,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_015904525.1,PRJNA681870,Mexico,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_040861765.1,PRJNA1073547,Sweden,gastritis,absent,on,on,on,8.0,not read,not read,not read,
+GCA_040848925.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040847705.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_057402185.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,off,6.0
+GCA_019674555.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140995.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_037862155.1,PRJNA807891,India,ulcer,present,off,off,off,6.0,off,off,off,9.0
+GCA_013623945.1,PRJNA632997,Bangladesh,gastritis,present,off,off,off,8.0,off,off,off,10.0
+GCA_057398505.1,PRJNA1462138,China,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_057404415.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042854025.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,not read,11.0,not read,not read,not read,
+GCA_057399665.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497385.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_015904575.1,PRJNA681870,Mexico,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_019673855.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674095.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_022488625.1,PRJNA727927,India,gastritis,present,on,on,on,10.0,on,on,on,10.0
+GCA_040848725.1,PRJNA1034282,Iran,cancer,present,off,off,off,11.0,not read,not read,not read,
+GCA_009740645.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_053144275.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497265.1,PRJNA601302,Honduras,gastritis,present,on,on,on,11.0,on,on,on,8.0
+GCA_015904325.1,PRJNA681870,Mexico,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639805.1,PRJNA449871,Spain,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_037861735.1,PRJNA807891,India,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001998405.1,PRJNA360417,Colombia,metaplasia,present,off,off,on,9.0,on,on,off,7.0
+GCA_003382515.1,PRJNA449871,Spain,cancer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_040857565.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_011141095.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_024407315.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057401945.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,off,off,not read,8.0
+GCA_019673655.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_040862165.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,5.0,not read,not read,not read,
+GCA_040861125.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_024411935.1,PRJNA479414,Iran,ulcer,present,on,on,on,5.0,on,not read,on,5.0
+GCA_040849325.1,PRJNA1034282,Iran,cancer,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_014498765.1,PRJNA601302,Brazil,ulcer,present,on,on,on,8.0,on,on,on,11.0
+GCA_011141135.1,PRJNA203445,Mexico,gastritis,present,on,on,not read,7.0,on,on,on,8.0
+GCA_003058825.1,PRJNA395900,Sweden,cancer,present,on,on,on,7.0,on,on,on,7.0
+GCA_042853165.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,not read,9.0,not read,not read,not read,
+GCA_003639215.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671525.1,PRJNA482300,China,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_040849605.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001999865.1,PRJNA360417,Colombia,gastritis,present,on,on,not read,8.0,on,not read,on,8.0
+GCA_057399125.1,PRJNA1462138,China,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_040847145.1,PRJNA1034282,Iran,gastritis,present,off,off,not read,11.0,off,not read,off,11.0
+GCA_008681525.1,PRJNA513874,Mexico,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_013624035.1,PRJNA632997,Bangladesh,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639675.1,PRJNA449871,Spain,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001998245.1,PRJNA360417,Colombia,metaplasia,present,off,off,off,9.0,off,off,off,6.0
+GCA_014498295.1,PRJNA601302,Argentina,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024406135.1,PRJNA479414,Sweden,gastritis,present,off,off,off,7.0,not read,not read,not read,
+GCA_040849735.1,PRJNA1034282,Iran,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019671485.1,PRJNA482300,China,gastritis,present,off,off,off,11.0,not read,not read,not read,
+GCA_011175015.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,11.0,on,on,on,7.0
+GCA_040848625.1,PRJNA1034282,Iran,cancer,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_003059125.1,PRJNA395900,United Kingdom,ulcer,present,on,on,on,7.0,off,off,not read,7.0
+GCA_040861345.1,PRJNA1073547,Sweden,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_040857645.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,4.0,not read,not read,not read,
+GCA_040861875.1,PRJNA1073547,Sweden,gastritis,absent,off,off,not read,6.0,not read,not read,not read,
+GCA_024406295.1,PRJNA479414,Portugal,cancer,absent,on,on,on,10.0,not read,not read,not read,
+GCA_019673355.1,PRJNA482300,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000444345.1,PRJNA212347,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_000444785.1,PRJNA212350,Malaysia,ulcer,present,on,on,on,5.0,on,not read,on,5.0
+GCA_009740405.1,PRJNA566177,USA,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_041645975.1,PRJNA1063340,Iran,gastritis,absent,on,on,on,4.0,not read,not read,not read,
+GCA_057399845.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406955.1,PRJNA479414,Greece,gastritis,absent,on,on,on,10.0,not read,not read,not read,
+GCA_022488635.1,PRJNA727927,India,gastritis,absent,off,off,not read,9.0,off,not read,off,9.0
+GCA_037861775.1,PRJNA807891,India,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_037862275.1,PRJNA807891,India,ulcer,absent,off,off,not read,9.0,off,not read,off,9.0
+GCA_037862115.1,PRJNA807891,India,ulcer,present,off,off,not read,6.0,not read,not read,not read,
+GCA_058072525.1,PRJNA1432486,Russia,gastritis,absent,off,off,off,8.0,off,off,off,6.0
+GCA_037861715.1,PRJNA807891,India,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_057399345.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_008681425.1,PRJNA513874,Mexico,cancer,present,on,on,on,11.0,on,on,on,10.0
+GCA_016464565.1,PRJNA678459,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003640025.1,PRJNA449871,Spain,metaplasia,present,off,off,not read,8.0,not read,not read,not read,
+GCA_009741105.1,PRJNA566177,USA,metaplasia,present,on,on,on,8.0,on,on,on,14.0
+GCA_011175295.1,PRJNA521871,Nicaragua,gastritis,present,on,on,not read,8.0,on,not read,on,8.0
+GCA_015904665.1,PRJNA681870,Mexico,cancer,present,on,on,on,13.0,off,off,off,8.0
+GCA_015904775.1,PRJNA681870,Mexico,cancer,present,off,off,off,6.0,not read,not read,not read,
+GCA_057399405.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849505.1,PRJNA1034282,Iran,ulcer,absent,off,off,off,8.0,not read,not read,not read,
+GCA_042855085.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_014497165.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_042851785.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040861805.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,11.0,not read,not read,not read,
+GCA_042845935.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,5.0,not read,not read,not read,
+GCA_019673635.1,PRJNA482300,China,gastritis,present,off,off,not read,5.0,not read,not read,not read,
+GCA_009740865.1,PRJNA566177,USA,metaplasia,present,off,off,on,8.0,off,not read,off,8.0
+GCA_040862345.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,on,on,on,7.0
+GCA_042846795.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_003639195.1,PRJNA449871,Spain,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_040848085.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,on,on,on,7.0
+GCA_019671425.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861895.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_011140535.1,PRJNA203445,Mexico,cancer,present,off,off,off,9.0,on,on,on,7.0
+GCA_009741165.1,PRJNA566177,USA,metaplasia,present,off,not read,off,9.0,off,off,off,7.0
+GCA_013181575.1,PRJNA246659,Japan,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040861455.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,9.0,not read,not read,not read,
+GCA_040847445.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040861545.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_042854135.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,8.0,off,off,off,9.0
+GCA_042852845.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_001998285.1,PRJNA360417,Colombia,metaplasia,present,on,on,on,7.0,on,on,on,8.0
+GCA_041645575.1,PRJNA1063228,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848805.1,PRJNA1034282,Iran,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_024412405.1,PRJNA479414,Portugal,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040848285.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_052426765.1,PRJNA243598,United Kingdom,cancer,present,off,off,not read,10.0,not read,not read,not read,
+GCA_001998045.1,PRJNA360417,Colombia,metaplasia,present,on,on,on,7.0,on,on,on,8.0
+GCA_003639905.1,PRJNA449871,Spain,gastritis,present,on,on,on,10.0,off,off,not read,4.0
+GCA_003639865.1,PRJNA449871,Spain,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_053144195.1,PRJNA1060242,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_040861745.1,PRJNA1073547,Sweden,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040847485.1,PRJNA1034282,Iran,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673015.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,off,not read,off,6.0
+GCA_032648865.1,PRJNA1011037,Russia,gastritis,absent,off,off,off,11.0,off,off,off,9.0
+GCA_042846975.1,PRJDB11821,Bangladesh,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024407615.1,PRJNA479414,Greece,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_016464575.1,PRJNA678459,China,cancer,present,on,not read,on,8.0,off,off,not read,7.0
+GCA_019674155.1,PRJNA482300,China,ulcer,present,not read,not read,not read,,off,off,off,8.0
+GCA_011140625.1,PRJNA203445,Mexico,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_057402205.1,PRJNA1462138,China,gastritis,present,on,not read,on,4.0,not read,not read,not read,
+GCA_008681395.1,PRJNA513874,Mexico,gastritis,present,off,off,off,9.0,off,off,not read,4.0
+GCA_016836795.1,PRJNA698714,New Zealand,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_003059245.1,PRJNA395900,France,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042852265.1,PRJDB11821,Bangladesh,gastritis,present,on,not read,on,10.0,off,not read,off,8.0
+GCA_040821695.1,PRJNA1136026,Sweden,cancer,present,on,on,on,7.0,on,on,on,7.0
+GCA_014498925.1,PRJNA601302,Argentina,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_017594885.1,PRJNA203445,Mexico,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_009740785.1,PRJNA566177,USA,metaplasia,present,on,on,on,8.0,on,not read,on,8.0
+GCA_058072605.1,PRJNA1432486,Russia,gastritis,absent,on,on,on,7.0,off,off,off,8.0
+GCA_040848205.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_042846755.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,14.0,off,off,off,9.0
+GCA_015905105.1,PRJNA681870,Mexico,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_024407555.1,PRJNA479414,Greece,gastritis,present,on,on,on,9.0,not read,not read,not read,
+GCA_042847845.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,7.0,off,off,off,9.0
+GCA_019673395.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406385.1,PRJNA479414,Portugal,gastritis,absent,off,off,not read,8.0,not read,not read,not read,
+GCA_040847785.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024412795.1,PRJNA479414,Israel,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_009741145.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_040862565.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_013624065.1,PRJNA632997,Bangladesh,gastritis,present,off,off,off,8.0,off,off,off,10.0
+GCA_009740605.1,PRJNA566177,USA,metaplasia,present,on,on,on,7.0,on,on,on,10.0
+GCA_037862195.1,PRJNA807891,India,ulcer,present,off,off,not read,6.0,off,not read,off,6.0
+GCA_024407135.1,PRJNA479414,Greece,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_000802575.1,PRJNA265189,missing,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_008728675.1,PRJNA513874,Mexico,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_014496605.1,PRJNA601302,Venezuela,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_058072585.1,PRJNA1432486,Russia,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_057398545.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672045.1,PRJNA482300,China,ulcer,present,off,off,off,8.0,not read,not read,not read,
+GCA_011140415.1,PRJNA203445,Mexico,cancer,present,off,off,off,10.0,on,on,on,8.0
+GCA_009740975.1,PRJNA566177,USA,metaplasia,present,off,off,off,9.0,off,off,off,8.0
+GCA_011141145.1,PRJNA203445,Mexico,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_013181635.1,PRJNA246666,Japan,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019673275.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_034420055.1,PRJNA1011037,Russia,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_013183915.1,PRJNA246663,Japan,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_019673715.1,PRJNA482300,China,gastritis,present,off,off,off,5.0,off,off,off,8.0
+GCA_024407075.1,PRJNA479414,Greece,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_041699435.1,PRJNA1145883,Viet Nam,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_037861755.1,PRJNA807891,India,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_001998205.1,PRJNA360417,Colombia,gastritis,present,off,off,not read,9.0,off,not read,off,9.0
+GCA_015904915.1,PRJNA681870,Mexico,gastritis,present,on,on,on,8.0,off,off,off,5.0
+GCA_040862285.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,10.0,off,off,off,9.0
+GCA_011140845.1,PRJNA203445,Mexico,gastritis,absent,off,off,off,7.0,not read,not read,not read,
+GCA_009740685.1,PRJNA566177,USA,metaplasia,present,on,on,not read,8.0,on,not read,on,8.0
+GCA_003059385.1,PRJNA395900,France,cancer,present,on,on,on,8.0,not read,not read,not read,
+GCA_058072505.1,PRJNA1432486,Russia,ulcer,absent,on,on,on,7.0,not read,not read,not read,
+GCA_000444745.1,PRJNA212352,Malaysia,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_057402285.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_009740965.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_058072645.1,PRJNA1432486,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_042848675.1,PRJDB11821,Bangladesh,gastritis,present,on,on,off,4.0,not read,not read,not read,
+GCA_018121695.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_009740735.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_019093805.1,PRJNA350256,Sweden,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_016464465.1,PRJNA678459,China,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_001051445.1,PRJNA286817,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673375.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_017594965.1,PRJNA203445,Mexico,gastritis,absent,on,on,on,8.0,on,on,on,8.0
+GCA_015905075.1,PRJNA681870,Mexico,gastritis,absent,on,on,on,8.0,on,on,on,8.0
+GCA_003059365.1,PRJNA395900,France,cancer,present,on,on,on,7.0,on,on,on,10.0
+GCA_024412575.1,PRJNA479414,Portugal,ulcer,absent,on,on,on,4.0,not read,not read,not read,
+GCA_009740925.1,PRJNA566177,USA,metaplasia,present,on,on,on,11.0,on,on,on,8.0
+GCA_013183945.1,PRJNA246664,Japan,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024406975.1,PRJNA479414,Greece,ulcer,present,off,off,off,6.0,not read,not read,not read,
+GCA_003639305.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_018121705.1,PRJNA690879,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014496915.1,PRJNA601302,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024407375.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040862045.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_030581205.1,PRJNA984677,Colombia,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_011140435.1,PRJNA203445,Mexico,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_042851685.1,PRJDB11821,Bangladesh,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024413005.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_017594925.1,PRJNA203445,Mexico,gastritis,present,off,off,off,6.0,off,off,off,9.0
+GCA_015904975.1,PRJNA681870,Mexico,gastritis,present,off,off,off,6.0,off,off,off,9.0
+GCA_042852955.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,4.0,not read,not read,not read,
+GCA_024407335.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_009740525.1,PRJNA566177,USA,metaplasia,present,off,off,off,6.0,off,not read,off,6.0
+GCA_024411995.1,PRJNA479414,Sweden,metaplasia,present,off,off,off,5.0,not read,not read,not read,
+GCA_058072555.1,PRJNA1432486,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_009740845.1,PRJNA566177,USA,metaplasia,present,off,not read,off,9.0,off,off,off,9.0
+GCA_053144495.1,PRJNA1060242,China,gastritis,present,on,on,not read,8.0,on,not read,on,8.0
+GCA_013624165.1,PRJNA632997,Bangladesh,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497445.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_011140895.1,PRJNA203445,Mexico,gastritis,absent,on,on,on,10.0,not read,not read,not read,
+GCA_009740815.1,PRJNA566177,USA,metaplasia,present,off,off,off,9.0,off,off,off,7.0
+GCA_003639615.1,PRJNA449871,Spain,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000444725.1,PRJNA212353,Malaysia,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_019673055.1,PRJNA482300,China,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_032645765.1,PRJNA1011037,Russia,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_009740325.1,PRJNA566177,USA,metaplasia,present,off,off,off,8.0,off,off,off,8.0
+GCA_003059715.1,PRJNA395900,France,ulcer,present,off,off,not read,12.0,not read,not read,not read,
+GCA_003639915.1,PRJNA449871,Spain,metaplasia,present,off,off,off,8.0,not read,not read,not read,
+GCA_003639745.1,PRJNA449871,Spain,gastritis,present,off,off,off,6.0,off,off,off,9.0
+GCA_024407595.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_009740755.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672655.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639735.1,PRJNA449871,Spain,gastritis,present,off,off,off,8.0,off,off,off,7.0
+GCA_003639665.1,PRJNA449871,Spain,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_042848735.1,PRJDB11821,Bangladesh,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_009741085.1,PRJNA566177,USA,metaplasia,present,on,on,not read,11.0,not read,not read,not read,
+GCA_003639575.1,PRJNA449871,Spain,metaplasia,present,not read,not read,not read,,off,off,not read,6.0
+GCA_042853995.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,5.0,not read,not read,not read,
+GCA_019672455.1,PRJNA482300,Japan,cancer,present,on,on,on,8.0,not read,not read,not read,
+GCA_015905025.1,PRJNA681870,Mexico,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_009740495.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847525.1,PRJNA1034282,Iran,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_003059305.1,PRJNA395900,France,gastritis,present,on,on,on,10.0,off,off,off,8.0
+GCA_003058755.1,PRJNA395900,Sweden,cancer,present,on,on,on,8.0,on,on,on,8.0
+GCA_040862365.1,PRJNA1073547,Sweden,metaplasia,present,off,off,off,5.0,not read,not read,not read,
+GCA_024412135.1,PRJNA479414,Sweden,metaplasia,present,on,on,not read,7.0,not read,not read,not read,
+GCA_019677055.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024407505.1,PRJNA479414,Greece,gastritis,present,on,on,on,4.0,not read,not read,not read,
+GCA_042851805.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_009740905.1,PRJNA566177,USA,metaplasia,present,off,off,off,9.0,not read,not read,not read,
+GCA_000802505.1,PRJNA265160,missing,ulcer,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_024407155.1,PRJNA479414,Greece,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_016464545.1,PRJNA678459,China,cancer,present,on,not read,on,7.0,off,off,not read,7.0
+GCA_001997965.1,PRJNA360417,Colombia,gastritis,present,on,on,on,11.0,on,on,on,7.0
+GCA_015905015.1,PRJNA681870,Mexico,gastritis,present,on,on,on,8.0,off,off,off,9.0
+GCA_032649065.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_014498605.1,PRJNA601302,Canada,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003639635.1,PRJNA449871,Spain,gastritis,present,on,on,on,4.0,off,off,off,9.0
+GCA_037862295.1,PRJNA807891,India,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_009740485.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_019674575.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024407395.1,PRJNA479414,Greece,ulcer,present,on,on,on,7.0,on,on,on,7.0
+GCA_019672515.1,PRJNA482300,Japan,cancer,present,off,off,off,7.0,not read,not read,not read,
+GCA_057402005.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140875.1,PRJNA203445,Mexico,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003059335.1,PRJNA395900,France,cancer,present,off,off,off,7.0,not read,not read,not read,
+GCA_017594765.1,PRJNA203445,Mexico,gastritis,absent,on,on,on,8.0,on,on,on,11.0
+GCA_057403585.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040861265.1,PRJNA1073547,Sweden,gastritis,absent,off,off,off,5.0,not read,not read,not read,
+GCA_057402125.1,PRJNA1462138,China,gastritis,present,off,off,off,6.0,on,not read,on,11.0
+GCA_015904725.1,PRJNA681870,Mexico,cancer,present,on,on,on,7.0,on,on,on,8.0
+GCA_042848585.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,off,off,off,5.0
+GCA_016464485.1,PRJNA678459,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_057402765.1,PRJNA1462138,China,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_015904825.1,PRJNA681870,Mexico,gastritis,absent,on,on,on,8.0,on,on,on,11.0
+GCA_017594945.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,off,off,off,5.0
+GCA_042850075.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_040862405.1,PRJNA1073547,Sweden,gastritis,present,off,off,off,8.0,off,off,off,9.0
+GCA_019671355.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672685.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406795.1,PRJNA479414,Greece,gastritis,absent,off,off,not read,7.0,not read,not read,not read,
+GCA_042848945.1,PRJDB11821,Bangladesh,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_000499325.2,PRJNA219053,Russia,cancer,present,off,off,off,9.0,off,off,off,6.0
+GCA_042848475.1,PRJDB11821,Bangladesh,gastritis,present,off,off,not read,11.0,not read,not read,not read,
+GCA_042850455.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_019674275.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040848465.1,PRJNA1034282,Iran,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_040821835.1,PRJNA1136026,Sweden,no disease,absent,on,on,on,7.0,not read,not read,not read,
+GCA_042847155.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_009740535.1,PRJNA566177,USA,metaplasia,present,off,off,on,5.0,not read,not read,not read,
+GCA_040821815.1,PRJNA1136026,Sweden,no disease,present,on,on,on,10.0,on,on,on,7.0
+GCA_003639845.1,PRJNA449871,Spain,gastritis,present,off,off,off,9.0,off,off,off,10.0
+GCA_003640145.1,PRJNA449871,Spain,metaplasia,present,on,on,on,7.0,not read,not read,not read,
+GCA_040821545.1,PRJNA1136026,Sweden,cancer,present,on,on,on,8.0,on,on,on,8.0
+GCA_009741045.1,PRJNA566177,USA,metaplasia,absent,off,off,not read,10.0,not read,not read,not read,
+GCA_030581115.1,PRJNA984677,Colombia,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_057398935.1,PRJNA1462138,China,gastritis,present,off,off,not read,5.0,not read,not read,not read,
+GCA_057403165.1,PRJNA1462138,China,gastritis,present,off,off,off,10.0,not read,not read,not read,
+GCA_011174975.1,PRJNA521871,Nicaragua,metaplasia,present,on,on,on,8.0,not read,not read,not read,
+GCA_040821775.1,PRJNA1136026,Sweden,no disease,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_009741205.1,PRJNA566177,USA,metaplasia,present,on,on,not read,8.0,not read,not read,not read,
+GCA_016124125.1,PRJNA678459,China,cancer,present,not read,not read,not read,,off,off,not read,7.0
+GCA_019093785.1,PRJNA350256,Sweden,gastritis,present,off,off,off,8.0,off,off,off,6.0
+GCA_001999845.1,PRJNA360417,Colombia,metaplasia,present,off,off,not read,6.0,not read,not read,not read,
+GCA_024406855.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000802545.1,PRJNA265858,missing,ulcer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_009740465.1,PRJNA566177,USA,metaplasia,present,on,on,on,8.0,not read,not read,not read,
+GCA_015904625.1,PRJNA681870,Mexico,cancer,present,on,on,on,10.0,not read,not read,not read,
+GCA_003639785.1,PRJNA449871,Spain,gastritis,present,not read,not read,not read,,off,off,off,6.0
+GCA_040821875.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,9.0,not read,not read,not read,
+GCA_008681235.1,PRJNA513874,Mexico,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_001998125.1,PRJNA360417,Colombia,gastritis,present,on,on,on,7.0,off,off,off,9.0
+GCA_016464525.1,PRJNA678459,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040849285.1,PRJNA1034282,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_001542485.2,PRJNA298418,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639325.1,PRJNA449871,Spain,cancer,present,on,on,on,8.0,on,on,on,7.0
+GCA_000802465.2,PRJNA265826,missing,ulcer,present,on,on,not read,11.0,off,off,off,9.0
+GCA_003639485.1,PRJNA449871,Spain,metaplasia,present,on,on,on,10.0,not read,not read,not read,
+GCA_002026865.1,PRJNA338771,Mexico,metaplasia,absent,off,off,off,7.0,not read,not read,not read,
+GCA_024407575.1,PRJNA479414,Greece,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_009740305.1,PRJNA566177,USA,metaplasia,absent,off,off,off,9.0,not read,not read,not read,
+GCA_001998295.1,PRJNA360417,Colombia,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_003639725.1,PRJNA449871,Spain,metaplasia,present,on,on,on,5.0,not read,not read,not read,
+GCA_003059845.1,PRJNA395900,Ireland,ulcer,present,off,off,not read,8.0,not read,not read,not read,
+GCA_014497695.1,PRJNA601302,Honduras,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140655.1,PRJNA203445,Mexico,metaplasia,present,off,off,off,7.0,not read,not read,not read,
+GCA_024407385.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672775.1,PRJNA482300,Japan,cancer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000802605.1,PRJNA265862,missing,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_009740805.1,PRJNA566177,USA,metaplasia,absent,off,off,not read,9.0,not read,not read,not read,
+GCA_009740725.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,off,off,on,8.0
+GCA_013624325.1,PRJNA632997,Bangladesh,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019676035.1,PRJNA482300,China,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411635.1,PRJNA479414,Portugal,ulcer,absent,off,off,off,9.0,not read,not read,not read,
+GCA_009740625.1,PRJNA566177,USA,metaplasia,absent,off,off,off,9.0,not read,not read,not read,
+GCA_003058905.1,PRJNA395900,France,cancer,present,off,off,not read,11.0,off,not read,off,11.0
+GCA_042848245.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,6.0,off,off,off,6.0
+GCA_011140615.1,PRJNA203445,Mexico,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_011140915.1,PRJNA203445,Mexico,gastritis,present,off,off,off,9.0,off,off,off,6.0
+GCA_019671345.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_011105795.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,5.0,not read,not read,not read,
+GCA_001997995.1,PRJNA360417,Colombia,gastritis,present,not read,not read,not read,,on,not read,on,8.0
+GCA_003059285.1,PRJNA395900,France,cancer,present,on,on,on,8.0,on,on,on,7.0
+GCA_040821915.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,8.0,not read,not read,not read,
+GCA_003639995.1,PRJNA449871,Spain,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_042846655.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_003639335.1,PRJNA449871,Spain,gastritis,absent,on,on,on,8.0,not read,not read,not read,
+GCA_017595085.1,PRJNA203445,Mexico,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_001189585.1,PRJNA287066,Malaysia,gastritis,present,off,off,not read,6.0,off,not read,off,6.0
+GCA_024405965.1,PRJNA479414,Thailand,gastritis,present,off,off,not read,5.0,not read,not read,not read,
+GCA_040847405.1,PRJNA1034282,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040861085.1,PRJNA1073547,Sweden,metaplasia,present,on,on,on,10.0,not read,not read,not read,
+GCA_003639935.1,PRJNA449871,Spain,gastritis,present,off,off,off,5.0,not read,not read,not read,
+GCA_024406865.1,PRJNA479414,Greece,ulcer,present,off,off,not read,8.0,not read,not read,not read,
+GCA_011140825.1,PRJNA203445,Mexico,metaplasia,present,on,on,on,8.0,not read,not read,not read,
+GCA_003059325.1,PRJNA395900,France,cancer,present,on,on,on,7.0,on,on,not read,7.0
+GCA_040821135.1,PRJNA1136026,Sweden,no disease,present,off,off,off,6.0,on,on,on,7.0
+GCA_040861485.1,PRJNA1073547,Sweden,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_002026885.1,PRJNA338771,Mexico,cancer,present,on,on,not read,11.0,on,on,not read,8.0
+GCA_024409295.1,PRJNA479414,Bangladesh,gastritis,present,on,on,on,7.0,off,off,not read,6.0
+GCA_041645585.1,PRJNA1062829,Iran,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_011141055.1,PRJNA203445,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_003059565.1,PRJNA395900,France,gastritis,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_008681475.1,PRJNA513874,Mexico,cancer,present,on,on,on,7.0,off,off,off,4.0
+GCA_024413025.1,PRJNA479414,Greece,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040820945.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,9.0,not read,not read,not read,
+GCA_040821825.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,7.0,not read,not read,not read,
+GCA_011140665.1,PRJNA203445,Mexico,metaplasia,present,on,on,on,8.0,on,on,on,8.0
+GCA_003639385.1,PRJNA449871,Spain,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_002012725.1,PRJNA352848,Colombia,gastritis,present,off,off,not read,9.0,on,on,not read,8.0
+GCA_017594815.1,PRJNA203445,Mexico,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_058072675.1,PRJNA1432486,Russia,gastritis,present,on,on,on,7.0,off,off,off,9.0
+GCA_001998385.1,PRJNA360417,Colombia,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_040821305.1,PRJNA1136026,Sweden,no disease,absent,on,on,on,10.0,off,off,off,8.0
+GCA_024407165.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_000802455.1,PRJNA265204,missing,ulcer,present,off,off,not read,7.0,not read,not read,not read,
+GCA_009740705.1,PRJNA566177,USA,metaplasia,absent,not read,not read,not read,,off,off,not read,9.0
+GCA_024407655.1,PRJNA479414,Greece,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_015904865.1,PRJNA681870,Mexico,gastritis,present,on,on,on,8.0,on,on,on,8.0
+GCA_009740385.1,PRJNA566177,USA,metaplasia,absent,off,off,off,9.0,off,off,off,8.0
+GCA_019672555.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_000296095.2,PRJNA165757,Malaysia,gastritis,present,off,off,off,7.0,not read,not read,not read,
+GCA_057404445.1,PRJNA1462138,China,gastritis,absent,on,on,on,5.0,not read,not read,not read,
+GCA_015905125.1,PRJNA681870,Mexico,gastritis,present,on,on,on,7.0,off,off,off,5.0
+GCA_024411775.1,PRJNA479414,France,gastritis,present,on,on,on,7.0,off,off,not read,8.0
+GCA_040821505.1,PRJNA1136026,Sweden,cancer,present,not read,not read,not read,,on,on,on,7.0
+GCA_017595025.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,off,off,off,5.0
+GCA_057403625.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639365.1,PRJNA449871,Spain,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_003639285.1,PRJNA449871,Spain,cancer,present,on,on,on,10.0,not read,not read,not read,
+GCA_015904965.1,PRJNA681870,Mexico,metaplasia,present,not read,not read,not read,,on,on,on,7.0
+GCA_015905165.1,PRJNA681870,Mexico,metaplasia,present,off,off,off,6.0,not read,not read,not read,
+GCA_058072545.1,PRJNA1432486,Russia,gastritis,present,on,on,on,10.0,off,off,off,9.0
+GCA_057403805.1,PRJNA1462138,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040821565.1,PRJNA1136026,Sweden,cancer,absent,off,off,off,5.0,not read,not read,not read,
+GCA_024406785.1,PRJNA479414,Greece,gastritis,present,off,off,not read,7.0,off,not read,off,7.0
+GCA_042849195.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_003639605.1,PRJNA449871,Spain,gastritis,present,on,on,on,11.0,not read,not read,not read,
+GCA_042853295.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,12.0,not read,not read,not read,
+GCA_014498555.1,PRJNA601302,Canada,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002012655.1,PRJNA352848,Colombia,cancer,present,on,on,not read,10.0,not read,not read,not read,
+GCA_013624195.1,PRJNA632997,Bangladesh,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_003059265.1,PRJNA395900,France,cancer,present,off,off,off,6.0,not read,not read,not read,
+GCA_011140675.1,PRJNA203445,Mexico,metaplasia,present,on,on,not read,7.0,not read,not read,not read,
+GCA_032646025.1,PRJNA1011037,Russia,gastritis,present,off,off,off,9.0,not read,not read,not read,
+GCA_040821935.1,PRJNA1136026,Sweden,no disease,present,on,on,on,7.0,not read,not read,not read,
+GCA_019673455.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019673555.1,PRJNA482300,China,gastritis,present,off,off,not read,6.0,off,not read,off,5.0
+GCA_002012795.1,PRJNA352848,Colombia,gastritis,present,on,on,on,8.0,on,on,on,7.0
+GCA_014496825.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,off,off,off,7.0
+GCA_003059455.1,PRJNA395900,France,cancer,present,on,on,on,7.0,on,on,on,7.0
+GCA_024406995.1,PRJNA479414,Greece,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_019672735.1,PRJNA482300,Japan,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_032645725.1,PRJNA1011037,Russia,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003640055.1,PRJNA449871,Spain,gastritis,present,on,on,on,11.0,not read,not read,not read,
+GCA_009740655.1,PRJNA566177,USA,metaplasia,present,on,on,on,8.0,not read,not read,not read,
+GCA_040820975.1,PRJNA1136026,Sweden,no disease,present,on,on,on,11.0,not read,not read,not read,
+GCA_040821495.1,PRJNA1136026,Sweden,cancer,present,on,on,on,4.0,not read,not read,not read,
+GCA_002026895.1,PRJNA338771,Mexico,cancer,present,on,on,not read,7.0,off,off,not read,8.0
+GCA_040821595.1,PRJNA1136026,Sweden,cancer,present,off,off,off,9.0,not read,not read,not read,
+GCA_024406895.1,PRJNA479414,Greece,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_032648975.1,PRJNA1011037,Russia,ulcer,present,on,on,on,7.0,on,on,on,7.0
+GCA_032648885.1,PRJNA1011037,Russia,gastritis,absent,off,off,off,6.0,not read,not read,not read,
+GCA_002026705.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,9.0,on,on,not read,8.0
+GCA_032648825.1,PRJNA1011037,Russia,ulcer,present,on,on,on,7.0,on,not read,on,7.0
+GCA_040821715.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,7.0,not read,not read,not read,
+GCA_000802445.1,PRJNA265819,missing,ulcer,present,on,on,not read,8.0,not read,not read,not read,
+GCA_003639965.1,PRJNA449871,Spain,metaplasia,present,off,off,off,10.0,off,off,off,8.0
+GCA_030684335.1,PRJNA984677,Colombia,gastritis,present,on,on,on,11.0,on,on,on,8.0
+GCA_040821885.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,9.0,on,on,not read,9.0
+GCA_003640105.1,PRJNA449871,Spain,gastritis,present,off,off,not read,5.0,off,off,off,6.0
+GCA_000730525.1,PRJNA252946,Colombia,gastritis,present,on,on,not read,8.0,on,on,not read,8.0
+GCA_002012685.1,PRJNA352848,Colombia,cancer,present,on,on,not read,11.0,on,on,on,7.0
+GCA_000802645.1,PRJNA265846,missing,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_000296055.2,PRJNA165757,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497235.1,PRJNA601302,Honduras,gastritis,present,on,on,on,7.0,on,on,on,6.0
+GCA_000802525.1,PRJNA265824,missing,ulcer,present,off,off,not read,8.0,not read,not read,not read,
+GCA_024411695.1,PRJNA479414,Portugal,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411755.1,PRJNA479414,France,cancer,present,off,off,off,6.0,not read,not read,not read,
+GCA_040821295.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,7.0,on,on,on,7.0
+GCA_014497745.1,PRJNA601302,Honduras,gastritis,absent,not read,not read,not read,,off,off,off,8.0
+GCA_040821405.1,PRJNA1136026,Sweden,no disease,present,off,off,off,9.0,not read,not read,not read,
+GCA_040821325.1,PRJNA1136026,Sweden,no disease,absent,off,off,off,6.0,not read,not read,not read,
+GCA_042850995.1,PRJDB11821,Bangladesh,gastritis,present,off,off,off,8.0,off,off,off,6.0
+GCA_032648725.1,PRJNA1011037,Russia,gastritis,absent,off,off,off,9.0,not read,not read,not read,
+GCA_032645705.1,PRJNA1011037,Russia,gastritis,present,off,off,off,11.0,not read,not read,not read,
+GCA_019673195.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639525.1,PRJNA449871,Spain,metaplasia,present,on,on,on,10.0,off,off,not read,7.0
+GCA_002026785.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,11.0,not read,not read,not read,
+GCA_011140735.1,PRJNA203445,Mexico,metaplasia,present,off,off,off,8.0,not read,not read,not read,
+GCA_041698655.1,PRJNA1145883,Viet Nam,ulcer,absent,on,on,on,4.0,not read,not read,not read,
+GCA_011174935.1,PRJNA521871,Nicaragua,gastritis,present,on,not read,on,7.0,on,on,not read,10.0
+GCA_003640085.1,PRJNA449871,Spain,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_042846615.1,PRJDB11821,Bangladesh,gastritis,absent,off,off,off,8.0,off,off,off,8.0
+GCA_003058745.1,PRJNA395900,Sweden,cancer,present,on,on,on,7.0,on,on,on,8.0
+GCA_040821075.1,PRJNA1136026,Sweden,no disease,present,on,on,on,8.0,not read,not read,not read,
+GCA_024411555.1,PRJNA479414,United Kingdom,ulcer,present,off,off,off,5.0,not read,not read,not read,
+GCA_000296115.2,PRJNA165757,Malaysia,gastritis,present,off,off,not read,7.0,not read,not read,not read,
+GCA_032645945.1,PRJNA1011037,Russia,gastritis,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_040821925.1,PRJNA1136026,Sweden,no disease,present,off,off,off,8.0,not read,not read,not read,
+GCA_024406915.1,PRJNA479414,Greece,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_008681225.1,PRJNA513874,Mexico,ulcer,absent,on,on,on,8.0,not read,not read,not read,
+GCA_019673135.1,PRJNA482300,China,gastritis,present,on,on,on,7.0,off,off,off,8.0
+GCA_030581135.1,PRJNA984677,Colombia,gastritis,present,on,on,on,10.0,on,on,on,10.0
+GCA_011105755.1,PRJNA338771,Mexico,gastritis,present,off,off,not read,3.0,not read,not read,not read,
+GCA_003059165.1,PRJNA395900,Belgium,cancer,present,on,on,on,7.0,not read,not read,not read,
+GCA_040821375.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,6.0,off,off,not read,9.0
+GCA_032649085.1,PRJNA1011037,Russia,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_014498675.1,PRJNA601302,Brazil,cancer,present,on,on,on,8.0,on,on,on,8.0
+GCA_041645665.1,PRJNA1063230,Iran,gastritis,absent,on,on,on,4.0,not read,not read,not read,
+GCA_000296015.2,PRJNA165757,Malaysia,gastritis,present,off,off,not read,6.0,not read,not read,not read,
+GCA_019672835.1,PRJNA482300,Japan,cancer,present,off,off,not read,7.0,not read,not read,not read,
+GCA_002027025.1,PRJNA338771,Mexico,cancer,present,on,on,not read,8.0,not read,not read,not read,
+GCA_040821415.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,7.0,off,off,on,8.0
+GCA_011140335.1,PRJNA203445,Mexico,cancer,present,on,on,not read,7.0,not read,not read,not read,
+GCA_040821475.1,PRJNA1136026,Sweden,no disease,absent,off,off,not read,9.0,not read,not read,not read,
+GCA_040821725.1,PRJNA1136026,Sweden,cancer,present,off,off,not read,6.0,not read,not read,not read,
+GCA_024409255.1,PRJNA479414,Thailand,gastritis,present,not read,not read,not read,,off,not read,off,8.0
+GCA_042849685.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_032648905.1,PRJNA1011037,Russia,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_034420095.1,PRJNA1011037,Russia,gastritis,absent,on,on,on,11.0,on,on,on,7.0
+GCA_024406095.1,PRJNA479414,Portugal,gastritis,absent,off,off,not read,8.0,not read,not read,not read,
+GCA_015904675.1,PRJNA681870,Mexico,cancer,present,on,on,on,8.0,not read,not read,not read,
+GCA_003059105.1,PRJNA395900,Sweden,cancer,present,off,off,not read,6.0,not read,not read,not read,
+GCA_040820955.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,10.0,not read,not read,not read,
+GCA_011140715.1,PRJNA203445,Mexico,metaplasia,present,off,off,not read,8.0,off,off,not read,8.0
+GCA_024411655.1,PRJNA479414,Portugal,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002026955.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_002026545.1,PRJNA338771,Mexico,gastritis,present,off,off,not read,5.0,not read,not read,not read,
+GCA_019672875.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_041645685.1,PRJNA1063227,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_000802625.1,PRJNA265112,Portugal,ulcer,absent,on,on,not read,8.0,not read,not read,not read,
+GCA_002027065.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,10.0,not read,not read,not read,
+GCA_041645605.1,PRJNA1062141,Iran,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_011140805.1,PRJNA203445,Mexico,metaplasia,present,not read,not read,not read,,on,on,not read,10.0
+GCA_032646165.1,PRJNA1011037,Russia,gastritis,absent,on,on,off,7.0,off,off,on,6.0
+GCA_017594805.1,PRJNA203445,Mexico,gastritis,present,not read,not read,not read,,on,on,on,11.0
+GCA_040821975.1,PRJNA1136026,Sweden,no disease,present,off,off,off,8.0,not read,not read,not read,
+GCA_002026595.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_000296075.2,PRJNA165757,Malaysia,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_042851925.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_002026675.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,10.0,not read,not read,not read,
+GCA_041645745.1,PRJNA1063235,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411715.1,PRJNA479414,Portugal,ulcer,absent,off,off,not read,8.0,not read,not read,not read,
+GCA_024407015.1,PRJNA479414,Greece,gastritis,present,off,off,not read,10.0,not read,not read,not read,
+GCA_002026835.1,PRJNA338771,Mexico,cancer,present,on,on,not read,7.0,not read,not read,not read,
+GCA_019671745.1,PRJNA482300,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_002026755.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,8.0,not read,not read,not read,
+GCA_030581255.1,PRJNA984677,Colombia,gastritis,present,off,off,off,11.0,off,off,off,9.0
+GCA_040820845.1,PRJNA1136026,Sweden,cancer,present,on,on,on,7.0,on,on,on,8.0
+GCA_040820965.1,PRJNA1136026,Sweden,no disease,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_003059225.1,PRJNA395900,France,gastritis,present,off,off,off,8.0,off,not read,off,11.0
+GCA_000444175.1,PRJNA209467,China,gastritis,present,on,on,on,9.0,not read,not read,not read,
+GCA_024406115.1,PRJNA479414,Portugal,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024412995.1,PRJNA479414,Greece,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040821605.1,PRJNA1136026,Sweden,cancer,present,off,off,not read,9.0,not read,not read,not read,
+GCA_002026925.1,PRJNA338771,Mexico,cancer,present,on,on,not read,8.0,on,on,not read,8.0
+GCA_041645755.1,PRJNA1063234,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_019672715.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847285.1,PRJNA1034282,Iran,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_041729285.1,PRJNA1062828,Iran,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_024411575.1,PRJNA479414,Portugal,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411595.1,PRJNA479414,Sweden,gastritis,present,on,on,on,13.0,on,on,on,10.0
+GCA_040821205.1,PRJNA1136026,Sweden,cancer,present,off,off,not read,12.0,on,on,on,8.0
+GCA_002026555.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,7.0,on,on,on,7.0
+GCA_040821255.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,8.0,not read,not read,not read,
+GCA_041645915.1,PRJNA1063342,Iran,gastritis,present,off,off,not read,12.0,not read,not read,not read,
+GCA_042851415.1,PRJDB11821,Bangladesh,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040821085.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,6.0,off,off,not read,6.0
+GCA_032645925.1,PRJNA1011037,Russia,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_002026455.1,PRJNA338771,Mexico,cancer,present,on,on,on,5.0,on,on,on,7.0
+GCA_014497515.1,PRJNA601302,Canada,gastritis,present,on,on,not read,8.0,off,off,on,9.0
+GCA_024409335.1,PRJNA479414,Bangladesh,gastritis,present,off,off,not read,4.0,off,off,off,5.0
+GCA_015904925.1,PRJNA681870,Mexico,gastritis,present,not read,not read,not read,,on,on,on,11.0
+GCA_032648755.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_024411675.1,PRJNA479414,Portugal,ulcer,present,on,not read,on,11.0,not read,not read,not read,
+GCA_030581125.1,PRJNA984677,Colombia,gastritis,present,on,on,on,7.0,off,off,off,6.0
+GCA_019672495.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847225.1,PRJNA1034282,Iran,ulcer,present,on,on,on,7.0,off,off,off,11.0
+GCA_024407355.1,PRJNA479414,Greece,ulcer,present,off,off,not read,8.0,not read,not read,not read,
+GCA_022488585.1,PRJNA727927,India,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_002026745.1,PRJNA338771,Mexico,gastritis,present,off,off,not read,7.0,not read,not read,not read,
+GCA_002013065.1,PRJNA352848,Colombia,metaplasia,present,on,on,on,7.0,on,on,not read,8.0
+GCA_024412315.1,PRJNA479414,Portugal,ulcer,absent,off,off,off,6.0,not read,not read,not read,
+GCA_053144095.1,PRJNA1060242,China,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040821675.1,PRJNA1136026,Sweden,cancer,absent,off,off,not read,8.0,not read,not read,not read,
+GCA_041645625.1,PRJNA1063229,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_002012495.1,PRJNA352848,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002013055.1,PRJNA352848,Colombia,metaplasia,present,on,on,not read,7.0,on,on,not read,8.0
+GCA_002012745.1,PRJNA352848,Colombia,cancer,present,on,on,not read,8.0,on,on,not read,7.0
+GCA_041645795.1,PRJNA1063232,Iran,gastritis,present,off,off,off,4.0,off,off,not read,6.0
+GCA_002012475.1,PRJNA352848,Colombia,gastritis,present,off,off,off,8.0,off,off,not read,9.0
+GCA_019672595.1,PRJNA482300,Japan,cancer,present,on,on,on,4.0,not read,not read,not read,
+GCA_000295995.2,PRJNA165757,Malaysia,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_032648945.1,PRJNA1011037,Russia,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_032649125.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_032688635.1,PRJNA1011037,Russia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042854235.1,PRJDB11821,Bangladesh,gastritis,present,off,off,not read,9.0,not read,not read,not read,
+GCA_002012755.1,PRJNA352848,Colombia,cancer,present,off,off,not read,8.0,off,off,not read,8.0
+GCA_042855215.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,not read,not read,not read,
+GCA_002026485.1,PRJNA338771,Mexico,gastritis,present,off,off,not read,8.0,not read,not read,not read,
+GCA_002027125.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,10.0,off,off,not read,6.0
+GCA_002012715.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,8.0
+GCA_040821535.1,PRJNA1136026,Sweden,no disease,absent,off,off,not read,9.0,not read,not read,not read,
+GCA_019093745.1,PRJNA350256,Sweden,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_024406015.1,PRJNA479414,Sweden,gastritis,absent,on,on,off,4.0,not read,not read,not read,
+GCA_042847495.1,PRJDB11821,Bangladesh,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_032646205.1,PRJNA1011037,Russia,ulcer,present,off,off,off,7.0,off,not read,off,7.0
+GCA_041699535.1,PRJNA1145883,Viet Nam,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_032649025.1,PRJNA1011037,Russia,ulcer,absent,on,on,on,4.0,not read,not read,not read,
+GCA_042854425.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,10.0,on,on,on,8.0
+GCA_042852095.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,10.0,off,off,off,10.0
+GCA_019671645.1,PRJNA482300,China,gastritis,present,off,off,not read,8.0,off,off,off,6.0
+GCA_000296135.2,PRJNA165757,Malaysia,cancer,present,not read,not read,not read,,off,off,not read,5.0
+GCA_002026665.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,7.0,off,off,not read,4.0
+GCA_040821215.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,8.0,on,on,on,10.0
+GCA_040820835.1,PRJNA1136026,Sweden,no disease,absent,on,on,on,7.0,off,off,not read,8.0
+GCA_000296035.2,PRJNA165757,Malaysia,gastritis,present,off,off,not read,8.0,not read,not read,not read,
+GCA_011140955.1,PRJNA203445,Mexico,gastritis,present,on,on,on,7.0,on,on,on,8.0
+GCA_040821425.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,10.0,on,on,not read,8.0
+GCA_002026985.1,PRJNA338771,Mexico,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_042853135.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,8.0,not read,not read,not read,
+GCA_000281675.2,PRJNA165757,Malaysia,gastritis,present,off,off,not read,9.0,off,off,off,9.0
+GCA_032646045.1,PRJNA1011037,Russia,ulcer,absent,off,off,off,12.0,off,off,off,11.0
+GCA_041645865.1,PRJNA1063337,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_002026505.1,PRJNA338771,Mexico,cancer,present,not read,not read,not read,,on,on,not read,8.0
+GCA_019672895.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_005250645.1,PRJNA540766,Belarus,ulcer,present,off,not read,off,6.0,not read,not read,not read,
+GCA_002027045.1,PRJNA338771,Mexico,ulcer,present,not read,not read,not read,,off,off,not read,9.0
+GCA_024407035.1,PRJNA479414,Greece,ulcer,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040821615.1,PRJNA1136026,Sweden,cancer,present,off,off,not read,7.0,not read,not read,not read,
+GCA_042849785.1,PRJDB11821,Bangladesh,gastritis,present,on,on,on,7.0,on,on,on,7.0
+GCA_040821655.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,7.0,not read,not read,not read,
+GCA_032688625.1,PRJNA1011037,Russia,ulcer,present,off,off,off,8.0,off,off,off,8.0
+GCA_032645985.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_034420015.1,PRJNA1011037,Russia,ulcer,present,on,not read,on,7.0,on,on,on,7.0
+GCA_040821035.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,7.0,off,off,off,9.0
+GCA_032645845.1,PRJNA1011037,Russia,gastritis,present,off,off,off,8.0,off,off,off,8.0
+GCA_041645725.1,PRJNA1063236,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040821795.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,8.0,not read,not read,not read,
+GCA_002013035.1,PRJNA352848,Colombia,metaplasia,present,on,on,not read,7.0,not read,not read,not read,
+GCA_000295975.2,PRJNA165757,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639495.1,PRJNA449871,Spain,metaplasia,absent,off,off,not read,7.0,not read,not read,not read,
+GCA_003059865.1,PRJNA395900,France,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_024411615.1,PRJNA479414,Portugal,ulcer,present,on,on,not read,8.0,off,off,not read,8.0
+GCA_040847085.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042854915.1,PRJDB11821,Bangladesh,gastritis,present,not read,not read,not read,,on,on,on,5.0
+GCA_041645815.1,PRJNA1063335,Iran,gastritis,present,off,off,not read,6.0,not read,not read,not read,
+GCA_002012945.1,PRJNA352848,Colombia,metaplasia,present,off,off,not read,6.0,off,off,not read,6.0
+GCA_040820935.1,PRJNA1136026,Sweden,no disease,present,on,on,on,7.0,on,on,on,8.0
+GCA_041645775.1,PRJNA1063233,Iran,gastritis,present,off,off,not read,9.0,off,off,not read,4.0
+GCA_040820825.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,6.0,off,off,not read,8.0
+GCA_032646305.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_011105765.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,7.0,off,off,not read,10.0
+GCA_002012935.1,PRJNA352848,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040821195.1,PRJNA1136026,Sweden,no disease,present,off,off,not read,9.0,not read,not read,not read,
+GCA_002012805.1,PRJNA352848,Colombia,gastritis,absent,on,on,not read,8.0,not read,not read,not read,
+GCA_019741075.1,PRJNA298832,Taiwan,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_002027085.1,PRJNA338771,Mexico,metaplasia,present,on,on,not read,8.0,not read,not read,not read,
+GCA_040821065.1,PRJNA1136026,Sweden,no disease,absent,on,on,not read,8.0,not read,not read,not read,
+GCA_019672475.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_041698635.1,PRJNA1145883,Viet Nam,gastritis,present,on,on,on,11.0,not read,not read,not read,
+GCA_002012815.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,7.0
+GCA_030581295.1,PRJNA984677,Colombia,metaplasia,present,on,on,on,10.0,on,on,on,10.0
+GCA_040821315.1,PRJNA1136026,Sweden,no disease,absent,off,off,off,5.0,not read,not read,not read,
+GCA_041645855.1,PRJNA1063343,Iran,gastritis,present,off,off,off,6.0,off,off,not read,4.0
+GCA_002012855.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,7.0
+GCA_058072615.1,PRJNA1432486,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002026445.1,PRJNA338771,Mexico,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_040847125.1,PRJNA1034282,Iran,gastritis,absent,off,off,off,8.0,not read,not read,not read,
+GCA_002026935.1,PRJNA338771,Mexico,gastritis,present,off,off,not read,9.0,off,off,not read,6.0
+GCA_057399595.1,PRJNA1462138,China,gastritis,present,on,not read,on,7.0,not read,not read,not read,
+GCA_002012565.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,9.0,on,on,not read,10.0
+GCA_041645895.1,PRJNA1063344,Iran,gastritis,present,off,off,off,6.0,off,off,not read,4.0
+GCA_030581375.1,PRJNA984677,Colombia,metaplasia,present,on,not read,on,7.0,off,off,off,6.0
+GCA_002012505.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,off,off,not read,7.0
+GCA_019672615.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_003058705.1,PRJNA395900,Sweden,cancer,absent,off,off,off,5.0,not read,not read,not read,
+GCA_019741025.1,PRJNA298832,Taiwan,ulcer,present,not read,not read,not read,,not read,not read,not read,
+GCA_002012915.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,8.0
+GCA_040821155.1,PRJNA1136026,Sweden,no disease,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_041645875.1,PRJNA1063336,Iran,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040820915.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,7.0,not read,not read,not read,
+GCA_040821165.1,PRJNA1136026,Sweden,no disease,present,off,off,off,8.0,off,not read,off,6.0
+GCA_002012965.1,PRJNA352848,Colombia,metaplasia,present,not read,not read,not read,,off,off,not read,6.0
+GCA_002026625.1,PRJNA338771,Mexico,gastritis,absent,on,on,not read,4.0,not read,not read,not read,
+GCA_019672905.1,PRJNA482300,Japan,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_002012955.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,7.0
+GCA_040821395.1,PRJNA1136026,Sweden,no disease,absent,off,off,not read,6.0,not read,not read,not read,
+GCA_041646025.1,PRJNA1063345,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_040821265.1,PRJNA1136026,Sweden,cancer,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_040847045.1,PRJNA1034282,Iran,gastritis,present,on,on,on,10.0,not read,not read,not read,
+GCA_002012575.1,PRJNA352848,Colombia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_014497205.1,PRJNA601302,Honduras,gastritis,present,off,off,off,6.0,not read,not read,not read,
+GCA_002012555.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,off,off,not read,8.0
+GCA_002026825.1,PRJNA338771,Mexico,ulcer,present,on,on,not read,7.0,off,off,not read,7.0
+GCA_019741035.1,PRJNA298832,Taiwan,ulcer,present,on,on,not read,5.0,on,not read,on,5.0
+GCA_002013205.1,PRJNA352848,Colombia,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_002012405.1,PRJNA352848,Colombia,metaplasia,present,not read,not read,not read,,on,on,not read,7.0
+GCA_040847165.1,PRJNA1034282,Iran,gastritis,present,off,off,off,6.0,off,off,off,8.0
+GCA_032649005.1,PRJNA1011037,Russia,gastritis,present,on,on,not read,7.0,on,not read,on,7.0
+GCA_002012635.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,on,on,not read,10.0
+GCA_040820855.1,PRJNA1136026,Sweden,cancer,present,off,off,not read,9.0,not read,not read,not read,
+GCA_040820815.1,PRJNA1136026,Sweden,no disease,present,on,on,not read,7.0,not read,not read,not read,
+GCA_002026515.1,PRJNA338771,Mexico,cancer,present,on,on,not read,8.0,not read,not read,not read,
+GCA_003059905.1,PRJNA395900,France,cancer,present,off,off,not read,8.0,off,not read,off,8.0
+GCA_042846205.1,PRJDB11821,Bangladesh,gastritis,present,on,on,not read,10.0,on,not read,on,10.0
+GCA_032649105.1,PRJNA1011037,Russia,gastritis,present,off,off,off,8.0,not read,not read,not read,
+GCA_032645905.1,PRJNA1011037,Russia,ulcer,present,on,on,not read,10.0,on,not read,on,9.0
+GCA_032648925.1,PRJNA1011037,Russia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_002013175.1,PRJNA352848,Colombia,metaplasia,present,on,on,not read,7.0,on,on,not read,7.0
+GCA_041646065.1,PRJNA1063347,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_009740565.1,PRJNA566177,USA,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_003059925.1,PRJNA395900,France,cancer,present,off,off,not read,6.0,not read,not read,not read,
+GCA_002013145.1,PRJNA352848,Colombia,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_024406575.1,PRJNA479414,Portugal,ulcer,absent,off,off,off,7.0,not read,not read,not read,
+GCA_002012885.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,off,off,not read,6.0
+GCA_041645995.1,PRJNA1063338,Iran,gastritis,absent,on,on,not read,4.0,not read,not read,not read,
+GCA_003059615.1,PRJNA395900,France,gastritis,present,on,on,on,14.0,on,on,on,8.0
+GCA_002012415.1,PRJNA352848,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002013045.1,PRJNA352848,Colombia,metaplasia,absent,not read,not read,not read,,not read,not read,not read,
+GCA_032648835.1,PRJNA1011037,Russia,gastritis,present,off,off,not read,7.0,not read,not read,not read,
+GCA_002012875.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,8.0,on,on,not read,8.0
+GCA_001998165.1,PRJNA360417,Colombia,metaplasia,present,off,off,off,9.0,off,not read,off,6.0
+GCA_040847065.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_040850175.1,PRJNA1034282,Iran,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_009798325.1,PRJNA362473,Morocco,gastritis,absent,off,off,off,8.0,off,off,off,9.0
+GCA_003059405.1,PRJNA395900,France,cancer,present,on,on,not read,7.0,on,on,on,7.0
+GCA_002026725.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,7.0,off,off,not read,6.0
+GCA_002013015.1,PRJNA352848,Colombia,metaplasia,present,on,on,not read,8.0,off,off,not read,9.0
+GCA_032648785.1,PRJNA1011037,Russia,cancer,present,not read,not read,not read,,not read,not read,not read,
+GCA_002012485.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,8.0,not read,not read,not read,
+GCA_024409265.1,PRJNA479414,Thailand,gastritis,present,not read,not read,not read,,on,not read,on,10.0
+GCA_057402885.1,PRJNA1462138,China,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_041645695.1,PRJNA1063226,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_034508925.1,PRJNA1011037,Russia,gastritis,absent,on,on,on,7.0,not read,not read,not read,
+GCA_002012425.1,PRJNA352848,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002012645.1,PRJNA352848,Colombia,cancer,absent,on,on,not read,7.0,not read,not read,not read,
+GCA_002012615.1,PRJNA352848,Colombia,gastritis,present,on,on,not read,7.0,off,off,not read,7.0
+GCA_024406765.1,PRJNA479414,Israel,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_002013115.1,PRJNA352848,Colombia,metaplasia,present,on,on,not read,10.0,off,off,not read,8.0
+GCA_003059605.1,PRJNA395900,France,ulcer,absent,off,off,not read,5.0,not read,not read,not read,
+GCA_041646005.1,PRJNA1063348,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_032649145.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_030581035.1,PRJNA984677,Colombia,metaplasia,present,on,on,on,10.0,on,on,on,10.0
+GCA_009798365.1,PRJNA362473,Morocco,ulcer,present,off,off,off,8.0,off,off,off,9.0
+GCA_002026585.1,PRJNA338771,Mexico,gastritis,present,on,on,not read,8.0,not read,not read,not read,
+GCA_032646145.1,PRJNA1011037,Russia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_003639165.1,PRJNA449871,Spain,cancer,present,off,not read,off,7.0,not read,not read,not read,
+GCA_024406715.1,PRJNA479414,Israel,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_024413715.1,PRJNA479414,Thailand,gastritis,present,on,on,not read,7.0,not read,not read,not read,
+GCA_011058105.1,PRJNA352848,Colombia,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_019093765.1,PRJNA350256,Sweden,cancer,present,on,on,not read,7.0,on,on,not read,8.0
+GCA_002013185.1,PRJNA352848,Colombia,metaplasia,present,not read,not read,not read,,not read,not read,not read,
+GCA_032649045.1,PRJNA1011037,Russia,ulcer,present,not read,not read,not read,,off,off,not read,5.0
+GCA_024412595.1,PRJNA479414,Portugal,ulcer,present,off,off,off,5.0,not read,not read,not read,
+GCA_057919995.1,PRJNA1256176,Malaysia,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_042851435.1,PRJDB11821,Bangladesh,gastritis,present,not read,not read,not read,,not read,not read,not read,
+GCA_041645635.1,PRJNA1063231,Iran,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_011058095.1,PRJNA352848,Colombia,gastritis,present,off,off,not read,8.0,not read,not read,not read,
+GCA_015904695.1,PRJNA681870,Mexico,gastritis,absent,not read,not read,not read,,not read,not read,not read,
+GCA_042846845.1,PRJDB11821,Bangladesh,ulcer,present,on,on,on,7.0,not read,not read,not read,
+GCA_058072665.1,PRJNA1432486,Russia,gastritis,absent,on,not read,on,6.0,on,on,on,7.0
+GCA_042854325.1,PRJDB11821,Bangladesh,gastritis,present,off,off,not read,9.0,off,off,not read,8.0
+GCA_032648635.1,PRJNA1011037,Russia,gastritis,absent,not read,not read,not read,,not read,not read,not read,

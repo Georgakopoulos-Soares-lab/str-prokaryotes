@@ -20,8 +20,24 @@ def load(name):
     d=pickle.load(open(os.path.join(INP,name+'.pkl'),'rb'))
     if 'S_calls' in d: d['S']=Saved(d.pop('S_calls'))
     return {k:(recolour(v) if k in ('LSH','cl_','UC') else v) for k,v in d.items()}
-def bands(ax,n): [ax.axhspan(i-.5,i+.5,color='#F4F4F4',lw=0,zorder=-1) for i in range(1,n,2)]
+def bands(ax,n): [ax.axhspan(i-.5,i+.5,color=nf.ROWB,lw=0,zorder=-1) for i in range(1,n,2)]
 one=lambda ax,ls='x': (ax.axvline if ls=='x' else ax.axhline)(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0)
 it=lambda s:r'$\it{'+s.replace(' ',r'\ ')+'}$'
+# math text sets the space of an italic name too wide: use the width of an ordinary space
+_set=mpl.text.Text.set_text; _IT=re.compile(r'(\\(?:mathit|it)\{)([^{}$]*)(?=\})')
+_DASH=lambda s:s.replace('–','-') if isinstance(s,str) else s   # plain hyphens throughout the paper
+mpl.text.Text.set_text=lambda self,s: _set(self,_DASH(_IT.sub(lambda m:m[1]+m[2].replace('~',r'\ ').replace(r'.\ ',r'.\hspace{0.09}').replace(r'\ ',r'\hspace{0.27}'),s)) if isinstance(s,str) and '$' in s else _DASH(s))
+def align_letters(fig,tx=11,ty=9):
+    """panel letters that nearly share a column or a row are moved onto one line (tolerance in points)"""
+    fig.canvas.draw(); L=[t for a in [fig]+fig.axes for t in a.texts if len(t.get_text())==1 and t.get_text().islower() and t.get_fontweight()=='bold' and t.get_fontsize()>=8]
+    if len(L)<2: return
+    k=72/fig.dpi; B=[t.get_window_extent() for t in L]; X=np.array([b.x0*k for b in B]); Y=np.array([b.y0*k for b in B])
+    def snap(v,tol,pick):
+        o=np.argsort(v); g=[[o[0]]]; [g[-1].append(i) if v[i]-v[g[-1][0]]<=tol else g.append([i]) for i in o[1:]]; r=v.copy()
+        for q in g: r[q]=pick(v[q])
+        return r
+    for t,b,dx,dy in zip(L,B,snap(X,tx,min)-X,snap(Y,ty,max)-Y):
+        x,y=fig.transFigure.inverted().transform((b.x0+dx/k,b.y0+dy/k)); fig.text(x,y,t.get_text(),fontsize=8,fontweight='bold',ha='left',va='bottom'); t.set_visible(False)
 def finish(fig,name,dpi=600):
-    os.makedirs(OUTDIR,exist_ok=True); fig.savefig(f'{OUTDIR}/{name}.png',dpi=dpi); fig.savefig(f'{OUTDIR}/{name}.pdf'); plt.close('all')
+    align_letters(fig); os.makedirs(OUTDIR,exist_ok=True)
+    fig.savefig(f'{OUTDIR}/{name}.png',dpi=dpi); fig.savefig(f'{OUTDIR}/{name}.pdf'); plt.close('all')

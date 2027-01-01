@@ -1,12 +1,14 @@
 """Which gene families, repair genes and pathways go with the number and the length of STRs, over all 24,891 annotated species at once.
 
-python 37_gene_screen_all_species.py <7_Intermediate_files/gene_screen> <output folder>
+python 37_gene_screen_all_species.py <7_Intermediate_files/gene_screen> <output folder> [--resume] [--strict]
 
 Reads   species.csv.gz (one genome per species: size, GC content, type of assembly, taxonomy, repeat counts and outcomes),
         presence.npz (species x gene families, 0/1), families.csv.gz (family names and classes), sets.csv.gz (pathway membership),
         repair_genes.csv (genes and the family names that define them); bac.tree.gz and ar.tree.gz (GTDB release 232).
 Writes  families_<outcome>.csv.gz, pathways_<outcome>.csv, repair_genes_<outcome>.csv
-Needs about 10 GB of memory and 17 minutes on two processors."""
+--resume keeps the measures that an earlier, interrupted run finished; without it everything is computed again.
+--strict draws the random sets only from the 301 families closest in prevalence (see pathways in src/genescreen.py).
+Needs about 12 GB of memory and half an hour on four processors."""
 import os,sys,gc,time,numpy as np,pandas as pd,scipy.linalg as sla
 from scipy import stats,sparse
 HERE=os.path.dirname(os.path.abspath(__file__)); IN,OUTD=sys.argv[1:3]; os.makedirs(OUTD,exist_ok=True); import gzip,shutil,subprocess; CODE=os.path.join(HERE,'..')
@@ -36,7 +38,7 @@ def mixed(d,X,ys,lam,cov,minn=100):
 
 def families(M,y,sd,use,npres):
     """effect of the presence of each family; two z values: from the model, divided by the square root of its median inflation, and robust to clades"""
-    r=M.families(y); infl=max(np.median(r['zm']**2)/.4549,1); r['z']=r['zm']/np.sqrt(infl); r['zr']=r['b']*sd/(np.sqrt((r['A'].astype(float)**2).sum(0)*M.ng/(M.ng-1))/r['xx']); p=2*stats.norm.sf(abs(r['z'])); q=GS.bh(p); pr=2*stats.t.sf(abs(r['zr']),M.ng-1)
+    r=M.families(y); infl=max(np.median(r['zm']**2)/.4549,1); r['z']=r['zm']/np.sqrt(infl); p=2*stats.norm.sf(abs(r['z'])); q=GS.bh(p); pr=2*stats.t.sf(abs(r['zr']),M.ng-1)
     t=pd.DataFrame(dict(family=FAM.family.values[use],gene_class=FAM.gene_class.values[use],species_with=npres,fold=2**r['b'],log2_effect=r['b'],se_model=r['b']/r['z'],se_clade=r['b']/r['zr'],z_model=r['z'],z_clade=r['zr'],p=p,q=q,p_clade=pr)); t['passes']=(t.q<.05)&(t.p_clade<.01); return r,t,infl
 
 def solve(M,Y,h):
@@ -57,13 +59,14 @@ def genes(M,T,X,use,y,h,s2,lam):
 
 def sets(M,r,use,npres):
     pos=pd.Series(np.arange(len(use)),FAM.family.values[use]); s=SETS.assign(j=pos.reindex(SETS.family).values).dropna(); k=s.groupby(['source','name'],sort=False).ngroup().values; key=s.drop_duplicates(['source','name'])[['source','name']].values
-    mem=sparse.csr_matrix((np.ones(len(s)),(k,s.j.astype(int))),shape=(len(key),len(use))); x=GS.pathways(M,r,mem,npres,nrand=2000); t=pd.DataFrame(dict(source=[key[i][0] for i in x['index']],name=[key[i][1] for i in x['index']],families=x['k'],log2_effect_per_family=x['b'],se=x['se'],z=x['z'],z_calibrated=x['zc'],p=x['p'],p_random_sets=x['p_emp']))
-    t['q']=t.groupby('source').p.transform(GS.bh); say('random sets beyond 1.96:',round(x['null_tail'],3)); return t.sort_values('p')
+    mem=sparse.csr_matrix((np.ones(len(s)),(k,s.j.astype(int))),shape=(len(key),len(use))); x=GS.pathways(M,r,mem,npres,strict='--strict' in sys.argv); t=pd.DataFrame(dict(source=[key[i][0] for i in x['index']],name=[key[i][1] for i in x['index']],families=x['k'],log2_effect_per_family=x['b'],se=x['se'],z=x['z'],z_random_mean=x['mean'],z_random_sd=x['sd'],z_calibrated=(x['z']-x['mean'])/x['sd'],random_sets=x['n'],p=x['p']))
+    t['q']=t.groupby('source').p.transform(GS.bh); t['q_all_groups']=GS.bh(t.p); return t.sort_values('p')
 
 if __name__=='__main__':
     cov=lambda d:np.column_stack([zz(np.log2(d.bp.values)),zz(d.gcf.values),zz(d.gcf.values)**2,zz(np.log2(d.n_families.values)),d.draft.values.astype(float)])
     lam=.95; T,use,npres,sd,M=mixed(D,X,None,lam,cov(D))
     for o in ('arrays','gc_tracts','at_tracts','units_2_4bp','all_STRs'):
+        if '--resume' in sys.argv and os.path.exists(f'{OUTD}/repair_genes_{o}.csv'): continue
         y=T.pic(D['y_'+o].values.astype(float),lam)[0][:,0]; r,t,infl=families(M,y,sd,use,npres); t.sort_values('p').to_csv(f'{OUTD}/families_{o}.csv.gz',index=False); sets(M,r,use,npres).to_csv(f'{OUTD}/pathways_{o}.csv',index=False); genes(M,T,X,use,y,r['h'],r['s2'],lam).to_csv(f'{OUTD}/repair_genes_{o}.csv',index=False); say(o,'share of variance from gene content',r['h'],'inflation',round(infl,2),'families that pass',int(t.passes.sum()))
     del M; gc.collect(); ok=np.isfinite(D.y_long_arrays.values); d=D[ok].reset_index(drop=True); c=np.column_stack([cov(d),zz(np.log2(d.arrays.values))]); T,use,npres,sd,M=mixed(d,X.tocsr()[ok].tocsc(),None,.9,c)
     y=T.pic(d.y_long_arrays.values.astype(float),.9)[0][:,0]; r,t,infl=families(M,y,sd,use,npres); t.sort_values('p').to_csv(f'{OUTD}/families_long_arrays.csv.gz',index=False); sets(M,r,use,npres).to_csv(f'{OUTD}/pathways_long_arrays.csv',index=False); say('long arrays: inflation',round(infl,2),'families that pass',int(t.passes.sum()))

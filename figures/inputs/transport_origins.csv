@@ -1,0 +1,682 @@
+gene,source,origin,genomes,cause,position_bp,length_bp,at_the_repeat
+mexA,chronic lung infection,1,1,frameshift,805,1152,False
+mexA,chronic lung infection,2,1,frameshift,804,1152,False
+mexA,chronic lung infection,3,1,stop,546,1152,False
+mexA,chronic lung infection,4,3,stop,426,1152,False
+mexA,chronic lung infection,5,1,stop,267,1152,False
+mexA,chronic lung infection,6,2,frameshift,302,1152,False
+mexA,chronic lung infection,7,1,stop,204,1152,False
+mexA,chronic lung infection,8,2,frameshift,200,1152,False
+mexA,chronic lung infection,9,1,frameshift,51,1152,False
+mexA,chronic lung infection,10,1,frameshift,318,1152,False
+mexA,chronic lung infection,11,1,frameshift,18,1152,False
+mexA,chronic lung infection,12,2,stop,318,1152,False
+mexA,chronic lung infection,13,2,frameshift,389,1152,False
+mexA,chronic lung infection,14,1,frameshift,1011,1152,False
+mexA,chronic lung infection,15,2,stop,420,1152,False
+mexA,chronic lung infection,16,1,frameshift,332,1152,False
+mexA,chronic lung infection,17,1,frameshift,319,1152,False
+mexA,chronic lung infection,18,2,stop,711,1152,False
+mexA,chronic lung infection,19,2,frameshift,638,1152,False
+mexA,chronic lung infection,20,1,frameshift,528,1152,False
+mexA,chronic lung infection,21,1,frameshift,331,1152,False
+mexA,chronic lung infection,22,1,stop,546,1152,False
+mexA,chronic lung infection,23,9,frameshift,499,1152,False
+mexA,chronic lung infection,24,2,stop,573,1152,False
+mexA,chronic lung infection,25,1,stop,204,1152,False
+mexA,chronic lung infection,26,1,frameshift,612,1152,False
+mexA,chronic lung infection,27,1,frameshift,680,1152,False
+mexA,chronic lung infection,28,2,frameshift,911,1152,False
+mexA,chronic lung infection,29,3,frameshift,613,1152,False
+mexA,chronic lung infection,30,1,frameshift,650,1152,False
+mexA,chronic lung infection,31,1,stop,318,1152,False
+mexA,chronic lung infection,32,1,frameshift,18,1152,False
+mexA,chronic lung infection,33,1,frameshift,18,1152,False
+mexA,chronic lung infection,34,1,frameshift,167,1152,False
+mexA,chronic lung infection,35,1,stop,396,1152,False
+mexA,chronic lung infection,36,4,frameshift,1064,1152,False
+mexA,chronic lung infection,37,2,stop,546,1152,False
+mexA,chronic lung infection,38,1,stop,546,1152,False
+mexA,chronic lung infection,39,1,frameshift,84,1152,False
+mexA,chronic lung infection,40,3,stop,573,1152,False
+mexA,chronic lung infection,41,2,frameshift,690,1152,False
+mexA,chronic lung infection,42,2,frameshift,315,1152,False
+mexA,chronic lung infection,43,1,frameshift,301,1152,False
+mexA,chronic lung infection,44,1,interrupted,662,1152,False
+mexA,chronic lung infection,45,1,stop,840,1152,False
+mexA,chronic lung infection,46,3,stop,657,1152,False
+mexA,chronic lung infection,47,1,stop,840,1152,False
+mexA,chronic lung infection,48,1,frameshift,18,1152,False
+mexA,chronic lung infection,49,1,stop,468,1152,False
+mexA,chronic lung infection,50,1,frameshift,901,1152,False
+mexA,chronic lung infection,51,1,frameshift,848,1152,False
+mexA,chronic lung infection,52,1,frameshift,44,1152,False
+mexA,chronic lung infection,53,3,stop,357,1152,False
+mexA,chronic lung infection,54,1,frameshift,198,1152,False
+mexA,chronic lung infection,55,1,stop,333,1152,False
+mexA,chronic lung infection,56,1,stop,339,1152,False
+mexA,chronic lung infection,57,1,stop,309,1152,False
+mexA,chronic lung infection,58,1,stop,309,1152,False
+mexA,chronic lung infection,59,1,stop,309,1152,False
+mexA,chronic lung infection,60,4,stop,267,1152,False
+mexA,chronic lung infection,61,2,stop,267,1152,False
+mexA,chronic lung infection,62,5,frameshift,110,1152,False
+mexA,chronic lung infection,63,2,frameshift,967,1152,False
+mexA,chronic lung infection,64,3,stop,657,1152,False
+mexA,chronic lung infection,65,1,stop,546,1152,False
+mexA,chronic lung infection,66,1,stop,912,1152,False
+mexA,chronic lung infection,67,1,frameshift,812,1152,False
+mexA,chronic lung infection,68,5,frameshift,528,1152,False
+mexA,chronic lung infection,69,2,stop,546,1152,False
+mexA,chronic lung infection,70,2,frameshift,792,1152,False
+mexA,chronic lung infection,71,1,frameshift,757,1152,False
+mexA,chronic lung infection,72,1,stop,993,1152,False
+mexA,chronic lung infection,73,1,stop,447,1152,False
+mexA,chronic lung infection,74,1,stop,744,1152,False
+mexA,chronic lung infection,75,2,frameshift,905,1152,False
+mexA,chronic lung infection,76,1,frameshift,529,1152,False
+mexA,chronic lung infection,77,1,frameshift,622,1152,False
+mexA,chronic lung infection,78,1,stop,447,1152,False
+mexA,chronic lung infection,79,1,frameshift,665,1152,False
+mexA,chronic lung infection,80,1,frameshift,583,1152,False
+mexA,chronic lung infection,81,1,frameshift,18,1152,False
+mexA,chronic lung infection,82,1,frameshift,94,1152,False
+mexA,chronic lung infection,83,1,frameshift,721,1152,False
+mexA,chronic lung infection,84,2,frameshift,261,1152,False
+mexA,chronic lung infection,85,1,frameshift,564,1152,False
+mexA,chronic lung infection,86,2,frameshift,355,1152,False
+mexA,chronic lung infection,87,1,stop,339,1152,False
+mexA,chronic lung infection,88,1,stop,204,1152,False
+mexA,other,1,1,frameshift,969,1152,False
+mexB,chronic lung infection,1,3,frameshift,2732,3141,False
+mexB,chronic lung infection,2,2,frameshift,1489,3141,False
+mexB,chronic lung infection,3,1,frameshift,1306,3141,False
+mexB,chronic lung infection,4,2,stop,1542,3141,False
+mexB,chronic lung infection,5,1,frameshift,595,3141,True
+mexB,chronic lung infection,6,1,frameshift,343,3141,False
+mexB,chronic lung infection,7,2,frameshift,56,3141,False
+mexB,chronic lung infection,8,3,stop,99,3141,False
+mexB,chronic lung infection,9,2,frameshift,2133,3141,False
+mexB,chronic lung infection,10,1,frameshift,1520,3141,False
+mexB,chronic lung infection,11,1,frameshift,2929,3141,False
+mexB,chronic lung infection,12,3,stop,1899,3141,False
+mexB,chronic lung infection,13,2,frameshift,2767,3141,False
+mexB,chronic lung infection,14,1,frameshift,2702,3141,False
+mexB,chronic lung infection,15,1,stop,1518,3141,False
+mexB,chronic lung infection,16,1,frameshift,1347,3141,False
+mexB,chronic lung infection,17,1,frameshift,2327,3141,False
+mexB,chronic lung infection,18,2,stop,2316,3141,False
+mexB,chronic lung infection,19,1,frameshift,2053,3141,False
+mexB,chronic lung infection,20,2,stop,2316,3141,False
+mexB,chronic lung infection,21,1,frameshift,2133,3141,False
+mexB,chronic lung infection,22,1,stop,954,3141,False
+mexB,chronic lung infection,23,1,frameshift,595,3141,False
+mexB,chronic lung infection,24,3,stop,2451,3141,False
+mexB,chronic lung infection,25,2,frameshift,2729,3141,False
+mexB,chronic lung infection,26,1,stop,2361,3141,False
+mexB,chronic lung infection,27,1,frameshift,2855,3141,False
+mexB,chronic lung infection,28,1,frameshift,1544,3141,False
+mexB,chronic lung infection,29,1,frameshift,3065,3141,False
+mexB,chronic lung infection,30,1,frameshift,3065,3141,False
+mexB,chronic lung infection,31,1,frameshift,352,3141,False
+mexB,chronic lung infection,32,2,frameshift,595,3141,False
+mexB,chronic lung infection,33,2,frameshift,1268,3141,False
+mexB,chronic lung infection,34,2,frameshift,817,3141,False
+mexB,chronic lung infection,35,1,frameshift,1433,3141,False
+mexB,chronic lung infection,36,2,stop,186,3141,False
+mexB,chronic lung infection,37,2,frameshift,2662,3141,False
+mexB,chronic lung infection,38,2,stop,186,3141,False
+mexB,chronic lung infection,39,1,frameshift,2662,3141,False
+mexB,chronic lung infection,40,1,frameshift,2662,3141,False
+mexB,chronic lung infection,41,1,frameshift,2662,3141,False
+mexB,chronic lung infection,42,1,frameshift,817,3141,False
+mexB,chronic lung infection,43,1,frameshift,817,3141,False
+mexB,chronic lung infection,44,1,interrupted,107,3141,False
+mexB,chronic lung infection,45,2,frameshift,599,3141,False
+mexB,chronic lung infection,46,1,frameshift,1589,3141,False
+mexB,chronic lung infection,47,1,frameshift,2997,3141,False
+mexB,chronic lung infection,48,1,frameshift,1946,3141,False
+mexB,chronic lung infection,49,1,frameshift,1741,3141,False
+mexB,chronic lung infection,50,1,frameshift,2785,3141,False
+mexB,chronic lung infection,51,1,frameshift,2492,3141,False
+mexB,chronic lung infection,52,1,frameshift,1952,3141,False
+mexB,chronic lung infection,53,1,frameshift,595,3141,True
+mexB,chronic lung infection,54,1,frameshift,1470,3141,False
+mexB,chronic lung infection,55,1,frameshift,599,3141,True
+mexB,chronic lung infection,56,1,frameshift,2615,3141,False
+mexB,chronic lung infection,57,1,stop,627,3141,False
+mexB,chronic lung infection,58,3,frameshift,1735,3141,False
+mexB,chronic lung infection,59,1,frameshift,1834,3141,False
+mexB,chronic lung infection,60,1,stop,2316,3141,False
+mexB,chronic lung infection,61,2,frameshift,2133,3141,False
+mexB,chronic lung infection,62,4,frameshift,2171,3141,False
+mexB,chronic lung infection,63,1,frameshift,14,3141,False
+mexB,chronic lung infection,64,2,frameshift,267,3141,False
+mexB,chronic lung infection,65,2,frameshift,41,3141,False
+mexB,chronic lung infection,66,3,frameshift,1224,3141,False
+mexB,chronic lung infection,67,1,stop,2172,3141,False
+mexB,chronic lung infection,68,1,stop,1263,3141,False
+mexB,chronic lung infection,69,1,interrupted,2729,3141,False
+mexB,chronic lung infection,70,1,frameshift,987,3141,False
+mexB,chronic lung infection,71,2,stop,2316,3141,False
+mexB,chronic lung infection,72,1,stop,1788,3141,False
+mexB,chronic lung infection,73,1,frameshift,1952,3141,False
+mexB,chronic lung infection,74,1,stop,2364,3141,False
+mexB,chronic lung infection,75,1,frameshift,595,3141,True
+mexB,chronic lung infection,76,1,stop,2568,3141,False
+mexB,chronic lung infection,77,1,frameshift,599,3141,True
+mexB,chronic lung infection,78,1,frameshift,1988,3141,False
+mexB,chronic lung infection,79,2,frameshift,599,3141,True
+mexB,chronic lung infection,80,1,frameshift,1299,3141,False
+mexB,chronic lung infection,81,2,frameshift,599,3141,True
+mexB,chronic lung infection,82,5,stop,2052,3141,False
+mexB,chronic lung infection,83,1,frameshift,2077,3141,False
+mexB,chronic lung infection,84,1,frameshift,2462,3141,False
+mexB,chronic lung infection,85,1,frameshift,458,3141,False
+mexB,chronic lung infection,86,1,frameshift,2029,3141,False
+mexB,chronic lung infection,87,1,frameshift,1011,3141,False
+mexB,chronic lung infection,88,1,frameshift,159,3141,False
+mexB,chronic lung infection,89,1,interrupted,117,3141,False
+mexB,chronic lung infection,90,1,frameshift,3024,3141,False
+mexB,chronic lung infection,91,1,frameshift,198,3141,False
+mexB,chronic lung infection,92,1,frameshift,817,3141,False
+mexB,chronic lung infection,93,1,frameshift,599,3141,True
+mexB,chronic lung infection,94,1,frameshift,2466,3141,False
+mexB,chronic lung infection,95,1,frameshift,1762,3141,False
+mexB,chronic lung infection,96,1,stop,2571,3141,False
+mexB,chronic lung infection,97,5,frameshift,108,3141,False
+mexB,chronic lung infection,98,3,frameshift,107,3141,False
+mexB,chronic lung infection,99,2,frameshift,2687,3141,False
+mexB,chronic lung infection,100,1,frameshift,2746,3141,False
+mexB,chronic lung infection,101,1,frameshift,595,3141,True
+mexB,chronic lung infection,102,1,frameshift,657,3141,False
+mexB,chronic lung infection,103,2,frameshift,595,3141,True
+mexB,chronic lung infection,104,1,frameshift,595,3141,True
+mexB,chronic lung infection,105,1,frameshift,595,3141,True
+mexB,chronic lung infection,106,1,interrupted,1510,3141,False
+mexB,chronic lung infection,107,3,stop,540,3141,False
+mexB,chronic lung infection,108,2,frameshift,1555,3141,False
+mexB,chronic lung infection,109,1,stop,684,3141,False
+mexB,chronic lung infection,110,3,frameshift,153,3141,False
+mexB,chronic lung infection,111,1,frameshift,1952,3141,False
+mexB,chronic lung infection,112,5,stop,2316,3141,False
+mexB,chronic lung infection,113,1,frameshift,149,3141,False
+mexB,chronic lung infection,114,1,frameshift,1144,3141,False
+mexB,chronic lung infection,115,1,stop,2439,3141,False
+mexB,chronic lung infection,116,3,frameshift,2224,3141,False
+mexB,chronic lung infection,117,4,frameshift,2224,3141,False
+mexB,chronic lung infection,118,6,stop,2052,3141,False
+mexB,chronic lung infection,119,2,frameshift,918,3141,False
+mexB,chronic lung infection,120,2,frameshift,2646,3141,False
+mexB,chronic lung infection,121,1,frameshift,119,3141,False
+mexB,chronic lung infection,122,1,frameshift,1164,3141,False
+mexB,chronic lung infection,123,1,stop,1314,3141,False
+mexB,chronic lung infection,124,1,frameshift,2130,3141,False
+mexB,chronic lung infection,125,1,frameshift,2556,3141,False
+mexB,chronic lung infection,126,3,stop,2016,3141,False
+mexB,chronic lung infection,127,1,stop,2016,3141,False
+mexB,chronic lung infection,128,1,frameshift,854,3141,False
+mexB,chronic lung infection,129,1,frameshift,817,3141,False
+mexB,chronic lung infection,130,1,frameshift,1468,3141,False
+mexB,chronic lung infection,131,1,stop,732,3141,False
+mexB,chronic lung infection,132,1,stop,1005,3141,False
+mexB,chronic lung infection,133,1,frameshift,2215,3141,False
+mexB,chronic lung infection,134,1,stop,156,3141,False
+mexB,chronic lung infection,135,1,frameshift,2783,3141,False
+mexB,chronic lung infection,136,1,frameshift,2632,3141,False
+mexB,chronic lung infection,137,1,frameshift,3021,3141,False
+mexB,chronic lung infection,138,1,stop,366,3141,False
+mexB,chronic lung infection,139,1,frameshift,599,3141,True
+mexB,chronic lung infection,140,1,frameshift,595,3141,True
+mexB,chronic lung infection,141,1,frameshift,595,3141,True
+mexB,chronic lung infection,142,1,frameshift,57,3141,False
+mexB,chronic lung infection,143,1,stop,921,3141,False
+mexB,chronic lung infection,144,1,frameshift,2558,3141,False
+mexB,chronic lung infection,145,1,frameshift,653,3141,False
+mexB,chronic lung infection,146,1,frameshift,1539,3141,False
+mexB,chronic lung infection,147,1,frameshift,2133,3141,False
+mexB,chronic lung infection,148,1,frameshift,341,3141,False
+mexB,chronic lung infection,149,1,stop,315,3141,False
+mexB,chronic lung infection,150,2,stop,2058,3141,False
+mexB,chronic lung infection,151,2,frameshift,1878,3141,False
+mexB,chronic lung infection,152,1,stop,525,3141,False
+mexB,chronic lung infection,153,1,stop,2571,3141,False
+mexB,chronic lung infection,154,1,stop,1869,3141,False
+mexB,other,1,1,frameshift,3019,3141,False
+mexB,other,2,1,frameshift,599,3141,True
+mexB,other,3,1,stop,1899,3141,False
+mexB,other,4,1,frameshift,1633,3141,False
+mexB,other,5,1,interrupted,786,3141,False
+mexB,other,6,1,stop,6,3141,False
+mexB,other,7,1,stop,774,3141,False
+mexB,other,8,1,frameshift,2215,3141,False
+mexB,other,9,1,stop,525,3141,False
+mexB,other,10,2,stop,2529,3141,False
+mexB,other,11,1,stop,2529,3141,False
+mexB,other,12,1,stop,333,3141,False
+mexB,other,13,1,frameshift,2876,3141,False
+mexB,other,14,1,frameshift,328,3141,False
+oprM,chronic lung infection,1,1,frameshift,923,1458,False
+oprM,chronic lung infection,2,1,frameshift,146,1458,False
+oprM,chronic lung infection,3,1,frameshift,151,1458,False
+oprM,chronic lung infection,4,2,frameshift,1187,1458,False
+oprM,chronic lung infection,5,1,stop,276,1458,False
+oprM,chronic lung infection,6,1,frameshift,697,1458,False
+oprM,chronic lung infection,7,1,stop,1242,1458,False
+oprM,chronic lung infection,8,1,frameshift,1207,1458,False
+oprM,chronic lung infection,9,1,stop,735,1458,False
+oprM,chronic lung infection,10,1,stop,477,1458,False
+oprM,chronic lung infection,11,1,frameshift,504,1458,False
+oprM,chronic lung infection,12,2,interrupted,351,1458,False
+oprM,chronic lung infection,13,1,stop,564,1458,False
+oprM,chronic lung infection,14,1,frameshift,108,1458,False
+oprM,chronic lung infection,15,2,frameshift,1268,1458,False
+oprM,chronic lung infection,16,1,stop,108,1458,False
+oprM,chronic lung infection,17,1,stop,1020,1458,False
+oprM,chronic lung infection,18,1,frameshift,75,1458,False
+oprM,chronic lung infection,19,1,frameshift,455,1458,False
+oprM,chronic lung infection,20,1,stop,477,1458,False
+oprM,chronic lung infection,21,1,stop,198,1458,False
+oprM,chronic lung infection,22,1,stop,1200,1458,False
+oprM,chronic lung infection,23,1,frameshift,495,1458,False
+oprM,chronic lung infection,24,1,frameshift,697,1458,False
+oprM,chronic lung infection,25,2,stop,492,1458,False
+oprM,chronic lung infection,26,1,frameshift,876,1458,False
+oprM,chronic lung infection,27,1,frameshift,504,1458,False
+oprM,chronic lung infection,28,2,stop,69,1458,False
+oprM,other,1,1,frameshift,958,1458,False
+oprM,other,2,1,frameshift,923,1458,False
+oprM,other,3,1,interrupted,137,1458,False
+mexR,chronic lung infection,1,2,frameshift,367,444,False
+mexR,chronic lung infection,2,1,frameshift,400,444,False
+mexR,chronic lung infection,3,1,frameshift,57,444,False
+mexR,chronic lung infection,4,3,frameshift,35,444,False
+mexR,chronic lung infection,5,1,interrupted,393,444,False
+mexR,chronic lung infection,6,1,frameshift,69,444,False
+mexR,chronic lung infection,7,1,frameshift,69,444,False
+mexR,chronic lung infection,8,1,frameshift,65,444,False
+mexR,chronic lung infection,9,1,frameshift,51,444,False
+mexR,chronic lung infection,10,1,frameshift,145,444,False
+mexR,chronic lung infection,11,2,frameshift,180,444,False
+mexR,chronic lung infection,12,1,stop,381,444,False
+mexR,chronic lung infection,13,1,frameshift,111,444,False
+mexR,chronic lung infection,14,1,frameshift,365,444,False
+mexR,chronic lung infection,15,2,interrupted,100,444,False
+mexR,other,1,1,frameshift,103,444,False
+mexR,other,2,1,frameshift,312,444,False
+mexR,other,3,1,frameshift,236,444,False
+mexR,other,4,1,frameshift,80,444,False
+mexR,other,5,1,frameshift,113,444,False
+mexR,other,6,1,frameshift,196,444,False
+mexR,other,7,1,frameshift,370,444,False
+mexR,other,8,1,stop,93,444,False
+mexR,other,9,1,stop,144,444,False
+mexR,other,10,3,frameshift,191,444,False
+mexR,other,11,1,interrupted,367,444,False
+mexR,other,12,1,frameshift,190,444,False
+mexR,other,13,1,frameshift,344,444,False
+mexR,other,14,1,interrupted,109,444,False
+mexR,other,15,1,frameshift,80,444,False
+mexR,other,16,1,frameshift,367,444,False
+mexR,other,17,1,stop,162,444,False
+mexR,other,18,1,frameshift,80,444,False
+mexR,other,19,2,frameshift,68,444,False
+mexR,other,20,1,frameshift,80,444,False
+mexR,other,21,1,frameshift,159,444,False
+mexR,other,22,1,frameshift,80,444,False
+mexR,other,23,1,frameshift,311,444,False
+mexR,other,24,1,frameshift,69,444,False
+mexR,other,25,1,frameshift,23,444,False
+mexR,other,26,1,frameshift,80,444,False
+mexR,other,27,1,stop,162,444,False
+mexR,other,28,1,frameshift,361,444,False
+mexR,other,29,1,stop,162,444,False
+mexR,other,30,3,frameshift,80,444,False
+mexR,other,31,3,stop,162,444,False
+mexR,other,32,1,frameshift,331,444,False
+mexR,other,33,1,frameshift,52,444,False
+mexR,other,34,1,frameshift,158,444,False
+mexR,other,35,1,frameshift,33,444,False
+mexR,other,36,1,frameshift,32,444,False
+mexR,other,37,1,interrupted,309,444,False
+mexR,other,38,1,frameshift,292,444,False
+nalC,chronic lung infection,1,1,interrupted,564,642,False
+nalC,chronic lung infection,2,1,frameshift,36,642,False
+nalC,chronic lung infection,3,1,stop,390,642,False
+nalC,chronic lung infection,4,1,interrupted,40,642,False
+nalC,chronic lung infection,5,1,interrupted,240,642,False
+nalC,chronic lung infection,6,1,frameshift,415,642,False
+nalC,chronic lung infection,7,1,frameshift,392,642,False
+nalC,chronic lung infection,8,1,frameshift,233,642,False
+nalC,chronic lung infection,9,1,frameshift,591,642,False
+nalC,chronic lung infection,10,5,frameshift,302,642,False
+nalC,chronic lung infection,11,1,frameshift,14,642,False
+nalC,chronic lung infection,12,1,frameshift,392,642,False
+nalC,chronic lung infection,13,1,frameshift,28,642,False
+nalC,chronic lung infection,14,1,frameshift,622,642,False
+nalC,chronic lung infection,15,1,frameshift,397,642,False
+nalC,chronic lung infection,16,1,interrupted,67,642,False
+nalC,chronic lung infection,17,1,frameshift,73,642,False
+nalC,chronic lung infection,18,1,interrupted,40,642,False
+nalC,chronic lung infection,19,1,frameshift,440,642,False
+nalC,chronic lung infection,20,1,stop,321,642,False
+nalC,chronic lung infection,21,1,frameshift,14,642,False
+nalC,other,1,1,frameshift,372,642,False
+nalC,other,2,1,frameshift,35,642,False
+nalC,other,3,1,frameshift,177,642,False
+nalC,other,4,1,frameshift,228,642,False
+nalC,other,5,1,interrupted,477,642,False
+nalC,other,6,1,frameshift,448,642,False
+nalC,other,7,1,interrupted,168,642,False
+nalC,other,8,1,frameshift,351,642,False
+nalC,other,9,1,frameshift,448,642,False
+nalC,other,10,1,interrupted,76,642,False
+nalC,other,11,1,frameshift,446,642,False
+nalC,other,12,1,interrupted,40,642,False
+nalC,other,13,1,interrupted,40,642,False
+nalC,other,14,1,frameshift,35,642,False
+nalC,other,15,1,frameshift,448,642,False
+nalC,other,16,1,frameshift,507,642,False
+nalC,other,17,1,interrupted,365,642,False
+nalC,other,18,1,stop,390,642,False
+nalC,other,19,1,frameshift,198,642,False
+nalC,other,20,1,interrupted,490,642,False
+nalC,other,21,1,frameshift,46,642,False
+nalC,other,22,1,interrupted,40,642,False
+nalD,chronic lung infection,1,2,stop,528,639,False
+nalD,chronic lung infection,2,2,frameshift,544,639,False
+nalD,chronic lung infection,3,1,frameshift,25,639,False
+nalD,chronic lung infection,4,2,frameshift,451,639,False
+nalD,chronic lung infection,5,1,frameshift,449,639,False
+nalD,chronic lung infection,6,1,frameshift,120,639,False
+nalD,chronic lung infection,7,1,interrupted,381,639,False
+nalD,chronic lung infection,8,1,frameshift,397,639,False
+nalD,chronic lung infection,9,2,frameshift,397,639,False
+nalD,chronic lung infection,10,1,frameshift,478,639,False
+nalD,chronic lung infection,11,3,frameshift,459,639,False
+nalD,chronic lung infection,12,1,frameshift,460,639,False
+nalD,chronic lung infection,13,1,frameshift,393,639,False
+nalD,chronic lung infection,14,3,stop,264,639,False
+nalD,chronic lung infection,15,1,frameshift,73,639,False
+nalD,chronic lung infection,16,1,frameshift,25,639,False
+nalD,chronic lung infection,17,1,frameshift,450,639,False
+nalD,chronic lung infection,18,1,frameshift,159,639,False
+nalD,chronic lung infection,19,1,frameshift,476,639,False
+nalD,other,1,3,frameshift,450,639,False
+nalD,other,2,14,frameshift,241,639,False
+nalD,other,3,1,frameshift,450,639,False
+nalD,other,4,1,interrupted,217,639,False
+nalD,other,5,1,stop,189,639,False
+nalD,other,6,3,frameshift,476,639,False
+nalD,other,7,1,frameshift,397,639,False
+nalD,other,8,3,stop,189,639,False
+nalD,other,9,2,frameshift,231,639,False
+nalD,other,10,1,frameshift,61,639,False
+nalD,other,11,1,frameshift,231,639,False
+nalD,other,12,1,frameshift,382,639,False
+nalD,other,13,2,frameshift,241,639,False
+nalD,other,14,7,frameshift,241,639,False
+nalD,other,15,1,frameshift,358,639,False
+nalD,other,16,1,frameshift,397,639,False
+nalD,other,17,1,frameshift,47,639,False
+nalD,other,18,1,frameshift,241,639,False
+nalD,other,19,1,frameshift,139,639,False
+nalD,other,20,1,frameshift,397,639,False
+nalD,other,21,1,frameshift,397,639,False
+nalD,other,22,1,frameshift,396,639,False
+nalD,other,23,1,frameshift,396,639,False
+nalD,other,24,1,frameshift,397,639,False
+nalD,other,25,1,frameshift,397,639,False
+nalD,other,26,1,frameshift,229,639,False
+nalD,other,27,1,frameshift,241,639,False
+nalD,other,28,6,frameshift,476,639,False
+nalD,other,29,1,stop,189,639,False
+nalD,other,30,1,frameshift,393,639,False
+nalD,other,31,1,frameshift,542,639,False
+nalD,other,32,1,frameshift,450,639,False
+nalD,other,33,1,frameshift,450,639,False
+nalD,other,34,2,frameshift,396,639,False
+nalD,other,35,1,frameshift,397,639,False
+nalD,other,36,1,frameshift,396,639,False
+nalD,other,37,1,frameshift,115,639,False
+nalD,other,38,1,frameshift,130,639,False
+nalD,other,39,1,frameshift,310,639,False
+nalD,other,40,4,frameshift,396,639,False
+nalD,other,41,1,frameshift,229,639,False
+nalD,other,42,1,frameshift,397,639,False
+nalD,other,43,1,frameshift,617,639,False
+nalD,other,44,1,frameshift,241,639,False
+nalD,other,45,1,frameshift,115,639,False
+nalD,other,46,2,frameshift,159,639,False
+nalD,other,47,1,frameshift,240,639,False
+nalD,other,48,1,frameshift,260,639,False
+nalD,other,49,1,frameshift,396,639,False
+nalD,other,50,1,frameshift,257,639,False
+nalD,other,51,1,frameshift,284,639,False
+nalD,other,52,1,frameshift,472,639,False
+nalD,other,53,1,frameshift,328,639,False
+nalD,other,54,1,frameshift,396,639,False
+nalD,other,55,1,frameshift,396,639,False
+nalD,other,56,1,frameshift,117,639,False
+nalD,other,57,1,interrupted,489,639,False
+nalD,other,58,2,frameshift,260,639,False
+nalD,other,59,1,frameshift,474,639,False
+nalD,other,60,1,frameshift,44,639,False
+nalD,other,61,1,frameshift,475,639,False
+nalD,other,62,1,interrupted,489,639,False
+nalD,other,63,1,frameshift,293,639,False
+pirA,chronic lung infection,1,2,frameshift,192,2229,False
+pirA,chronic lung infection,2,1,frameshift,1270,2229,True
+pirA,chronic lung infection,3,2,frameshift,229,2229,False
+pirA,chronic lung infection,4,1,frameshift,1808,2229,False
+pirA,chronic lung infection,5,1,frameshift,1274,2229,True
+pirA,chronic lung infection,6,1,frameshift,1270,2229,False
+pirA,chronic lung infection,7,1,frameshift,1274,2229,True
+pirA,chronic lung infection,8,1,frameshift,1270,2229,True
+pirA,chronic lung infection,9,2,frameshift,1370,2229,False
+pirA,chronic lung infection,10,1,frameshift,1270,2229,True
+pirA,chronic lung infection,11,1,frameshift,1274,2229,True
+pirA,chronic lung infection,12,1,stop,858,2229,False
+pirA,chronic lung infection,13,4,frameshift,1808,2229,False
+pirA,chronic lung infection,14,5,frameshift,1274,2229,True
+pirA,chronic lung infection,15,2,frameshift,1274,2229,True
+pirA,chronic lung infection,16,1,frameshift,1274,2229,True
+pirA,chronic lung infection,17,1,frameshift,1270,2229,True
+pirA,chronic lung infection,18,1,frameshift,1274,2229,True
+pirA,chronic lung infection,19,1,frameshift,1274,2229,True
+pirA,chronic lung infection,20,1,frameshift,1274,2229,True
+pirA,chronic lung infection,21,1,frameshift,1813,2229,False
+pirA,chronic lung infection,22,1,frameshift,1274,2229,True
+pirA,chronic lung infection,23,1,frameshift,192,2229,False
+pirA,chronic lung infection,24,2,interrupted,1562,2229,False
+pirA,chronic lung infection,25,1,frameshift,1808,2229,False
+pirA,chronic lung infection,26,1,frameshift,1274,2229,True
+pirA,chronic lung infection,27,1,interrupted,1182,2229,False
+pirA,chronic lung infection,28,1,frameshift,1379,2229,False
+pirA,chronic lung infection,29,3,frameshift,1270,2229,True
+pirA,chronic lung infection,30,2,frameshift,1270,2229,True
+pirA,chronic lung infection,31,3,frameshift,1274,2229,True
+pirA,chronic lung infection,32,1,interrupted,176,2229,False
+pirA,chronic lung infection,33,1,frameshift,1274,2229,True
+pirA,chronic lung infection,34,1,frameshift,1274,2229,True
+pirA,chronic lung infection,35,2,frameshift,1265,2229,False
+pirA,chronic lung infection,36,1,frameshift,1327,2229,False
+pirA,chronic lung infection,37,2,interrupted,1228,2229,False
+pirA,chronic lung infection,38,1,stop,1446,2229,False
+pirA,chronic lung infection,39,1,frameshift,820,2229,False
+pirA,chronic lung infection,40,1,frameshift,1274,2229,True
+pirA,chronic lung infection,41,1,frameshift,1274,2229,False
+pirA,chronic lung infection,42,1,frameshift,43,2229,False
+pirA,chronic lung infection,43,1,stop,915,2229,False
+pirA,chronic lung infection,44,1,stop,72,2229,False
+pirA,chronic lung infection,45,1,frameshift,1274,2229,True
+pirA,chronic lung infection,46,1,frameshift,1274,2229,True
+pirA,chronic lung infection,47,1,frameshift,1270,2229,True
+pirA,chronic lung infection,48,1,frameshift,1270,2229,True
+pirA,chronic lung infection,49,1,frameshift,287,2229,False
+pirA,chronic lung infection,50,1,frameshift,1813,2229,False
+pirA,chronic lung infection,51,1,frameshift,1270,2229,True
+pirA,chronic lung infection,52,1,frameshift,1270,2229,True
+pirA,chronic lung infection,53,2,frameshift,825,2229,False
+pirA,chronic lung infection,54,1,frameshift,1270,2229,True
+pirA,chronic lung infection,55,1,frameshift,1270,2229,True
+pirA,chronic lung infection,56,1,frameshift,1366,2229,False
+pirA,chronic lung infection,57,1,frameshift,1274,2229,True
+pirA,chronic lung infection,58,1,frameshift,1371,2229,False
+pirA,chronic lung infection,59,1,stop,1173,2229,False
+pirA,other,1,1,frameshift,303,2229,False
+pirA,other,2,1,frameshift,1318,2229,False
+pirA,other,3,1,frameshift,1318,2229,False
+pirA,other,4,1,interrupted,1228,2229,False
+pirA,other,5,1,frameshift,1365,2229,False
+pirA,other,6,1,stop,1080,2229,False
+pirR,chronic lung infection,1,1,frameshift,388,720,False
+pirR,chronic lung infection,2,2,frameshift,394,720,False
+pirR,chronic lung infection,3,2,frameshift,395,720,False
+pirR,chronic lung infection,4,3,frameshift,388,720,False
+pirR,chronic lung infection,5,1,frameshift,388,720,False
+pirR,chronic lung infection,6,1,frameshift,388,720,False
+pirR,chronic lung infection,7,2,frameshift,388,720,False
+pirR,chronic lung infection,8,2,frameshift,388,720,False
+pirR,chronic lung infection,9,1,frameshift,394,720,False
+pirR,chronic lung infection,10,1,frameshift,395,720,False
+pirR,chronic lung infection,11,2,frameshift,395,720,False
+pirR,chronic lung infection,12,2,frameshift,395,720,False
+pirR,chronic lung infection,13,1,frameshift,395,720,False
+pirR,chronic lung infection,14,3,frameshift,395,720,False
+pirR,chronic lung infection,15,2,frameshift,394,720,False
+pirR,chronic lung infection,16,1,frameshift,394,720,False
+pirR,chronic lung infection,17,1,frameshift,388,720,False
+pirR,chronic lung infection,18,1,frameshift,395,720,False
+pirR,chronic lung infection,19,2,frameshift,388,720,False
+pirR,chronic lung infection,20,1,frameshift,395,720,False
+pirR,chronic lung infection,21,1,frameshift,394,720,False
+pirR,chronic lung infection,22,2,frameshift,395,720,False
+pirR,chronic lung infection,23,1,frameshift,388,720,False
+pirR,chronic lung infection,24,1,frameshift,395,720,False
+pirR,chronic lung infection,25,1,frameshift,395,720,False
+pirR,chronic lung infection,26,2,frameshift,394,720,False
+pirR,chronic lung infection,27,1,frameshift,388,720,False
+pirR,chronic lung infection,28,1,frameshift,388,720,False
+pirR,chronic lung infection,29,1,frameshift,394,720,False
+pirR,chronic lung infection,30,2,frameshift,388,720,False
+pirR,chronic lung infection,31,1,frameshift,393,720,False
+pirR,chronic lung infection,32,1,frameshift,395,720,False
+pirR,chronic lung infection,33,1,frameshift,388,720,False
+pirR,chronic lung infection,34,4,frameshift,388,720,False
+pirR,chronic lung infection,35,2,frameshift,388,720,False
+pirR,chronic lung infection,36,2,frameshift,393,720,False
+pirR,chronic lung infection,37,1,frameshift,393,720,False
+pirR,chronic lung infection,38,1,frameshift,393,720,False
+pirR,chronic lung infection,39,1,frameshift,397,720,False
+pirR,chronic lung infection,40,1,frameshift,393,720,False
+pirR,chronic lung infection,41,1,frameshift,395,720,False
+pirR,chronic lung infection,42,3,frameshift,388,720,False
+pirR,chronic lung infection,43,1,frameshift,395,720,False
+pirR,chronic lung infection,44,1,frameshift,397,720,False
+pirR,chronic lung infection,45,1,frameshift,394,720,False
+pirR,chronic lung infection,46,1,frameshift,394,720,False
+pirR,chronic lung infection,47,1,frameshift,394,720,False
+pirR,chronic lung infection,48,1,frameshift,395,720,False
+pirR,chronic lung infection,49,1,frameshift,395,720,False
+pirR,chronic lung infection,50,1,frameshift,388,720,False
+pirR,chronic lung infection,51,3,frameshift,388,720,False
+pirR,chronic lung infection,52,4,frameshift,394,720,False
+pirR,chronic lung infection,53,1,frameshift,394,720,False
+pirR,chronic lung infection,54,1,frameshift,388,720,False
+pirR,chronic lung infection,55,4,frameshift,388,720,False
+pirR,chronic lung infection,56,1,frameshift,388,720,False
+pirR,chronic lung infection,57,4,frameshift,394,720,False
+pirR,chronic lung infection,58,2,frameshift,394,720,False
+pirR,chronic lung infection,59,1,frameshift,388,720,False
+pirR,chronic lung infection,60,1,frameshift,394,720,False
+pirR,chronic lung infection,61,1,frameshift,388,720,False
+pirR,chronic lung infection,62,2,frameshift,392,720,False
+pirR,chronic lung infection,63,1,frameshift,395,720,False
+pirR,chronic lung infection,64,2,frameshift,388,720,False
+pirR,chronic lung infection,65,1,frameshift,394,720,False
+pirR,chronic lung infection,66,1,frameshift,394,720,False
+pirR,chronic lung infection,67,1,frameshift,395,720,False
+pirR,chronic lung infection,68,1,frameshift,394,720,False
+pirR,chronic lung infection,69,1,frameshift,388,720,False
+pirR,chronic lung infection,70,1,frameshift,388,720,False
+pirR,chronic lung infection,71,1,frameshift,388,720,False
+pirR,chronic lung infection,72,1,frameshift,395,720,False
+pirR,chronic lung infection,73,1,frameshift,395,720,False
+pirR,chronic lung infection,74,1,frameshift,131,720,False
+pirR,chronic lung infection,75,1,frameshift,388,720,False
+pirR,chronic lung infection,76,2,frameshift,395,720,False
+pirR,chronic lung infection,77,1,frameshift,395,720,False
+pirR,chronic lung infection,78,1,frameshift,388,720,False
+pirR,chronic lung infection,79,2,frameshift,388,720,False
+pirR,chronic lung infection,80,2,frameshift,388,720,False
+pirR,chronic lung infection,81,1,frameshift,395,720,False
+pirR,chronic lung infection,82,1,frameshift,394,720,False
+pirR,chronic lung infection,83,1,frameshift,395,720,False
+pirR,chronic lung infection,84,1,frameshift,395,720,False
+pirR,chronic lung infection,85,1,frameshift,388,720,False
+pirR,chronic lung infection,86,1,frameshift,394,720,False
+pirR,chronic lung infection,87,1,frameshift,394,720,False
+pirR,chronic lung infection,88,2,frameshift,394,720,False
+pirR,chronic lung infection,89,1,frameshift,388,720,False
+pirR,chronic lung infection,90,1,frameshift,388,720,False
+pirR,chronic lung infection,91,1,frameshift,388,720,False
+pirR,chronic lung infection,92,1,frameshift,395,720,False
+pirR,chronic lung infection,93,1,frameshift,23,720,False
+pirR,chronic lung infection,94,1,frameshift,388,720,False
+pirR,chronic lung infection,95,1,frameshift,388,720,False
+pirR,chronic lung infection,96,1,frameshift,388,720,False
+pirR,chronic lung infection,97,1,frameshift,388,720,False
+pirR,chronic lung infection,98,1,frameshift,388,720,False
+pirR,chronic lung infection,99,3,frameshift,388,720,False
+pirR,chronic lung infection,100,1,frameshift,395,720,False
+pirR,chronic lung infection,101,1,frameshift,395,720,False
+pirR,chronic lung infection,102,1,frameshift,388,720,False
+pirR,chronic lung infection,103,1,frameshift,388,720,False
+pirR,chronic lung infection,104,1,frameshift,394,720,False
+pirR,chronic lung infection,105,1,frameshift,388,720,False
+pirR,chronic lung infection,106,1,frameshift,388,720,False
+pirR,chronic lung infection,107,3,frameshift,388,720,False
+pirR,chronic lung infection,108,1,frameshift,388,720,False
+pirR,chronic lung infection,109,2,frameshift,394,720,False
+pirR,chronic lung infection,110,2,frameshift,395,720,False
+pirR,chronic lung infection,111,1,frameshift,388,720,False
+pirR,chronic lung infection,112,1,frameshift,388,720,False
+pirR,chronic lung infection,113,1,frameshift,388,720,False
+pirR,chronic lung infection,114,1,frameshift,388,720,False
+pirR,chronic lung infection,115,1,frameshift,388,720,False
+pirR,chronic lung infection,116,1,frameshift,388,720,False
+pirR,chronic lung infection,117,1,frameshift,395,720,False
+pirR,chronic lung infection,118,1,frameshift,388,720,False
+pirR,chronic lung infection,119,1,frameshift,388,720,False
+pirR,chronic lung infection,120,1,frameshift,388,720,False
+pirR,chronic lung infection,121,1,frameshift,388,720,False
+pirR,chronic lung infection,122,1,frameshift,395,720,False
+pirR,chronic lung infection,123,1,frameshift,388,720,False
+pirR,chronic lung infection,124,1,frameshift,388,720,False
+pirR,chronic lung infection,125,1,frameshift,395,720,False
+pirR,chronic lung infection,126,1,frameshift,396,720,False
+pirR,chronic lung infection,127,2,frameshift,388,720,False
+pirR,chronic lung infection,128,1,frameshift,395,720,False
+pirR,chronic lung infection,129,1,frameshift,394,720,False
+pirR,chronic lung infection,130,1,frameshift,388,720,False
+pirR,chronic lung infection,131,1,frameshift,388,720,False
+pirR,chronic lung infection,132,1,frameshift,395,720,False
+pirR,other,1,1,frameshift,395,720,False
+pirR,other,2,1,frameshift,28,720,False
+pirR,other,3,1,frameshift,395,720,False
+pirR,other,4,1,frameshift,395,720,False
+pirR,other,5,1,frameshift,395,720,False
+pirR,other,6,1,frameshift,394,720,False
+pirR,other,7,1,frameshift,395,720,False
+pirR,other,8,1,frameshift,394,720,False
+pirR,other,9,1,frameshift,388,720,False
+pirR,other,10,2,frameshift,394,720,False
+pirR,other,11,1,frameshift,388,720,False
+pirR,other,12,1,frameshift,394,720,False
+pirR,other,13,1,frameshift,388,720,False
+pirR,other,14,1,frameshift,394,720,False
+pirR,other,15,1,frameshift,394,720,False
+pirR,other,16,1,frameshift,394,720,False
+pirR,other,17,1,frameshift,388,720,False
+pirR,other,18,1,frameshift,388,720,False

@@ -1,0 +1,383 @@
+sp,locus,left_gene,right_gene,occupied,empty,occupied_share
+Stutzerimonas stutzeri,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,1,27,0.03571428571428571
+Parabacteroides merdae,0,NAD(P)-dependent oxidoreductase,DUF1015 domain-containing protein,5,23,0.17857142857142858
+Bacteroides cellulosilyticus,0,V-type ATP synthase subunit B,V-type ATP synthase subunit D,12,18,0.4
+Bacteroides cellulosilyticus,1,sugar kinase,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,27,2,0.9310344827586207
+Bacteroides cellulosilyticus,2,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,19,12,0.6129032258064516
+Bacteroides cellulosilyticus,3,PhoH family protein,phosphoribosylaminoimidazolesuccinocarboxamide synthase,1,15,0.0625
+Bacteroides cellulosilyticus,6,pyridoxal phosphate-dependent aminotransferase,ABC transporter permease,1,30,0.03225806451612903
+Bacteroides xylanisolvens,0,N-acetyl-gamma-glutamyl-phosphate reductase,aspartate aminotransferase family protein,22,3,0.88
+Bacteroides xylanisolvens,2,sugar kinase,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,3,25,0.10714285714285714
+Brucella pseudogrignonensis,0,glutamine synthetase family protein,NAD(P)/FAD-dependent oxidoreductase,6,9,0.4
+Francisella philomiragia,1,four helix bundle protein,GDP-L-fucose synthase family protein,15,2,0.8823529411764706
+Hominenteromicrobium mulieris,0,DUF4870 domain-containing protein,nucleotide-binding protein,13,5,0.7222222222222222
+Vibrio cincinnatiensis,0,SLBB domain-containing protein,Wzz/FepE/Etk N-terminal domain-containing protein,1,12,0.07692307692307693
+Sphingobacterium siyangense,0,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,6,13,0.3157894736842105
+Croceibacter atlanticus,0,KPN_02809 family neutral zinc metallopeptidase,3-oxoadipyl-CoA thiolase,6,9,0.4
+Croceibacter atlanticus,1,hypothetical protein,hotdog fold thioesterase,4,10,0.2857142857142857
+Croceibacter atlanticus,2,enoyl-CoA hydratase-related protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,1,13,0.07142857142857142
+Croceibacter atlanticus,3,1%2C2-phenylacetyl-CoA epoxidase subunit PaaB,1%2C2-phenylacetyl-CoA epoxidase subunit PaaC,5,5,0.5
+Croceibacter atlanticus,4,3-hydroxyacyl-CoA dehydrogenase family protein,PaaI family thioesterase,1,9,0.1
+Aquirufa antheringensis,2,5-oxoprolinase subunit PxpA,pyruvate dehydrogenase (acetyl-transferring) E1 component subunit alpha,11,1,0.9166666666666666
+Aquirufa antheringensis,3,RNA polymerase factor sigma-54,enoyl-CoA hydratase/isomerase family protein,7,1,0.875
+Aquirufa antheringensis,4,nucleoside recognition domain-containing protein,UpxY family transcription antiterminator,7,2,0.7777777777777778
+Rhodopseudomonas palustris,0,NADH-quinone oxidoreductase subunit C,NADH-quinone oxidoreductase subunit D,1,19,0.05
+Shewanella xiamenensis,1,Lcl domain-containing protein,Lcl C-terminal domain-containing protein,11,2,0.8461538461538461
+Shewanella xiamenensis,3,SLBB domain-containing protein,Wzz/FepE/Etk N-terminal domain-containing protein,4,16,0.2
+Pseudomonas sichuanensis,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,5,6,0.45454545454545453
+Rhizobium leguminosarum,0,NADH-quinone oxidoreductase subunit C,NADH-quinone oxidoreductase subunit D,10,17,0.37037037037037035
+Akkermansia muciniphila,1,hypothetical protein,arginine--tRNA ligase,1,23,0.041666666666666664
+Bacteroides nordii,1,sensor histidine kinase,aminopeptidase P family protein,10,10,0.5
+Bacteroides nordii,2,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,5,18,0.21739130434782608
+Bacteroides nordii,4,Holliday junction branch migration DNA helicase RuvB,lipopolysaccharide biosynthesis protein,23,1,0.9583333333333334
+Bacteroides nordii,6,thiamine pyrophosphate-dependent enzyme,2-oxoacid:ferredoxin oxidoreductase subunit gamma family protein,1,22,0.043478260869565216
+Flavobacterium oreochromis,0,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,1,9,0.1
+Flavobacterium oreochromis,1,precorrin-4 C(11)-methyltransferase,precorrin-6A reductase,8,2,0.8
+Flavobacterium oreochromis,6,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,acetyl-CoA C-acyltransferase,9,1,0.9
+Capnocytophaga ochracea,0,dihydrolipoyl dehydrogenase,proline dehydrogenase family protein,6,6,0.5
+Capnocytophaga ochracea,1,ABC transporter ATP-binding protein,PepSY-like domain-containing protein,2,18,0.1
+Capnocytophaga ochracea,2,glycoside hydrolase family 97 protein,SusC/RagA family TonB-linked outer membrane protein,8,2,0.8
+Capnocytophaga ochracea,4,dual-specificity RNA methyltransferase RlmN,RIP metalloprotease RseP,11,8,0.5789473684210527
+Capnocytophaga ochracea,5,phosphatidate cytidylyltransferase,diaminopimelate epimerase,10,10,0.5
+Capnocytophaga ochracea,6,cation diffusion facilitator family transporter,DUF502 domain-containing protein,2,18,0.1
+Capnocytophaga ochracea,7,HAL/PAL/TAL family ammonia-lyase,3-oxoacyl-ACP reductase FabG,7,2,0.7777777777777778
+Capnocytophaga ochracea,8,outer membrane beta-barrel family protein,proline dehydrogenase family protein,3,8,0.2727272727272727
+Salinibacter ruber,2,GDP-L-fucose synthase family protein,GDP-mannose 4%2C6-dehydratase,2,10,0.16666666666666666
+Salinibacter ruber,7,SPFH domain-containing protein,SPFH domain-containing protein,7,29,0.19444444444444445
+Vibrio chagasii,0,chaperonin GroEL,VC2662 family protein,8,4,0.6666666666666666
+Vreelandella venusta,1,MBL fold metallo-hydrolase RNA specificity domain-containing protein,ABC transporter ATP-binding protein,4,11,0.26666666666666666
+Capnocytophaga canis,2,SDR family oxidoreductase,four helix bundle protein,12,1,0.9230769230769231
+Capnocytophaga canis,4,alpha-amylase,four helix bundle protein,11,3,0.7857142857142857
+Prevotella melaninogenica,2,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,16,5,0.7619047619047619
+Prevotella melaninogenica,3,hypothetical protein,DNA topoisomerase IV subunit B,9,12,0.42857142857142855
+Acidaminococcus intestini,1,UDP-galactopyranose mutase,DUF4422 domain-containing protein,8,1,0.8888888888888888
+Cyanobacterium aponinum,1,ribonuclease Z,EAL domain-containing protein,4,5,0.4444444444444444
+Cyanobacterium aponinum,3,peptidylprolyl isomerase,response regulator,7,1,0.875
+Cyanobacterium aponinum,4,aspartate aminotransferase,tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE,4,4,0.5
+Cyanobacterium aponinum,6,ribose-phosphate diphosphokinase,sirohydrochlorin chelatase,4,4,0.5
+Cyanobacterium aponinum,9,CRISPR-associated protein Cas4,type I-D CRISPR-associated endonuclease Cas1d,3,6,0.3333333333333333
+Cyanobacterium aponinum,10,molecular chaperone DnaK,succinate dehydrogenase/fumarate reductase flavoprotein subunit,4,4,0.5
+Cyanobacterium aponinum,13,Get3/ArsA fold putative tail anchor-mediating ATPase NosAFP,SWIM zinc finger family protein,2,6,0.25
+Cyanobacterium aponinum,18,ABC transporter ATP-binding protein,nuclear transport factor 2 family protein,5,4,0.5555555555555556
+Cyanobacterium aponinum,19,Asp-tRNA(Asn)/Glu-tRNA(Gln) amidotransferase subunit GatB,CHAT domain-containing protein,2,6,0.25
+Cyanobacterium aponinum,20,FAD-dependent oxidoreductase,lactoylglutathione lyase,2,6,0.25
+Cyanobacterium aponinum,21,XisI protein,SpoIIE family protein phosphatase,1,8,0.1111111111111111
+Cyanobacterium aponinum,22,ABC transporter substrate-binding protein,TonB-dependent siderophore receptor,5,4,0.5555555555555556
+Cyanobacterium aponinum,23,serine/threonine protein kinase,hypothetical protein,3,5,0.375
+Cyanobacterium aponinum,26,DUF2288 domain-containing protein,glutamate decarboxylase,2,6,0.25
+Cyanobacterium aponinum,28,SDR family oxidoreductase,TIGR01548 family HAD-type hydrolase,1,8,0.1111111111111111
+Cyanobacterium aponinum,30,TlyA family RNA methyltransferase,TldD/PmbA family protein,2,6,0.25
+Cyanobacterium aponinum,32,signal recognition particle protein,hypothetical protein,1,8,0.1111111111111111
+Cyanobacterium aponinum,33,CoB--CoM heterodisulfide reductase iron-sulfur subunit B family protein,GDSL-type esterase/lipase family protein,1,8,0.1111111111111111
+Cyanobacterium aponinum,38,SufE family protein,metal-sensing transcriptional repressor,1,8,0.1111111111111111
+Clostridium botulinum,1,sigma-70 family RNA polymerase sigma factor,YvrJ family protein,15,11,0.5769230769230769
+Tannerella forsythia,1,imidazolonepropionase,cyclodeaminase/cyclohydrolase family protein,31,1,0.96875
+Chryseobacterium arthrosphaerae,1,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,13,4,0.7647058823529411
+Chryseobacterium arthrosphaerae,3,AAA family ATPase,DUF58 domain-containing protein,9,9,0.5
+Chryseobacterium arthrosphaerae,4,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,8,9,0.47058823529411764
+Chryseobacterium arthrosphaerae,5,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,11,7,0.6111111111111112
+Chryseobacterium arthrosphaerae,6,NADH-quinone oxidoreductase subunit NuoH,NuoI/complex I 23 kDa subunit family protein,6,11,0.35294117647058826
+Chryseobacterium arthrosphaerae,7,phosphoribosylaminoimidazolesuccinocarboxamide synthase,amidophosphoribosyltransferase,15,2,0.8823529411764706
+Chryseobacterium arthrosphaerae,8,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,10,7,0.5882352941176471
+Pseudomonas syringae,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,10,22,0.3125
+Chryseobacterium cucumeris,1,thiolase family protein,acyl-CoA dehydrogenase family protein,11,2,0.8461538461538461
+Chryseobacterium cucumeris,2,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,thiolase family protein,4,9,0.3076923076923077
+Chryseobacterium cucumeris,4,DNA replication/repair protein RecF,hypothetical protein,12,2,0.8571428571428571
+Chryseobacterium cucumeris,5,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,11,3,0.7857142857142857
+Chryseobacterium cucumeris,6,ABC transporter ATP-binding protein,ABC transporter permease,11,3,0.7857142857142857
+Chryseobacterium cucumeris,8,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,13,1,0.9285714285714286
+Chryseobacterium cucumeris,9,single-stranded-DNA-specific exonuclease RecJ,nicotinate (nicotinamide) nucleotide adenylyltransferase,11,3,0.7857142857142857
+Chryseobacterium cucumeris,10,AAA family ATPase,DUF58 domain-containing protein,3,11,0.21428571428571427
+Chryseobacterium cucumeris,11,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,2,12,0.14285714285714285
+Chryseobacterium cucumeris,12,nucleoside recognition domain-containing protein,hypothetical protein,1,13,0.07142857142857142
+Chryseobacterium cucumeris,13,co-chaperone GroES,chaperonin GroEL,1,13,0.07142857142857142
+Bacteroides intestinalis,0,PhoH family protein,phosphoribosylaminoimidazolesuccinocarboxamide synthase,2,17,0.10526315789473684
+Bacteroides intestinalis,1,Holliday junction branch migration DNA helicase RuvB,lipopolysaccharide biosynthesis protein,1,20,0.047619047619047616
+Bacteroides intestinalis,2,V-type ATP synthase subunit B,V-type ATP synthase subunit D,1,21,0.045454545454545456
+Bacteroides intestinalis,5,sugar kinase,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,2,20,0.09090909090909091
+Xanthomonas cannabis,0,acetyl-CoA carboxylase biotin carboxyl carrier protein,acetyl-CoA carboxylase biotin carboxylase subunit,15,1,0.9375
+Pseudomonas putida,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,1,18,0.05263157894736842
+Capnocytophaga canimorsus,2,polysaccharide biosynthesis C-terminal domain-containing protein,non-hydrolyzing UDP-N-acetylglucosamine 2-epimerase,6,6,0.5
+Capnocytophaga canimorsus,5,alpha-amylase,glycoside hydrolase family 97 protein,6,3,0.6666666666666666
+Flavobacterium anhuiense,2,thiolase family protein,acyl-CoA dehydrogenase family protein,8,1,0.8888888888888888
+Flavobacterium anhuiense,4,ABC-F family ATP-binding cassette domain-containing protein,FKBP-type peptidyl-prolyl cis-trans isomerase,8,5,0.6153846153846154
+Flavobacterium anhuiense,5,ribosome small subunit-dependent GTPase A,D-aminoacyl-tRNA deacylase,2,7,0.2222222222222222
+Flavobacterium anhuiense,6,GTP cyclohydrolase I FolE,cysteine--tRNA ligase,11,2,0.8461538461538461
+Flavobacterium anhuiense,7,SDR family NAD(P)-dependent oxidoreductase,SprT-like domain-containing protein,10,3,0.7692307692307693
+Flavobacterium anhuiense,8,phospho-N-acetylmuramoyl-pentapeptide-transferase,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,1,12,0.07692307692307693
+Flavobacterium anhuiense,9,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,FtsW/RodA/SpoVE family cell cycle protein,8,4,0.6666666666666666
+Flavobacterium anhuiense,10,methionine synthase,methylenetetrahydrofolate reductase [NAD(P)H],4,9,0.3076923076923077
+Flavobacterium anhuiense,11,ribosome maturation factor RimM,tRNA1(Val) (adenine(37)-N6)-methyltransferase,3,10,0.23076923076923078
+Flavobacterium anhuiense,12,YggS family pyridoxal phosphate-dependent enzyme,exonuclease domain-containing protein,3,10,0.23076923076923078
+Flavobacterium anhuiense,13,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,2,11,0.15384615384615385
+Flavobacterium anhuiense,14,co-chaperone GroES,chaperonin GroEL,1,12,0.07692307692307693
+Flavobacterium anhuiense,15,DUF58 domain-containing protein,hypothetical protein,1,12,0.07692307692307693
+Butyricimonas faecihominis,2,YicC/YloC family endoribonuclease,guanylate kinase,14,2,0.875
+Pseudomonas gessardii,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,1,15,0.0625
+Bacteroides faecis,1,L-ribulose-5-phosphate 4-epimerase,L-arabinose isomerase,22,9,0.7096774193548387
+Aliarcobacter cryaerophilus,0,Gfo/Idh/MocA family oxidoreductase,acyltransferase,5,5,0.5
+Aliarcobacter cryaerophilus,2,AlbA family DNA-binding domain-containing protein,Fic family protein,9,5,0.6428571428571429
+Prevotella jejuni,0,MlaE family ABC transporter permease,ABC transporter ATP-binding protein,17,2,0.8947368421052632
+Prevotella jejuni,2,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,9,8,0.5294117647058824
+Prevotella jejuni,4,N-acetyltransferase,type IIA DNA topoisomerase subunit B,2,18,0.1
+Elizabethkingia meningoseptica,1,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,11,9,0.55
+Elizabethkingia meningoseptica,2,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,17,2,0.8947368421052632
+Elizabethkingia meningoseptica,9,pyridoxal phosphate-dependent aminotransferase,3-deoxy-manno-octulosonate cytidylyltransferase,2,17,0.10526315789473684
+Elizabethkingia meningoseptica,10,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,imidazole glycerol phosphate synthase subunit HisH,1,18,0.05263157894736842
+Xanthomonas sacchari,0,acetyl-CoA carboxylase biotin carboxyl carrier protein,acetyl-CoA carboxylase biotin carboxylase subunit,15,1,0.9375
+Bacteroides acidifaciens,5,2%2C3-bisphosphoglycerate-independent phosphoglycerate mutase,DUF3109 family protein,1,21,0.045454545454545456
+Myroides odoratimimus,1,HlyD family secretion protein,MFS transporter,19,8,0.7037037037037037
+Myroides odoratimimus,2,HAD family hydrolase,hypothetical protein,27,2,0.9310344827586207
+Microcystis aeruginosa,2,OB-fold nucleic acid binding domain protein,hypothetical protein,8,3,0.7272727272727273
+Microcystis aeruginosa,3,efflux RND transporter periplasmic adaptor subunit,efflux RND transporter permease subunit,7,12,0.3684210526315789
+Microcystis aeruginosa,4,elongation factor P,DUF3067 family protein,2,16,0.1111111111111111
+Microcystis aeruginosa,8,uroporphyrinogen decarboxylase,heavy metal translocating P-type ATPase,4,15,0.21052631578947367
+Microcystis aeruginosa,10,four helix bundle protein,glucose-6-phosphate dehydrogenase assembly protein OpcA,1,14,0.06666666666666667
+Empedobacter brevis,3,dTDP-4-dehydrorhamnose 3%2C5-epimerase,glucose-1-phosphate thymidylyltransferase RfbA,1,19,0.05
+Empedobacter brevis,5,3-methyl-2-oxobutanoate hydroxymethyltransferase,RluA family pseudouridine synthase,2,18,0.1
+Empedobacter brevis,6,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide isomerase,imidazole glycerol phosphate synthase subunit HisF,4,17,0.19047619047619047
+Empedobacter brevis,7,bifunctional phosphoribosylaminoimidazolecarboxamide formyltransferase/IMP cyclohydrolase,phosphoribosylamine--glycine ligase,5,16,0.23809523809523808
+Empedobacter brevis,8,Fe-S cluster assembly protein SufB,Fe-S cluster assembly ATPase SufC,1,18,0.05263157894736842
+Empedobacter brevis,10,amidophosphoribosyltransferase,phosphoribosylformylglycinamidine cyclo-ligase,9,11,0.45
+Empedobacter brevis,11,phosphoribosylformylglycinamidine synthase subunit PurQ,phosphoribosylaminoimidazolesuccinocarboxamide synthase,2,17,0.10526315789473684
+Empedobacter brevis,12,SDR family oxidoreductase,nucleotide sugar dehydrogenase,1,18,0.05263157894736842
+Porphyromonas asaccharolytica,0,glutamate formimidoyltransferase,imidazolonepropionase,9,1,0.9
+Alloalcanivorax venustensis,1,SLC13 family permease,adenylyl-sulfate kinase,6,7,0.46153846153846156
+Pseudomonas juntendi,2,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,23,10,0.696969696969697
+Phocaeicola massiliensis,1,electron transfer flavoprotein subunit alpha/FixB family protein,acyl-CoA dehydrogenase family protein,15,3,0.8333333333333334
+Cloacimonas acidaminivorans,3,M18 family aminopeptidase,DUF1015 domain-containing protein,9,8,0.5294117647058824
+Cloacimonas acidaminivorans,4,pyruvate carboxylase subunit B,bifunctional pyr operon transcriptional regulator/uracil phosphoribosyltransferase PyrR,1,15,0.0625
+Pseudomonas graminis,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,7,13,0.35
+Brevundimonas vesicularis,0,agmatine deiminase family protein,N-carbamoylputrescine amidase,3,18,0.14285714285714285
+Flavobacterium columnare,1,YicC/YloC family endoribonuclease,guanylate kinase,15,1,0.9375
+Flavobacterium columnare,5,NADH-quinone oxidoreductase subunit NuoF,2Fe-2S iron-sulfur cluster-binding protein,3,16,0.15789473684210525
+Pseudomonas rhodesiae,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,9,22,0.2903225806451613
+Pseudoalteromonas carrageenovora,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,8,2,0.8
+Bacteroides salyersiae,1,thiamine pyrophosphate-dependent enzyme,2-oxoacid:acceptor oxidoreductase family protein,17,7,0.7083333333333334
+Bacteroides salyersiae,2,SLC13 family permease,adenylyl-sulfate kinase,19,2,0.9047619047619048
+Bacteroides salyersiae,3,sugar kinase,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,23,1,0.9583333333333334
+Dokdonia donghaensis,2,metal ABC transporter ATP-binding protein,metal ABC transporter permease,7,1,0.875
+Dokdonia donghaensis,3,enoyl-CoA hydratase-related protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,3,6,0.3333333333333333
+Dokdonia donghaensis,4,uroporphyrinogen-III synthase,uroporphyrinogen decarboxylase,1,7,0.125
+Shewanella baltica,2,SLBB domain-containing protein,Wzz/FepE/Etk N-terminal domain-containing protein,7,7,0.5
+Bacteroides ovatus,4,N-acetyl-gamma-glutamyl-phosphate reductase,aspartate aminotransferase family protein,7,24,0.22580645161290322
+Tenacibaculum soleae,0,metal ABC transporter ATP-binding protein,metal ABC transporter permease,11,1,0.9166666666666666
+Tenacibaculum soleae,1,pentapeptide repeat-containing protein,YihY/virulence factor BrkB family protein,2,11,0.15384615384615385
+Tenacibaculum soleae,2,hydroxymethylpyrimidine/phosphomethylpyrimidine kinase,thiamine phosphate synthase,2,12,0.14285714285714285
+Clostridium sporogenes,0,sigma-70 family RNA polymerase sigma factor,YvrJ family protein,13,11,0.5416666666666666
+Bacteroides thetaiotaomicron,3,L-ribulose-5-phosphate 4-epimerase,L-arabinose isomerase,14,16,0.4666666666666667
+Clostridium beijerinckii,2,hypoxanthine phosphoribosyltransferase,sporulation protein YunB,5,6,0.45454545454545453
+Flavobacterium johnsoniae,0,DUF5522 domain-containing protein,bifunctional adenosylcobinamide kinase/adenosylcobinamide-phosphate guanylyltransferase,5,4,0.5555555555555556
+Flavobacterium johnsoniae,2,DUF58 domain-containing protein,BatD family protein,6,3,0.6666666666666666
+Flavobacterium johnsoniae,3,guanylate kinase,nicotinate (nicotinamide) nucleotide adenylyltransferase,3,6,0.3333333333333333
+Flavobacterium johnsoniae,4,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,5,4,0.5555555555555556
+Flavobacterium johnsoniae,6,co-chaperone GroES,chaperonin GroEL,6,3,0.6666666666666666
+Flavobacterium johnsoniae,7,GTP cyclohydrolase I FolE,cysteine--tRNA ligase,8,1,0.8888888888888888
+Flavobacterium johnsoniae,8,YggS family pyridoxal phosphate-dependent enzyme,exonuclease domain-containing protein,5,3,0.625
+Flavobacterium johnsoniae,9,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,thiolase family protein,6,3,0.6666666666666666
+Flavobacterium johnsoniae,11,methionine synthase,methylenetetrahydrofolate reductase [NAD(P)H],4,5,0.4444444444444444
+Flavobacterium johnsoniae,12,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,FtsW/RodA/SpoVE family cell cycle protein,2,7,0.2222222222222222
+Riemerella anatipestifer,1,SDR family oxidoreductase,nucleotide sugar dehydrogenase,13,15,0.4642857142857143
+Riemerella anatipestifer,2,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,thiolase family protein,16,11,0.5925925925925926
+Riemerella anatipestifer,4,HesB/IscA family protein,Fe-S cluster assembly protein SufB,17,13,0.5666666666666667
+Myroides odoratus,1,alpha/beta fold hydrolase,M48 family metalloprotease,4,8,0.3333333333333333
+Myroides odoratus,4,oxygen-dependent coproporphyrinogen oxidase,porphobilinogen synthase,2,11,0.15384615384615385
+Myroides odoratus,6,MFS transporter,sulfite exporter TauE/SafE family protein,4,4,0.5
+Clostridium butyricum,0,ammonium transporter,P-II family nitrogen regulator,4,14,0.2222222222222222
+Clostridium butyricum,1,N-acetyl-gamma-glutamyl-phosphate reductase,bifunctional glutamate N-acetyltransferase/amino-acid acetyltransferase ArgJ,7,13,0.35
+Chryseobacterium gambrini,0,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,5,3,0.625
+Chryseobacterium gambrini,1,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,4,5,0.4444444444444444
+Chryseobacterium gambrini,8,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,5,6,0.45454545454545453
+Chryseobacterium gambrini,9,ABC transporter ATP-binding protein,ABC transporter permease,4,7,0.36363636363636365
+Chryseobacterium gambrini,11,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,7,4,0.6363636363636364
+Chryseobacterium gambrini,12,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,6,4,0.6
+Shewanella frigidimarina,1,SLBB domain-containing protein,Wzz/FepE/Etk N-terminal domain-containing protein,10,2,0.8333333333333334
+Pseudomonas plecoglossicida,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,2,9,0.18181818181818182
+Pseudoalteromonas agarivorans,2,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,5,4,0.5555555555555556
+Capnocytophaga sputigena,0,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,RIP metalloprotease RseP,2,17,0.10526315789473684
+Capnocytophaga sputigena,1,serine O-acetyltransferase,cysteine synthase A,1,17,0.05555555555555555
+Capnocytophaga sputigena,2,ABC transporter ATP-binding protein,PepSY-like domain-containing protein,12,8,0.6
+Capnocytophaga sputigena,3,peptidylprolyl isomerase,pyridoxamine 5'-phosphate oxidase,3,9,0.25
+Capnocytophaga sputigena,4,hypothetical protein,glycogen debranching enzyme N-terminal domain-containing protein,7,1,0.875
+Capnocytophaga sputigena,5,flexirubin biosynthesis tyrosine ammonia-lyase FlxA,flexirubin biosynthesis SDR family reductase FlxB,1,9,0.1
+Clostridium cochlearium,1,hypothetical protein,flagellin,15,1,0.9375
+Vibrio natriegens,1,SLBB domain-containing protein,Wzz/FepE/Etk N-terminal domain-containing protein,2,6,0.25
+Vibrio fortis,1,chaperonin GroEL,VC2662 family protein,5,3,0.625
+Tenacibaculum mesophilum,0,CoA transferase subunit A,3-oxoacid CoA-transferase subunit B,4,11,0.26666666666666666
+Tenacibaculum mesophilum,1,vWA domain-containing protein,VWA domain-containing protein,9,6,0.6
+Tenacibaculum mesophilum,2,2-iminoacetate synthase ThiH,HesA/MoeB/ThiF family protein,12,2,0.8571428571428571
+Tenacibaculum mesophilum,3,crossover junction endodeoxyribonuclease RuvC,radical SAM family heme chaperone HemW,8,7,0.5333333333333333
+Tenacibaculum mesophilum,4,molybdopterin molybdotransferase MoeA,cyclic pyranopterin monophosphate synthase MoaC,14,1,0.9333333333333333
+Tenacibaculum mesophilum,6,phospho-N-acetylmuramoyl-pentapeptide-transferase,UDP-N-acetylmuramoyl-L-alanine--D-glutamate ligase,10,5,0.6666666666666666
+Tenacibaculum mesophilum,7,pentapeptide repeat-containing protein,YihY/virulence factor BrkB family protein,13,1,0.9285714285714286
+Tenacibaculum mesophilum,8,anthranilate phosphoribosyltransferase,indole-3-glycerol phosphate synthase TrpC,6,8,0.42857142857142855
+Capnocytophaga gingivalis,0,M1 family metallopeptidase,SufE family protein,5,7,0.4166666666666667
+Capnocytophaga gingivalis,1,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,3,6,0.3333333333333333
+Capnocytophaga gingivalis,3,acyl-[acyl-carrier-protein] thioesterase,tRNA uridine-5-carboxymethylaminomethyl(34) synthesis enzyme MnmG,9,10,0.47368421052631576
+Capnocytophaga gingivalis,4,acyl carrier protein,phage terminase large subunit,12,1,0.9230769230769231
+Capnocytophaga gingivalis,6,hypothetical protein,dual-specificity RNA methyltransferase RlmN,3,14,0.17647058823529413
+Halomonas elongata,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,8,1,0.8888888888888888
+Halomonas elongata,1,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,8,1,0.8888888888888888
+Pseudomonas brenneri,1,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,1,12,0.07692307692307693
+Segatella copri,0,argininosuccinate synthase,N-acetyl-gamma-glutamyl-phosphate reductase,4,26,0.13333333333333333
+Segatella copri,2,lysine--tRNA ligase,NAD(P)H-dependent glycerol-3-phosphate dehydrogenase,14,13,0.5185185185185185
+Segatella copri,3,shikimate dehydrogenase family protein,AIR synthase-related protein,3,26,0.10344827586206896
+Segatella copri,4,electron transfer flavoprotein subunit alpha/FixB family protein,acyl-CoA dehydrogenase family protein,2,23,0.08
+Segatella copri,5,NAD(P)-dependent oxidoreductase,DUF1015 domain-containing protein,5,24,0.1724137931034483
+Pseudomonas monsensis,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,2,12,0.14285714285714285
+Flavobacterium branchiophilum,7,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,4,4,0.5
+Zunongwangia profunda,0,HesB/IscA family protein,Fe-S cluster assembly protein SufB,15,4,0.7894736842105263
+Zunongwangia profunda,2,oxygen-dependent coproporphyrinogen oxidase,porphobilinogen synthase,13,2,0.8666666666666667
+Zunongwangia profunda,6,signal recognition particle protein,bifunctional 5%2C10-methylenetetrahydrofolate dehydrogenase/5%2C10-methenyltetrahydrofolate cyclohydrolase,3,14,0.17647058823529413
+Prevotella multiformis,1,phosphoribosylaminoimidazolecarboxamide formyltransferase,hypothetical protein,7,1,0.875
+Segatella oris,0,adenylate kinase,GTPase ObgE,4,13,0.23529411764705882
+Segatella oris,2,fumarate reductase/succinate dehydrogenase flavoprotein subunit,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,14,3,0.8235294117647058
+Segatella oris,3,phosphate acetyltransferase,acetate kinase,4,13,0.23529411764705882
+Sphingobacterium spiritivorum,0,four helix bundle protein,dTDP-4-dehydrorhamnose 3%2C5-epimerase,11,5,0.6875
+Sphingobacterium spiritivorum,2,dTDP-4-dehydrorhamnose reductase,glucose-1-phosphate thymidylyltransferase RfbA,1,7,0.125
+Empedobacter falsenii,2,dTDP-4-dehydrorhamnose 3%2C5-epimerase,glucose-1-phosphate thymidylyltransferase RfbA,11,8,0.5789473684210527
+Empedobacter falsenii,3,dTDP-glucose 4%2C6-dehydratase,dTDP-4-dehydrorhamnose 3%2C5-epimerase,8,5,0.6153846153846154
+Empedobacter falsenii,4,1-(5-phosphoribosyl)-5-[(5-phosphoribosylamino)methylideneamino]imidazole-4-carboxamide isomerase,imidazole glycerol phosphate synthase subunit HisF,7,11,0.3888888888888889
+Empedobacter falsenii,5,histidinol-phosphate transaminase,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,6,13,0.3157894736842105
+Empedobacter falsenii,8,four helix bundle protein,phosphoribosylamine--glycine ligase,12,7,0.631578947368421
+Empedobacter falsenii,10,3-methyl-2-oxobutanoate hydroxymethyltransferase,RluA family pseudouridine synthase,12,6,0.6666666666666666
+Empedobacter falsenii,11,Fe-S cluster assembly protein SufB,Fe-S cluster assembly ATPase SufC,8,12,0.4
+Vibrio coralliirubri,0,chaperonin GroEL,VC2662 family protein,8,5,0.6153846153846154
+Pseudomonas chlororaphis,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,6,18,0.25
+Elizabethkingia ursingii,1,pyridoxal phosphate-dependent aminotransferase,3-deoxy-manno-octulosonate cytidylyltransferase,6,2,0.75
+Elizabethkingia ursingii,5,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,imidazole glycerol phosphate synthase subunit HisH,4,5,0.4444444444444444
+Elizabethkingia ursingii,6,histidinol-phosphate transaminase,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,1,8,0.1111111111111111
+Elizabethkingia ursingii,7,CoA transferase subunit A,3-oxoacid CoA-transferase subunit B,6,2,0.75
+Elizabethkingia ursingii,8,anthranilate synthase component I family protein,anthranilate synthase component II,5,4,0.5555555555555556
+Elizabethkingia ursingii,9,BT0820 family HAD-type phosphatase,type I methionyl aminopeptidase,3,6,0.3333333333333333
+Elizabethkingia ursingii,10,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,2,7,0.2222222222222222
+Elizabethkingia ursingii,11,hydroxyphenylacetyl-CoA thioesterase PaaI,3-oxoadipyl-CoA thiolase,1,8,0.1111111111111111
+Elizabethkingia ursingii,12,carbamoyl phosphate synthase small subunit,carbamoyl-phosphate synthase large subunit,3,6,0.3333333333333333
+Pseudoxanthomonas mexicana,0,ribonucleotide-diphosphate reductase subunit beta,ribonucleoside-diphosphate reductase subunit alpha,2,10,0.16666666666666666
+Pseudoxanthomonas mexicana,3,acetyl-CoA carboxylase biotin carboxyl carrier protein,acetyl-CoA carboxylase biotin carboxylase subunit,2,19,0.09523809523809523
+Cellulophaga lytica,0,OsmC family protein,single-stranded-DNA-specific exonuclease RecJ,11,6,0.6470588235294118
+Cellulophaga lytica,1,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,3,19,0.13636363636363635
+Pseudomonas atacamensis,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,17,16,0.5151515151515151
+Alistipes senegalensis,0,fumarylacetoacetate hydrolase family protein,Maf family nucleotide pyrophosphatase,10,7,0.5882352941176471
+Alistipes senegalensis,6,TPR repeat aerotolerance protein BatC,vWA domain-containing protein,1,17,0.05555555555555555
+Chryseobacterium bernardetii,1,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,2,6,0.25
+Chryseobacterium bernardetii,2,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,1,7,0.125
+Chryseobacterium bernardetii,3,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,7,1,0.875
+Chryseobacterium bernardetii,4,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,1,7,0.125
+Chryseobacterium bernardetii,6,co-chaperone GroES,chaperonin GroEL,1,7,0.125
+Chryseobacterium bernardetii,7,DNA replication/repair protein RecF,hypothetical protein,2,6,0.25
+Chryseobacterium bernardetii,10,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,6,2,0.75
+Chryseobacterium bernardetii,13,ABC transporter ATP-binding protein,ABC transporter permease,1,7,0.125
+Elizabethkingia anophelis,2,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,28,2,0.9333333333333333
+Elizabethkingia anophelis,4,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,17,12,0.5862068965517241
+Elizabethkingia anophelis,5,ABC transporter permease,efflux RND transporter periplasmic adaptor subunit,28,2,0.9333333333333333
+Elizabethkingia anophelis,8,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,acetyl-CoA C-acyltransferase,26,4,0.8666666666666667
+Elizabethkingia anophelis,9,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,6,23,0.20689655172413793
+Elizabethkingia anophelis,10,anthranilate synthase component I family protein,anthranilate synthase component II,16,13,0.5517241379310345
+Elizabethkingia anophelis,13,histidinol-phosphate transaminase,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,25,2,0.9259259259259259
+Elizabethkingia anophelis,14,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,imidazole glycerol phosphate synthase subunit HisH,7,22,0.2413793103448276
+Elizabethkingia anophelis,15,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,7,23,0.23333333333333334
+Elizabethkingia anophelis,16,pyridoxal phosphate-dependent aminotransferase,3-deoxy-manno-octulosonate cytidylyltransferase,21,8,0.7241379310344828
+Treponema denticola,3,leucine-rich repeat domain-containing protein,DUF4469 domain-containing protein,1,8,0.1111111111111111
+Pseudomonas mediterranea,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,10,1,0.9090909090909091
+Megasphaera elsdenii,0,glucose-1-phosphate thymidylyltransferase RfbA,dTDP-glucose 4%2C6-dehydratase,15,1,0.9375
+Leeuwenhoekiella palythoae,0,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase family protein,5,5,0.5
+Leeuwenhoekiella palythoae,1,adenylate kinase,GTPase ObgE,3,7,0.3
+Leeuwenhoekiella palythoae,2,signal recognition particle protein,bifunctional methylenetetrahydrofolate dehydrogenase/methenyltetrahydrofolate cyclohydrolase FolD,4,6,0.4
+Leeuwenhoekiella palythoae,3,F0F1 ATP synthase subunit alpha,ATP synthase F1 subunit gamma,4,5,0.4444444444444444
+Leeuwenhoekiella palythoae,4,SDR family NAD(P)-dependent oxidoreductase,ATP-binding protein,1,8,0.1111111111111111
+Leeuwenhoekiella palythoae,6,ABC transporter permease,ABC transporter ATP-binding protein,2,6,0.25
+Leeuwenhoekiella palythoae,7,3-hydroxyacyl-CoA dehydrogenase/enoyl-CoA hydratase family protein,acetyl-CoA C-acyltransferase,3,7,0.3
+Leeuwenhoekiella palythoae,8,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,2,8,0.2
+Mesorhizobium opportunistum,2,NADH-quinone oxidoreductase subunit C,NADH-quinone oxidoreductase subunit D,1,7,0.125
+Shewanella putrefaciens,0,four helix bundle protein,glucose-1-phosphate thymidylyltransferase RfbA,2,6,0.25
+Vibrio breoganii,1,arsenate reductase/protein-tyrosine-phosphatase family protein,polysaccharide biosynthesis tyrosine autokinase,15,1,0.9375
+Vibrio breoganii,3,arsenate reductase/protein-tyrosine-phosphatase family protein,polysaccharide biosynthesis tyrosine autokinase,18,1,0.9473684210526315
+Xanthomonas hortorum,0,acetyl-CoA carboxylase biotin carboxyl carrier protein,acetyl-CoA carboxylase biotin carboxylase subunit,11,4,0.7333333333333333
+Maribacter litoralis,0,acetyl-CoA C-acyltransferase,acyl-CoA dehydrogenase FadE,6,3,0.6666666666666666
+Maribacter litoralis,5,hydroxymethylglutaryl-CoA lyase-like TIM-barrel protein,3-isopropylmalate dehydrogenase,3,6,0.3333333333333333
+Maribacter litoralis,6,bifunctional histidinol-phosphatase/imidazoleglycerol-phosphate dehydratase HisB,imidazole glycerol phosphate synthase subunit HisH,7,2,0.7777777777777778
+Maribacter litoralis,9,F0F1 ATP synthase subunit alpha,ATP synthase F1 subunit gamma,4,5,0.4444444444444444
+Chryseobacterium indologenes,1,response regulator transcription factor,sensor histidine kinase,2,18,0.1
+Chryseobacterium indologenes,2,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,1,10,0.09090909090909091
+Chryseobacterium indologenes,3,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,1,20,0.047619047619047616
+Chryseobacterium indologenes,4,co-chaperone GroES,chaperonin GroEL,4,18,0.18181818181818182
+Chryseobacterium indologenes,6,S9 family peptidase,hypothetical protein,1,20,0.047619047619047616
+Chryseobacterium indologenes,7,four helix bundle protein,DUF58 domain-containing protein,19,2,0.9047619047619048
+Chryseobacterium indologenes,9,single-stranded-DNA-specific exonuclease RecJ,nicotinate (nicotinamide) nucleotide adenylyltransferase,2,19,0.09523809523809523
+Chryseobacterium indologenes,10,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,3,17,0.15
+Chryseobacterium indologenes,11,DNA replication/repair protein RecF,hypothetical protein,3,18,0.14285714285714285
+Chryseobacterium indologenes,12,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,2,17,0.10526315789473684
+Chryseobacterium indologenes,13,carbamoyl phosphate synthase small subunit,carbamoyl-phosphate synthase large subunit,8,3,0.7272727272727273
+Chryseobacterium indologenes,14,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,19,3,0.8636363636363636
+Chryseobacterium indologenes,17,PaaI family thioesterase,hypothetical protein,14,2,0.875
+Prevotella denticola,0,ribonuclease III,hypothetical protein,6,13,0.3157894736842105
+Prevotella denticola,1,phosphoribosylaminoimidazolecarboxamide formyltransferase,hypothetical protein,11,8,0.5789473684210527
+Pseudomonas edaphica,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,1,10,0.09090909090909091
+Stutzerimonas nitrititolerans,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,14,7,0.6666666666666666
+Chryseobacterium gleum,1,carbamoyl phosphate synthase small subunit,carbamoyl-phosphate synthase large subunit,5,7,0.4166666666666667
+Chryseobacterium gleum,2,ABC transporter ATP-binding protein,ABC transporter permease,10,3,0.7692307692307693
+Chryseobacterium gleum,3,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,6,6,0.5
+Chryseobacterium gleum,4,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,10,3,0.7692307692307693
+Chryseobacterium gleum,5,AAA family ATPase,DUF58 domain-containing protein,5,8,0.38461538461538464
+Chryseobacterium gleum,6,GIN domain-containing protein,phospho-sugar mutase,7,5,0.5833333333333334
+Chryseobacterium gleum,7,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,10,3,0.7692307692307693
+Chryseobacterium gleum,8,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,6,7,0.46153846153846156
+Chryseobacterium gleum,9,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,dual-specificity RNA methyltransferase RlmN,8,5,0.6153846153846154
+Chryseobacterium gleum,11,co-chaperone GroES,chaperonin GroEL,11,2,0.8461538461538461
+Chryseobacterium gleum,13,S9 family peptidase,hypothetical protein,3,10,0.23076923076923078
+Chryseobacterium gleum,14,phosphoribosylaminoimidazolesuccinocarboxamide synthase,amidophosphoribosyltransferase,1,11,0.08333333333333333
+Chryseobacterium gleum,15,spore maturation protein,hypothetical protein,1,11,0.08333333333333333
+Chryseobacterium gleum,16,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,1,11,0.08333333333333333
+Chryseobacterium gleum,17,NADH-quinone oxidoreductase subunit NuoH,NuoI/complex I 23 kDa subunit family protein,1,11,0.08333333333333333
+Alloalcanivorax xenomutans,1,methionine adenosyltransferase,adenosylhomocysteinase,1,20,0.047619047619047616
+Lysobacter enzymogenes,3,acetyl-CoA carboxylase biotin carboxyl carrier protein,acetyl-CoA carboxylase biotin carboxylase subunit,2,10,0.16666666666666666
+Indolivaga capnocytophagoides,0,AAA family ATPase,DUF58 domain-containing protein,4,7,0.36363636363636365
+Vreelandella titanicae,0,dTDP-glucose 4%2C6-dehydratase,dTDP-4-dehydrorhamnose reductase,10,2,0.8333333333333334
+Vreelandella titanicae,1,MBL fold metallo-hydrolase RNA specificity domain-containing protein,ABC transporter ATP-binding protein,4,14,0.2222222222222222
+Pseudomonas fluorescens,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,3,19,0.13636363636363635
+Chryseobacterium scophthalmum,1,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,5,3,0.625
+Chryseobacterium scophthalmum,2,GIN domain-containing protein,phospho-sugar mutase,4,4,0.5
+Chryseobacterium scophthalmum,11,AAA family ATPase,DUF58 domain-containing protein,3,5,0.375
+Chryseobacterium scophthalmum,13,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,3,5,0.375
+Chryseobacterium scophthalmum,14,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,2,6,0.25
+Chryseobacterium scophthalmum,17,phosphoribosylaminoimidazolesuccinocarboxamide synthase,amidophosphoribosyltransferase,4,4,0.5
+Chryseobacterium scophthalmum,18,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,2,6,0.25
+Chryseobacterium scophthalmum,19,DUF3822 family protein,RsmD family RNA methyltransferase,2,6,0.25
+Chryseobacterium scophthalmum,20,enoyl-CoA hydratase/isomerase family protein,3-hydroxyacyl-CoA dehydrogenase NAD-binding domain-containing protein,1,7,0.125
+Chryseobacterium scophthalmum,24,carbamoyl phosphate synthase small subunit,carbamoyl-phosphate synthase large subunit,1,7,0.125
+Acidaminococcus fermentans,0,glucose-1-phosphate thymidylyltransferase RfbA,dTDP-glucose 4%2C6-dehydratase,6,3,0.6666666666666666
+Pseudoalteromonas shioyasakiensis,4,S9 family peptidase,nucleoid occlusion factor SlmA,4,8,0.3333333333333333
+Capnocytophaga leadbetteri,0,Gfo/Idh/MocA family protein,AAA family ATPase,13,6,0.6842105263157895
+Capnocytophaga leadbetteri,1,four helix bundle protein,succinate dehydrogenase/fumarate reductase iron-sulfur subunit,10,8,0.5555555555555556
+Capnocytophaga leadbetteri,2,glycoside hydrolase family 97 protein,TonB-dependent receptor,2,16,0.1111111111111111
+Capnocytophaga leadbetteri,3,excinuclease ABC subunit UvrA,SWIM zinc finger family protein,1,19,0.05
+Ectopseudomonas khazarica,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,5,13,0.2777777777777778
+Capnocytophaga cynodegmi,4,co-chaperone GroES,chaperonin GroEL,5,8,0.38461538461538464
+Nodularia spumigena,0,ABC transporter ATP-binding protein,prohibitin family protein,4,8,0.3333333333333333
+Nodularia spumigena,1,TldD/PmbA family protein,TldD/PmbA family protein,9,5,0.6428571428571429
+Pseudomonas alvandae,0,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,5,3,0.625
+Mesorhizobium australicum,0,glutamine synthetase family protein,NAD(P)/FAD-dependent oxidoreductase,2,13,0.13333333333333333
+Mesorhizobium australicum,1,Tol-Pal system beta propeller repeat protein TolB,peptidoglycan-associated lipoprotein Pal,2,13,0.13333333333333333
+Mesorhizobium australicum,2,NADH-quinone oxidoreductase subunit C,NADH-quinone oxidoreductase subunit D,2,14,0.125
+Chryseobacterium indoltheticum,0,phospho-sugar mutase,pyridoxal phosphate-dependent aminotransferase,4,8,0.3333333333333333
+Chryseobacterium indoltheticum,5,DinB family protein,23S rRNA (guanosine(2251)-2'-O)-methyltransferase RlmB,3,9,0.25
+Chryseobacterium indoltheticum,6,co-chaperone GroES,chaperonin GroEL,6,6,0.5
+Chryseobacterium indoltheticum,7,pantetheine-phosphate adenylyltransferase,trimeric intracellular cation channel family protein,6,6,0.5
+Chryseobacterium indoltheticum,10,dimethylarginine dimethylaminohydrolase family protein,citrulline utilization hydrolase CtlX,10,2,0.8333333333333334
+Chryseobacterium indoltheticum,11,S9 family peptidase,hypothetical protein,5,7,0.4166666666666667
+Chryseobacterium indoltheticum,12,Fe-S cluster assembly ATPase SufC,Fe-S cluster assembly protein SufD,10,2,0.8333333333333334
+Chryseobacterium indoltheticum,13,Holliday junction branch migration DNA helicase RuvB,FMN-binding negative transcriptional regulator,10,2,0.8333333333333334
+Chryseobacterium indoltheticum,14,PaaI family thioesterase,3-oxoadipyl-CoA thiolase,9,1,0.9
+Chryseobacterium indoltheticum,17,tRNA preQ1(34) S-adenosylmethionine ribosyltransferase-isomerase QueA,23S rRNA (adenine(2503)-C(2))-methyltransferase RlmN,4,8,0.3333333333333333
+Chryseobacterium indoltheticum,20,DUF3822 family protein,RsmD family RNA methyltransferase,6,6,0.5
+Elizabethkingia bruuniana,4,anthranilate synthase component I family protein,anthranilate synthase component II,6,6,0.5
+Elizabethkingia bruuniana,7,UDP-N-acetylmuramoyl-L-alanyl-D-glutamate--2%2C6-diaminopimelate ligase,phospho-N-acetylmuramoyl-pentapeptide-transferase,7,5,0.5833333333333334
+Elizabethkingia bruuniana,9,CoA transferase subunit A,CoA transferase subunit B,1,11,0.08333333333333333
+Xylanibacter ruminicola,0,phenylalanine--tRNA ligase subunit beta,YebC/PmpR family DNA-binding transcriptional regulator,2,6,0.25
+Xylanibacter ruminicola,1,adenylosuccinate synthase,histidine--tRNA ligase,1,7,0.125
+Xylanibacter ruminicola,2,3-phosphoserine/phosphohydroxythreonine transaminase,NAD(P)-dependent oxidoreductase,2,6,0.25
+Xylanibacter ruminicola,8,pyridoxal phosphate-dependent aminotransferase,bifunctional 3-deoxy-7-phosphoheptulonate synthase/chorismate mutase type II,2,6,0.25
+Pseudomonas palmensis,2,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,2,7,0.2222222222222222
+Pseudomonas citronellolis,1,sulfate adenylyltransferase subunit CysD,sulfate adenylyltransferase subunit CysN,23,4,0.8518518518518519
+Bacteroides caecimuris,0,sugar kinase,bifunctional 4-hydroxy-2-oxoglutarate aldolase/2-dehydro-3-deoxy-phosphogluconate aldolase,4,17,0.19047619047619047

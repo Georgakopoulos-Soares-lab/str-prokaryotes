@@ -2,7 +2,7 @@
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
 globals().update(load('Supplementary_Figure_10_kegg_essential'))
-fig=plt.figure(figsize=(nf.W,160*nf.MM)); rng=np.random.default_rng(2); a=fig.add_axes([.085,.60,.40,.335]); order_=['A/T tract','G/C tract','2 or 4 bp unit','5, 7 or 8 bp unit','3 bp unit','6 or 9 bp unit','array']; lab_=['A/T\ntracts','G/C\ntracts','2 or 4','5, 7, 8','3','6 or 9','Arrays']; q=EK[EK.exp>=10]
+fig=plt.figure(figsize=(nf.W,154*nf.MM)); rng=np.random.default_rng(2); a=fig.add_axes([.085,.60,.40,.335]); order_=['A/T tract','G/C tract','2 or 4 bp unit','5, 7 or 8 bp unit','3 bp unit','6 or 9 bp unit','array']; lab_=['A/T\ntracts','G/C\ntracts','2 or 4','5, 7, 8','3','6 or 9','STR\nloci']; q=EK[EK.exp>=10]
 for i,l in enumerate(order_):
     for d,mt_,c_,mk_ in ((-.19,True,nf.MAG,'^'),(.19,False,nf.FIN,'o')):
         v_=np.sort(q[(q['repeat']==l)&(q.metabolism==mt_)].ratio.clip(.03)); a.plot(i+d+(np.arange(len(v_))%7-3)*.035,v_,mk_,ms=1.9,mfc='none',mec=c_,mew=.45,alpha=.9); a.plot([i+d-.15,i+d+.15],[np.median(v_)]*2,color=nf.INK,lw=1.3,zorder=5)
@@ -11,6 +11,6 @@ P=load('gene_screen_details')['pathways']; P=P[P.source.isin(['KEGG pathway','KE
 c=fig.add_axes([.15,.09,.29,.30]); ty=['A/T tract','G/C tract','2 or 4 bp unit','3 bp unit','6 or 9 bp unit']; tl=['A/T tracts','G/C tracts','2 or 4 bp units','3 bp units','6 or 9 bp units']; yb=np.arange(5)[::-1]
 for g_n,c_,m_,d in (('often essential',nf.FIN,'o',.15),('rarely essential',nf.MAG,'^',-.15)): q=ES[ES.genes==g_n].set_index('repeat').loc[ty]; nf.forest(c,q.head_on_over_codirectional,q.lo,q.hi,yb+d,c_,m_,label=g_n+' genes',fill=((q.lo>1)|(q.hi<1)).values)
 nf.logt(c,'x',[.8,1,1.2,1.5]); c.set_xlim(.72,1.62); c.axvline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); c.set_yticks(yb,tl); c.tick_params(axis='y',length=0); c.set_xlabel('Repeats, head-on / co-directional genes'); c.legend([Line2D([],[],marker='o',color=nf.FIN,ms=3,lw=.8),Line2D([],[],marker='^',color=nf.MAG,ms=3,lw=.8)],['often essential','rarely essential'],loc='lower left',bbox_to_anchor=(0,1.0),ncols=2); c.set_ylim(-.5,4.5)
-e=fig.add_axes([.745,.09,.24,.30]); x=LP0.merge(LPa,on='name',suffixes=('','_a')); e.plot([.4,4],[.4,4],color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); e.plot(x.late_early,x.late_early_a,'o',ms=2.8,mfc='none',mec=nf.FIN,mew=.6); nf.logt(e,'x',[.5,1,2]); nf.logt(e,'y',[.5,1,2]); e.set_xlim(.45,3); e.set_ylim(.45,3); e.set_xlabel('Pathway genes, late / early,\nall 2,244 chromosomes'); e.set_ylabel('Same, 1,578 chromosomes\nwith agreeing origin')
+e=fig.add_axes([.62,.09,.355,.30]); x=LP0.merge(LPa,on='name',suffixes=('','_a')); e.plot([.4,4],[.4,4],color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); e.plot(x.late_early,x.late_early_a,'o',ms=2.8,mfc='none',mec=nf.FIN,mew=.6); nf.logt(e,'x',[.5,1,2]); nf.logt(e,'y',[.5,1,2]); e.set_xlim(.45,3); e.set_ylim(.45,3); e.set_xlabel('Pathway genes, late / early,\nall 2,244 chromosomes'); e.set_ylabel('Same, 1,578 chromosomes\nwith agreeing origin')
 for l_,x_,y_ in (('a',.006,.975),('b',.505,.975),('c',.006,.43),('d',.505,.43)): fig.text(x_,y_,l_,fontsize=8,fontweight='bold',va='center')
 finish(fig,'Supplementary_Figure_15_kegg_essential')

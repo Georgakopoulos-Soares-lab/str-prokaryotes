@@ -5,8 +5,8 @@ K=load('gene_screen_details'); R=K['repair']; HH=212; fig=plt.figure(figsize=(15
 def ax_(x,y,w,h): return fig.add_axes([x/W,1-(y+h)/HH,w/W,h/HH])
 sy=list(dict.fromkeys(R.system)); q=R.set_index(['y','gene']); pos={}; y=0; mid=[]
 for s in sy: g=list(dict.fromkeys(R[R.system==s].gene)); t0=y; [pos.__setitem__(k,y+i) for i,k in enumerate(g)]; y+=len(g); mid.append((s,(t0+y-1)/2,t0)); y+=.7
-top,h=20,181; a=ax_(62,top,42,h); z=q.loc['y_arrays'].loc[list(pos)]; nf.forest(a,2**z.b,2**(z.b-1.96*z.s),2**(z.b+1.96*z.s),list(pos.values()),nf.FIN,'o',fill=(z.q<.05).values,ms=3)
-nf.logt(a,'x',[.5,.7,1,1.4,2]); a.set_xlim(.45,2.4); one(a); a.set_ylim(y-.6,-.8); pl=('type I RM','relaxase','transposase','integrase'); a.set_yticks(list(pos.values()),[k if k in pl else it(k.replace(' pilus',''))+(' pilus' if 'pilus' in k else '') for k in pos]); a.tick_params(axis='y',length=0); a.set_xlabel('Arrays in species with the gene\nrelative to species without it')
+top,h=20,181; a=ax_(56,top,46,h); z=q.loc['y_arrays'].loc[list(pos)]; nf.forest(a,2**z.b,2**(z.b-1.96*z.s),2**(z.b+1.96*z.s),list(pos.values()),nf.FIN,'o',fill=(z.q<.05).values,ms=3)
+nf.logt(a,'x',[.5,.7,1,1.4,2]); a.set_xlim(.45,2.4); one(a); a.set_ylim(y-.6,-.8); pl=('type I RM','relaxase','transposase','integrase'); a.set_yticks(list(pos.values()),[k if k in pl else it(k.replace(' pilus',''))+(' pilus' if 'pilus' in k else '') for k in pos]); a.tick_params(axis='y',length=0); a.set_xlabel('STR loci in species with the gene\nrelative to species without it')
 import textwrap
 for i,(s,m,t0) in enumerate(mid):
     fig.text(3/W,1-(top+h*(m+.8)/(y+.2))/HH,textwrap.fill(s.replace('defence','defense').replace('and translesion synthesis','and translesion synthesis'),20),fontsize=6,va='center',color='#5F5F5F')

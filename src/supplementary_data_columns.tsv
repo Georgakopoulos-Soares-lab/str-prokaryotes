@@ -1,0 +1,1328 @@
+type	Type of assembly
+contigs_per_Mb	Contigs per megabase of the drafts; empty, all drafts
+cls	Repeat class or gene class
+species	Species; in sheets with counts, number of species
+genomes	Number of genomes
+ratio	Observed divided by expected, or first group divided by second, as named in the Contents sheet
+lo	Lower limit of the 95% interval
+hi	Upper limit of the 95% interval
+low	Lower limit of the 95% interval
+high	Upper limit of the 95% interval
+model	Term tested, or whether the family was tested alone or with the others (joint)
+log2_effect	Effect on the log2 scale
+se	Standard error of the effect
+se_model	Standard error from the mixed model
+se_clade	Standard error that is robust to dependence within orders
+z_model	Effect divided by se_model
+z_clade	Effect divided by se_clade
+p_clade	P-value from se_clade
+lambda	Pagel's lambda, strength of the phylogenetic signal
+lam	Pagel's lambda, strength of the phylogenetic signal
+pagel_lambda	Pagel's lambda, strength of the phylogenetic signal
+fold	Fold change (2 to the power of the log2 effect)
+outcome	Repeat measure that is explained
+trait	Trait tested
+fold_per_10C	Fold change per 10 °C of growth temperature
+layer	Type of assembly
+median_arrays	Median number of STR arrays
+share_none	Share of species without an array
+median_excess	Median of observed over expected STRs
+arr_fold	Arrays relative to the average species of the same genome size and GC content
+oe_fold	Observed over expected STRs relative to the average species of the same genome size and GC content
+mean_Drafts	Mean adjusted log2 array content, drafts
+mean_Complete	Mean adjusted log2 array content, complete genomes
+size_Drafts	Number of species, drafts
+size_Complete	Number of species, complete genomes
+sem_Drafts	Standard error of the mean, drafts
+sem_Complete	Standard error of the mean, complete genomes
+n	Number of species, genomes, isolates or loci in the test
+beta	Regression coefficient, log2 scale
+sd	Standard deviation of the predictor
+p	P-value, two-sided and not corrected
+q	False discovery rate (Benjamini-Hochberg)
+subset	Species in the test
+domain	Domain of life; in sheets on gene clusters, Pfam domain
+phylum	Phylum
+order	Taxonomic order
+order@10	Taxonomic order; in Class_rules, order in which the rules are applied
+unit	Sequence of the repeat unit, or its length in bp
+copies	Number of repeat units; in sheets on families, number of gene copies
+arrays	STR arrays (5-9 bp units, at least four copies)
+survival	Share of repeats with at least this number of units, each species weighted equally
+survival_sim	The same in simulated sequence
+per_species	Mean number per species
+sim_per_species	The same in simulated sequence
+raw_obs	Number of repeats before weighting by species
+bases	A/T or G/C
+share_longer	Share of variable repeats whose rare allele is longer
+divergence_proxy	Proxy for the genetic distance between genomes of the species
+o_mono	Variable single-base tracts, observed
+e_mono	Variable single-base tracts, expected
+o_short	Variable repeats of 2-4 bp units, observed
+e_short	Variable repeats of 2-4 bp units, expected
+o_long	Variable repeats of 5-9 bp units, observed
+e_long	Variable repeats of 5-9 bp units, expected
+lacks_mutS_or_mutL	1, the species lacks mutS or mutL
+has_nucS	1, the species has nucS
+units_common_allele	Units in the commonest allele
+tract_bp	Length of the single-base tract in bp
+observed	Repeats observed
+expected	Repeats expected
+species_with	Number of species with the gene, or with the repeat
+class	Class of repeat, plasmid or gene
+tracts	Number of repeats
+variable	Repeat varies between strains (true/false), or number that vary
+share	Share (0-1)
+unit_bp	Length of the repeat unit in bp
+measure	Repeat measure
+plasmid_repeats	Repeats counted on plasmids
+part	Part of the analysis
+plasmids	Number of plasmids
+dens	Repeats per Mb on plasmids relative to chromosomes of the same species
+dens_lo	Lower 95% limit of dens
+dens_hi	Upper 95% limit of dens
+dens_p	P-value of dens
+oe	Observed over expected repeats on plasmids relative to chromosomes
+oe_lo	Lower 95% limit of oe
+oe_hi	Upper 95% limit of oe
+oe_p	P-value of oe
+grouping	Property by which the plasmids are grouped
+genera	Number of genera
+n_present	Number of species with the gene
+cr	Standard error that is robust to dependence within orders
+p0	P-value from the model's own standard error
+pr	P-value from the larger of the two standard errors
+name	Name of the gene family, process, pathway or cluster
+p_inflation_corrected	P-value after correction for inflation of the test statistic
+q_inflation_corrected	False discovery rate after correction for inflation
+p_draft	P-value in species known only from drafts
+se_combined	Standard error of the combined effect
+replicated	True, same direction and significant in complete genomes and in drafts
+t_prot	t statistic in Pseudomonadota
+p_prot	P-value in Pseudomonadota
+t_oth	t statistic in the other phyla
+p_oth	P-value in the other phyla
+replicated_across_phyla	True, significant in the same direction in Pseudomonadota and in the other phyla
+n_present_new	Number of species with the gene among those known only from drafts
+beta_draft	Regression coefficient in drafts
+sd_new	Standard deviation of the predictor in drafts
+sed	Standard error of beta, robust to dependence within orders
+beta_combined	Coefficient combined over complete genomes and drafts
+p_combined_corrected	P-value of the combined effect after correction for inflation
+q_combined_corrected	False discovery rate of the combined effect
+robust	True, passes in the combined analysis and in both parts
+se_clade_robust	Standard error that is robust to dependence within orders
+p_ordinary	P-value from the model's own standard error
+p_clade_robust	P-value from the robust standard error
+id	Gene Ontology number
+t_pseudomonadota	t statistic in Pseudomonadota
+p_pseudomonadota	P-value in Pseudomonadota
+t_other_phyla	t statistic in the other phyla
+p_other_phyla	P-value in the other phyla
+cohort	Set of species
+se_draft	Standard error in drafts
+gene_class	Functional class of the gene
+obs	Observed number
+exp	Expected number
+exp@13	Expansions
+con	Contractions
+z	Effect divided by its standard error
+orders	Number of taxonomic orders
+genus	Genus
+genome	Genome accession
+rep	Repeat type; in Unnamed_beside_arrays, representative protein of the cluster
+rep@8	Representative protein of the cluster
+up	Share of orders in which the ratio is above 1
+asm	Assembly accession
+neighbours	Number of gene neighbors compared
+fhb	Number of TIGR02436 genes
+protein	Protein accession
+upstream_neighbor	Product of the gene before
+downstream_neighbor	Product of the gene after
+same_strand_both	True, both neighbors lie on the strand of the gene
+gap_upstream_bp	Bases to the gene before
+gap_downstream_bp	Bases to the gene after
+gene_bp	Length of the gene in bp
+pairing_score	Score of the best pairing between the 150 bp on either side of the gene
+hairpin_pairs	Base pairs in that pairing
+hairpin	True, the score reaches the threshold for a hairpin
+arrays_upstream	STR arrays in the arm before the gene (unit x copies)
+arrays_downstream	STR arrays in the arm after the gene (unit x copies)
+test	Test
+relative_without	Related genome without the gene
+alignment_score	Similarity of the flanks (0-1)
+inserted_bp	Bases inserted relative to the genome without the gene
+start_minus_hairpin_start	Start of the insertion minus start of the hairpin, bp
+end_minus_hairpin_end	End of the insertion minus end of the hairpin, bp
+empty_gap_bp	Bases between the two neighbors where the gene is absent
+chain	Protein Data Bank entry and chain
+cath_superfamily	CATH superfamily
+molecule	Name in the Protein Data Bank
+tm_2gsc	TM-score to 2GSC
+tm_2rld	TM-score to 2RLD
+tm_mean	Mean of the two TM-scores
+Lineage	Taxonomy as given by the genome catalogue
+Genome_type	Isolate or metagenome-assembled genome (MAG)
+Completeness	Completeness in %
+Contamination	Contamination in %
+genome_bp	Size of the genome in bp
+gc_fraction	GC content (0-1)
+avd_copies	Number of TIGR02436 genes
+flanks_complete	True, 150 bp are present on both sides
+species_genome	Representative genome of the species
+share_with_gene	Share of genomes or assemblies with the gene
+share_with_gene_near_complete	Share of near-complete genomes with the gene
+near_complete_genomes	Number of near-complete genomes
+share_of_commonest_cluster	Share of genomes with the commonest protein cluster of the family
+gene_clusters	Protein clusters of the family in the species
+mean_copies_near_complete	Mean number of copies in near-complete genomes
+study	Study accession
+assembly_bp	Size of the metagenome assembly in bp
+contig_bp_read	Bases in the contigs that were read
+genes_predicted	Genes predicted
+genome_equivalents	Number of genomes estimated from single-copy marker genes
+side	up, before the gene; dn, after the gene
+arm_bp	Length of the arm in bp
+whole_arm_in_contig	True, the contig holds the whole arm
+sample	Sample accession
+upstream_gene	Gene before the insertion site
+downstream_gene	Gene after the insertion site
+inserted	Genomes with the insertion
+not_inserted	Genomes without the insertion
+share_copies_with_arms	Share of gene copies with hairpin arms
+share_with_arms	The same as the mean over genera
+near	Copies with an STR array within 300 bp
+testable_copies	Copies whose neighbors could be found in a relative without the gene
+testable_genera	Genera with testable copies
+share_inserted_copies	Share of testable copies whose neighbors are adjacent in the relative
+share_inserted	The same as the mean over genera
+contexts	Different pairs of neighbors in which the gene was found
+mobile	True, transposase, integrase or other known mobile element
+sign	ins, inserted between neighbors; hp, hairpin arms; ar, array within 300 bp
+gap_before_bp	Bases to the gene before
+gap_after_bp	Bases to the gene after
+gene_before_same_strand	True, the gene before lies on the same strand
+gene_after_same_strand	True, the gene after lies on the same strand
+hairpin_score	Score of the best pairing between the two sides
+pairs	Base pairs in that pairing
+bases_before_gene	Bases of STR arrays before the gene
+bases_after_gene	Bases of STR arrays after the gene
+product_before	Product of the gene before
+product_after	Product of the gene after
+array_beside	True, an STR array lies within 300 bp
+gap_empty	Bases between the neighbors where the gene is absent
+start_minus_hp	Start of the insertion minus start of the hairpin, bp
+end_minus_hp	End of the insertion minus end of the hairpin, bp
+near_genera	Genera with a copy beside an array
+d	Distance between the flanks in the assembly, bp
+reads	Reads that span both flanks
+common	Commonest distance in the reads, bp; -1, no read
+exact	Reads with exactly the distance of the assembly
+hits	Independent changes; in sheets on evolved clones, mutations
+genes	Number of genes
+units	Number of repeat units; in Unnamed_beside_arrays, unit lengths of the arrays in bp
+assembly	Assembly accession
+organism	Organism name
+kind	Kind of test or of group
+agree	True, the reads agree with the assembly
+locus_tag	Locus tag of the reference genome
+set	Set of species, genomes, or isolates
+length	Length in bp
+site	Body site or site of infection
+contigs	Number of contigs
+family	Protein family, or taxonomic family
+gene	Gene
+bp	Length in bp
+group	Group that is compared
+cluster	Protein cluster; in sheets on isolates, cluster of related isolates at NCBI Pathogen Detection
+b	Regression coefficient (standard deviations per standard deviation or per gene)
+system	Repair or exchange system
+species_with_gene	Number of species with the gene
+log2_effect_complete	Effect in complete genomes, log2 scale
+log2_effect_draft	Effect in drafts, log2 scale
+species_with_gene_complete	Species with the gene, complete genomes
+species_with_gene_draft	Species with the gene, drafts
+families_as_covariate	yes, adjusted for the content of other gene families
+share_of_complete_genomes	Share of species with the gene, complete genomes
+share_of_new_species	Share of species with the gene, species known only from drafts
+product_names	Product names counted as the gene
+se_complete	Standard error in complete genomes
+effect_log2	Effect on the log2 scale
+n_species	Number of species with the family
+pattern	Regular expression matched against the product name
+gap	Direction of the two flanking genes
+what	Repeat or gene that is counted
+how	Reference: per Mb or relative to local base composition
+late_early	Rate in the late-replicating third divided by the early third
+median_doubling_h	Median predicted doubling time in hours
+variable_tracts	Repeats that vary within species
+share_of_first_arm	Length of one replication arm as a share of the chromosome
+skew_difference	Difference in GC skew between the two arms
+skew_z	The same divided by its standard error
+relative_distance_dnaA_origin	Distance between the origin found and dnaA, as a share of the chromosome
+used	True, included in the analysis
+process_id	Gene Ontology number
+pathways	Broad pathway or pathways to which it was assigned
+share_codirectional	Share of genes read along with replication
+share_lo	Lower 95% limit of that share
+share_hi	Upper 95% limit of that share
+ratio_same_position_and_strand	Observed over expected when compared at the same chromosome position and strand
+late_over_early	Late third divided by early third
+head_on_over_codirectional	Rate in genes read against replication divided by genes read along with it
+head_on_over_codirectional_same_family	The same within gene families
+lo_f	Lower 95% limit within gene families
+hi_f	Upper 95% limit within gene families
+le_lo	Lower 95% limit of late_over_early
+le_hi	Upper 95% limit of late_over_early
+late_over_early_same_family	Late over early third within gene families
+lf_lo	Lower 95% limit within gene families
+lf_hi	Upper 95% limit within gene families
+control	Reference: per coding base or relative to base composition
+metabolism	True, metabolic pathway
+kegg_groups	KEGG orthology groups
+genes_in_panel	Genes with this product in the species panel
+subunit	Subunit of the restriction-modification system
+species_with_product	Species with a gene of this product in the essentiality data
+species_where_essential	Species in which it is essential
+distance_as_share_of_chromosome	Distance between our origin and that of DoriC, as a share of the chromosome
+leading	Share of genes read along with replication
+l_lo	Lower 95% limit of that share
+l_hi	Upper 95% limit of that share
+proteome	UniProt code of the species
+uniprot	UniProt accession
+first_residue	First residue encoded by the repeat
+last_residue	Last residue encoded by the repeat
+protein_length	Residues in the protein
+mean_confidence	Mean AlphaFold confidence (pLDDT) of the encoded residues
+flexible	True, mean confidence below 70
+encoded_residues	Residues encoded by the repeat
+varies_between_strains	1, the repeat varies between strains; 0, it does not; empty, not known
+unit_numbers	Unit numbers found between strains
+expected_from_all_residues	Share expected from all residues of the same proteins
+rlo	Lower 95% limit of the ratio
+rhi	Upper 95% limit of the ratio
+varies	Variable or stable between strains
+median_unit_bp	Median unit length in bp
+share_frame_shifting	Share of arrays whose unit is not a multiple of three
+median_copies	Median number of units
+median_gene_bp	Median length of the gene in bp
+median_position	Median position in the gene (0 start, 1 end)
+top_order	Share of arrays from the commonest taxonomic order
+per100	Arrays per 100 copies of the gene
+share_histidine	Share of histidine among the residues encoded by the arrays
+share_His_Asp_Glu	Share of histidine, aspartate and glutamate
+obs_cons	Repeats in conserved gene families
+share_up	Share of genera in which the ratio is above 1
+x	Weighted number of repeats in accessory genes (numerator of ratio)
+y	Weighted number of repeats in conserved genes at equal length (denominator of ratio)
+clus	Protein identity used for clustering, %
+acc_per_genome	Repeats in accessory genes per genome
+core_per_genome	Repeats in core genes per genome
+acc_clusters	Accessory gene clusters
+core_clusters	Core gene clusters
+acc_share	Share of coding sequence in accessory genes
+raw12	Ratio per base in a sample of up to 12 genomes
+adj12	The same relative to the number expected from base composition
+oa	Repeats in accessory genes of that sample
+oc	Repeats in core genes of that sample
+mean_units	Mean number of units
+core_at_80	True, core gene when clustered at 80% identity
+core_at_50	True, core gene when clustered at 50% identity
+predictor	Predictor
+fold_per_sd	Fold change per standard deviation of the predictor
+repeat	Type of repeat
+origin	Position of the origin of replication in bp; in sheets on isolates, number of the independent origin
+origin@15	Number of the independent origin
+origin@16	Number of the independent origin
+origin@13	Position of the origin of replication in bp
+terminus	Position of the terminus in bp
+strains	Number of strains
+difference_between_frames	Largest difference in the share of intact genes between reading frames
+pathway	Pathway
+case	Species of the case study
+process	Gene Ontology process
+product	Product of the gene
+locus	Locus tag or identifier of the repeat
+repeat_type	Type of repeat
+alleles	Number of different lengths
+core	Number of core genes
+loci	Number of repeat loci
+var_gene	Variable loci within genes
+switched	Loci whose reading frame decides whether the gene is intact
+tested_for_switching	Loci tested for that
+species_set	Species of the case study
+strains_with_locus	Strains in which the repeat could be read
+distinct_lengths	Number of different lengths
+share_of_commonest	Share of strains with the commonest length
+min	Smallest number of units
+max	Largest number of units
+mean	Mean number of units
+share_in_gene	Share of strains in which the repeat lies in a gene
+share_intact	Share of strains in which the gene is intact
+distance_from_origin	Distance from the origin (0) to the terminus (1)
+right_arm	True, on the arm to the right of the origin
+in_gene	True, within a gene
+median_d_variable	Median distance from the origin, variable loci
+median_d_stable	Median distance from the origin, stable loci
+share_on_right_arm	Share of variable loci on the right arm
+chromosome	Accession of the chromosome
+arm	Length of one replication arm as a share of the chromosome
+dnaA_distance	Distance between the origin and dnaA, as a share of the chromosome
+variable_in_genome	Variable loci placed on this chromosome
+variable_all	All variable loci of the species
+coverage_read	Mean depth of the reads used
+megabytes_read	Megabytes downloaded
+spanning_reads	Reads that span the repeat
+commonest_length_in_reads	Commonest length in the reads, bp
+long_reads_only_over_short_reads	Lengths found in one genome only: long reads alone relative to genomes with short reads
+strain	Strain or genome
+unit_length	Length of the repeat unit in bp
+repeat_class	Type of repeat
+position	Position in the reference genome in bp
+run	Accession of the sequencing run
+length_in_assembly	Repeat length in the assembly, bp
+species_with_complete	Species with the family, complete genomes
+p_complete	P-value in complete genomes
+species_with_draft	Species with the family, drafts
+effect_combined	Effect combined over complete genomes and drafts
+pred	Predictor
+raw	Coefficient before scaling
+rawse	Standard error before scaling
+h2	Share of variance explained by ancestry
+infl	Inflation of the test statistic over all accessory families
+tested	Families tested in the species
+ngenes	Number of families with the same presence pattern
+changes	Gains and losses of the family on the tree
+freq	Share of strains with the family
+inflation	Inflation of the test statistic
+p_combined	P-value of the combined effect
+effect_complete	Effect in complete genomes, log2 scale
+effect_draft	Effect in drafts, log2 scale
+passes	True, meets all criteria given in Methods
+k	Length of the repeat unit in bp
+k@12:Classes_within	Species combined
+pos@12:Classes_within	Species in which the effect is positive
+pos	Position in the reference genome in bp
+clone	Clone
+pop	Population
+time	Generations
+snp	Point mutations
+homopolymer_changes	Length changes of single-base tracts
+longer_unit_changes	Changes of repeats with units of 2 bp or more
+other_small_indels	Small insertions and deletions outside STRs
+expansions	Changes that added units
+contractions	Changes that removed units
+repair_status	MMR+, mismatch repair intact; MMR-, lost; mutT, other mutator
+repeat_changes	All STR changes
+phase	Repair status of the phase
+t0	First generation of the phase
+t1	Last generation of the phase
+gens	Generations in the phase
+nlast	Clones sampled at the last time point
+repeat_changes_per_genome	STR changes per genome
+mono	Changes of single-base tracts
+multi	Changes of longer units
+repeat_changes_per_10k_gen	STR changes per genome per 10,000 generations
+point_mutations_per_10k_gen	Point mutations per genome per 10,000 generations
+ancestral_copies	Units in the ancestor
+ancestral_tract_bp	Length in the ancestor, bp
+tract_start0	Start of the repeat in the ancestor (first base is 0)
+tract_end	End of the repeat
+copy_change	Units gained (+) or lost (-)
+isSTR	True, the change lies in an STR
+n_clones	Clones with the change
+repair_status_of_carriers	Repair status of the clones with the change
+first_generation	First generation at which it was seen
+tracts_changed	Repeats changed
+populations	Populations with a change
+all_changes_including_later_steps	Changes including repeated changes of the same repeat
+COG_category	COG category
+cat	COG category
+e	End of the repeat
+mid	Middle of the repeat
+cod	True, within a coding sequence
+at	True, A/T tract
+L	Length of the tract in the ancestor, bp
+populations_hit	Repair-deficient populations with a change
+definition	Definition of the rate that was varied
+lost_median	Median rate, repair lost
+lost_min	Lowest rate, repair lost
+lost_max	Highest rate, repair lost
+intact_median	Median rate, repair intact
+intact_min	Lowest rate, repair intact
+intact_max	Highest rate, repair intact
+exact_permutation_p	Exact permutation p-value
+label	Name
+s	Start of the repeat in the reference genome, bp
+len	Length of the repeat, bp
+file	Assembly file
+org	Species
+acc	Accession of the chromosome
+nrec	Sequences in the file
+ncds	Coding sequences
+dmin	Largest contraction, bp
+dmax	Largest expansion, bp
+mode	Commonest length, bp
+dist	Lengths found and number of strains with each
+poly	True, the length varies
+copies_commonest	Commonest number of units
+isolates_with_change	Isolates with another number of units
+median_snp_distance	Median distance to the relatives in single-nucleotide differences
+mic_with_change	Geometric mean MIC of the isolates with the change, mg per litre
+mic_relatives	Geometric mean MIC of their closest relatives, mg per litre
+ENA_SAMPLE	Accession of the sample
+UNIQUEID	Isolate identifier of the CRyPTIC consortium
+tract	State of the repeat
+pump	State of the pump genes mmpS5 and mmpL5
+copies_of_C	Cytosines in the glpK repeat
+origins_in_tract	Independent frameshifts inside the tract
+origins_elsewhere	Independent frameshifts in the rest of the gene
+pct_events	Frameshifts in the tract, % of all
+pct_length	Length of the tract, % of the gene
+change	Direction of the change: any, longer or shorter, or named change
+drug	Drug
+origins	Number of independent origins
+isolates	Number of isolates
+resistant	Resistant isolates
+log2_mic	Mean log2 MIC of the isolates of this origin
+log2_mic_relatives	Mean log2 MIC of their closest relatives
+lower_in	Origins in which the MIC is lower than in the relatives
+cervix_changed	Cervical isolates with the change
+cervix_unchanged	Cervical isolates without it
+other_changed	Isolates from other sites with the change
+other_unchanged	Isolates from other sites without it
+odds_ratio	Mantel-Haenszel odds ratio
+isolate	Isolate or run
+Reference	Publication
+Origin	Site of infection
+mtrC_GC_copies	GC units in the mtrC repeat
+mtrC_state	Intact or changed reading frame of mtrC
+farA_T_copies	Thymines in the farA tract
+farA_state	Intact or changed reading frame of farA
+in_site_test	True, used in the test of infection site
+share_with_usual_length	Share of genomes with the usual length
+origins_of_loss	Independent losses of a unit
+origins_of_gain	Independent gains of a unit
+mucA_G_copies	Guanines in the mucA repeat
+other_GC_tracts_changed	Other G/C tracts that differ from the closest genome
+distance_to_closest	Jaccard distance to the closest genome
+copies_PAO1	Units in the reference genome PAO1
+origins_tested	Origins with closest relatives of the usual length
+share_cystic_fibrosis	Share from cystic fibrosis among isolates with the change
+share_in_relatives	The same among their closest relatives
+diff	Difference between the two shares
+origins_of_loss_chronic_lung	Independent losses of a base, chronic lung infection
+origins_of_loss_other	Independent losses of a base, other isolates
+origins_of_gain_chronic_lung	Independent gains of a base, chronic lung infection
+origins_of_gain_other	Independent gains of a base, other isolates
+genomes_with_loss_chronic_lung	Genomes with the loss, chronic lung infection
+genomes_with_loss_other	Genomes with the loss, other isolates
+genomes_read_chronic_lung	Genomes in which the repeat was read, chronic lung infection
+genomes_read_other	Genomes in which the repeat was read, other isolates
+origins_of_loss_chronic_few_other_changes	Losses in chronic lung infection among genomes with at most two other changed G/C repeats
+origins_of_loss_other_few_other_changes	The same in other isolates
+projects	Sequencing projects with the loss
+isolates_with_loss	Isolates with the loss
+other_changed_GC_repeats	Other G/C repeats that differ from the closest genome
+biosample	BioSample accession
+project	BioProject accession
+country	Country
+usual_copies	Usual number of units
+source	Source of the isolate; in sheets on functions, source of the group
+collection_date	Date of collection as recorded
+carbapenemase	Type of carbapenemase
+ompK36_loop3	State of loop 3 of OmpK36
+duplication	True, one of the three tandem duplications in loop 3; in tables, group compared
+susceptibility	Susceptibility as recorded at NCBI (S, I, R by drug)
+acrR_bases	Bases in the acrR repeat (usual, 6)
+adeN_bases	Bases in the adeN repeat (usual, 6)
+enzyme	Type of carbapenemase
+year	First year of the two-year bin
+with_duplication	Genomes with the duplication
+OR	Odds ratio, stratified by carbapenemase type
+n_dup	Isolates with the duplication
+n_none	Isolates without it
+OR_study	Odds ratio, stratified by carbapenemase type and project
+lo_study	Lower 95% limit
+hi_study	Upper 95% limit
+p_study	P-value
+lineages	Independent lineages
+own	Share resistant in the lineages
+relatives	Share resistant in their closest relatives
+p_lineages	P-value, sign-flip test over lineages
+relative_position_in_gene	Position in the gene (0 start, 1 end)
+independent_losses	Independent losses of a unit
+independent_gains	Independent gains of a unit
+genomes_with_loss	Genomes with a loss
+genomes_with_gain	Genomes with a gain
+genomes_read	Genomes in which the repeat was read
+rel	Share resistant in the closest relatives
+nref	Isolates with the usual length
+shareref	Share resistant among isolates with the usual length
+place	Direction of the change and position of the repeat
+share_invasive_changed	Share from invasive disease among isolates with the change
+share_invasive_relatives	The same among their closest relatives
+p_after_genomic_control	P-value after genomic control
+fin_k	Complete genomes with the change
+fin_n	Complete genomes read
+fin	Share of complete genomes with the change
+fin_low	Lower 95% limit
+fin_high	Upper 95% limit
+dra_k	Draft genomes with the change
+dra_n	Draft genomes read
+dra	Share of draft genomes with the change
+dra_low	Lower 95% limit
+dra_high	Upper 95% limit
+lineage	Number of the lineage
+read_counts_by_length	Number of reads for each repeat length in bp
+confirmed	True, the reads show the length of the assembly
+n_complete	Species with the family, complete genomes
+n_draft	Species with the family, drafts
+families	Gene families in the group
+log2_effect_per_family	Effect per family present, log2 scale
+z_calibrated	z after calibration on random sets of families
+p_random_sets	Share of random sets with an effect at least as strong
+repeats	Number of repeats
+repeats@18	Number of repeats, or repeats included (all)
+genomes_compared	Comparisons of a genome with its closest relatives, summed over repeats
+losses	Recent losses of a unit
+gains	Recent gains of a unit
+losses_per_10000	Losses per 10,000 comparisons
+losses_low	Lower 95% limit
+losses_high	Upper 95% limit
+gains_per_10000	Gains per 10,000 comparisons
+gains_low	Lower 95% limit
+gains_high	Upper 95% limit
+share_of_gains	Gains as a share of all changes
+share_low	Lower 95% limit of the share
+share_high	Upper 95% limit of the share
+expected_losses	Losses expected from type and length of the repeats
+expected_gains	Gains expected from type and length of the repeats
+ratio_low	Lower 95% limit of the ratio
+ratio_high	Upper 95% limit of the ratio
+ratio_losses	Losses, observed over expected
+ratio_gains	Gains, observed over expected
+balance	Gains relative to losses, divided by the value expected
+balance_low	Lower 95% limit of the balance
+balance_high	Upper 95% limit of the balance
+p_balance	P-value of the balance
+species_above_1	Species in which the ratio is above 1
+species_compared	Species compared
+q_balance	False discovery rate of the balance
+observed_over_expected	Recent changes, observed over expected
+expected_changes	Changes expected
+tag	Locus tag of the reference genome
+start	Start of the repeat in the reference genome, bp
+usual_units	Usual number of units
+position_in_gene	Position in the gene (0 start, 1 end)
+q_losses	False discovery rate, more losses than expected
+q_gains	False discovery rate, more gains than expected
+q_direction	False discovery rate, balance of gains and losses
+direction	Direction in which the repeat changes more often than expected
+assembly_size	Size of the assembly in bp
+ompK35_gene	What the alignment shows: intact, truncated, interrupted, absent_flanks (deleted), start_lost, insertion, contig_edge or not_found
+ompK35_residues_or_span	Residues before the first stop codon / residues of the intact protein; for a broken gene, first and last aligned base
+OmpK35	intact, lost or unclear
+OmpK35_truncated_AMRFinderPlus	True, AMRFinderPlus calls a truncation
+ompK36_gene	As ompK35_gene, for ompK36
+ompK36_residues_or_span	As ompK35_residues_or_span, for ompK36
+OmpK36	full length, truncated or unclear
+ompK36_loop3_residues	Residues between PEF and Y in loop 3
+porin_mutations_AMRFinderPlus	Porin mutations called by AMRFinderPlus
+Carbapenemase	Type of carbapenemase
+ompK36	Group: with or without the duplication
+Resistant	Resistant isolates
+Tested	Isolates with a result
+Percent	Resistant isolates, %
+Lower_95	Lower limit of the 95% interval
+Upper_95	Upper limit of the 95% interval
+Drug	Drug
+Compared_within_the_same	Strata of the Mantel-Haenszel estimate
+Odds_ratio	Mantel-Haenszel odds ratio
+Isolates	Isolates in informative strata
+With_duplication	Of these, isolates with the duplication
+Comparison	Comparison
+Isolates_in_informative_strata	Isolates in strata that hold both groups
+With_the_feature	Of these, isolates with the feature tested
+Relatives_matched_on	What the relatives had in common with the lineage
+Lineages	Number of lineages
+Isolates_with_duplication	Isolates with the duplication in these lineages
+Resistant_with_duplication	Mean share resistant in the lineages
+Resistant_closest_relatives	Mean share resistant in their closest relatives
+Difference	Difference between the two
+P_sign_flip	P-value, sign-flip test
+No_truncation_called_by_AMRFinderPlus	Isolates without a truncation call
+Truncation_called_by_AMRFinderPlus	Isolates with a truncation call
+isolates_in_lineage	Isolates in the lineage (0, isolate drawn at random among those with the usual length)
+length_in_assembly_bp	Length of the repeat in the assembly, bp (ompK36, length between two fixed flanks)
+reads_across	Reads that contain the whole repeat between exact flanks
+reads_with_that_length	Reads that show the length found in the assembly
+reads_by_length	Number of reads for each length in bp
+confirmed@20	Lineages: whether the commonest length in the reads is that of the assembly (empty, fewer than five reads); summary: number of such lineages
+with_a_run	Lineages for which an Illumina run could be read
+with_five_or_more_reads	Lineages with at least five reads across the repeat
+lineage@20	Number of the independent origin
+group@20	changed, isolates with the changed repeat; usual, isolates with the usual length
+lineages@20	Independent origins, or isolates with the usual length
+reads_searched	Reads searched for the two genes
+reads_used	Reads that share a 31-mer with ompK35, ompK36 or the 500 bp on either side
+duplication_AMRFinderPlus	Duplication in loop 3 recorded at NCBI (AMRFinderPlus)
+OmpK35@20	State of the porin; unclear, gene broken by the end of a contig or altered start
+Set	Isolates compared
+bioproject	Sequencing project
+mbases	Size of the sequencing run, millions of bases
+bases@20	Bases read
+kmers	Different sampled 31-mers (one in 1,500) seen at least twice
+repeats_read	Share of the 2,181 repeats with an accepted length
+repeats_mixed	Share of the 2,181 repeats at which fewer than 80% of reads agree
+median_reads	Median number of reads across a repeat
+mucA@20	Bases in the repeat (usually 5); 0, not readable
+pirA@20	Bases in the repeat (usually 5); 0, not readable
+mexB@20	Bases in the repeat (usually 5); 0, not readable
+used@20	Passed the quality limits and entered the comparison
+readable	Share of isolates in which the length was accepted
+losses_chronic	Independent losses of one base, chronic lung infection
+losses_other	Independent losses of one base, other infections and environment
+gains_chronic	Independent gains of one base, chronic lung infection
+gains_other	Independent gains of one base, other infections and environment
+rank_chronic	Rank of the repeat by independent losses in chronic lung infection
+losses_chronic_assemblies	Independent losses in chronic lung infection in the assemblies (Supplementary Data 16)
+losses_other_assemblies	Independent losses in other isolates in the assemblies (Supplementary Data 16)
+rank	Rank among 2,181 repeats by independent losses in chronic lung infection
+binomial_p	P-value that the share of losses in chronic infection exceeds that at other repeats, one-sided binomial test
+few other changes, chronic	Isolates with the loss among those with at most two other repeats that differ from the closest isolate, chronic lung infection
+few other changes, other	The same for other infections and the environment
+few_p	P-value of Fisher's exact test between the two
+cystic fibrosis, contracted	Isolates that have lost a base, cystic fibrosis
+cystic fibrosis, read	Isolates in which the repeat was read, cystic fibrosis
+bronchiectasis or COPD, contracted	Isolates that have lost a base, bronchiectasis or COPD
+bronchiectasis or COPD, read	Isolates in which the repeat was read, bronchiectasis or COPD
+other infections, contracted	Isolates that have lost a base, other infections
+other infections, read	Isolates in which the repeat was read, other infections
+environment, contracted	Isolates that have lost a base, environment
+environment, read	Isolates in which the repeat was read, environment
+assembly@21	Assembly accession
+bioproject@21	BioProject
+diagnosis@21	Diagnosis recorded for the patient
+cagA@21	present if over half of the first 2,200 bases align
+CT_copies@21	Longest uninterrupted run of CT near the start of oipA
+residues_to_first_stop@21	Codons from the start of oipA to the first stop codon
+counted@21	yes, used in the tests; no, near-identical to another genome of the same study and diagnosis, or not read
+oipA@21	on, reading frame open past the repeat (at least 80 codons); off, closed; not read, start or gene not found
+comparison@21	Diagnoses compared with gastritis or no disease
+model@21	within study, stratified by BioProject; + cagA status, by BioProject and cagA
+OR@21	Odds ratio
+low@21	Lower limit, 95% interval
+high@21	Upper limit, 95% interval
+sabA@21	State of sabA: found by sequence, or by place in the genome if not found that way
+sabA_by_sequence@21	State of the copy most like sabA (HP0725) of strain 26695
+sabA_by_place@21	State of the gene beside the neighbor of sabA
+sabA_CT_copies@21	Copies of CT near the start of sabA
+sabB@21	State of sabB, found in the same way
+sabB_by_sequence@21	State of the copy most like sabB (HP0722) of strain 26695
+sabB_by_place@21	State of the gene beside the neighbor of sabB
+sabB_CT_copies@21	Copies of CT near the start of sabB
+gene@21	Gene name
+copy_found_by@21	How the gene copy was told from its close relatives
+on_in_cases@21	Number on, patients with the disease named
+n_cases@21	Number read, the same group
+on_in_controls@21	Number on, comparison group
+n_controls@21	Number read, comparison group
+n_informative@21	Isolates in strata that contain both groups and both states
+p@21	p-value
+species@21	Species
+repeat@21	Repeat that switches the gene
+patients_or_isolates@21	Patients or isolates of the report
+finding@21	Finding of the report
+reference@21	Reference
+result_here@21	What the public genomes read here show
+locus@21	Locus tag
+product@21	Gene product
+tract@21	Start of the repeat in the reference genome
+on_in_invasive@21	Number on, invasive disease
+n_invasive@21	Number read, invasive disease
+on_in_carriage@21	Number on, carriers
+n_carriage@21	Number read, carriers
+OR_family@21	Odds ratio within study and strain family
+low_family@21	Its lower limit
+high_family@21	Its upper limit
+n_informative_family@21	Isolates in strata that contain both groups and both states
+p_family@21	Its p-value
+OR_country@21	Odds ratio within country and strain family, across studies
+low_country@21	Its lower limit
+high_country@21	Its upper limit
+p_country@21	Its p-value
+q@21	False discovery rate
+q_family@21	Its false discovery rate
+country@21	Country
+isolate_from@21	Group of the patient or carrier
+siaD@21	State of siaD
+lgtG@21	State of lgtG
+hmbR@21	State of hmbR
+nalP@21	State of nalP
+compared@21	Diagnoses compared
+n@21	Number compared
+on_in_cases@21:Other H. pylori switches	Share on, ulcer or cancer
+on_in_controls@21:Other H. pylori switches	Share on, gastritis or no disease
+lo@21	Lower limit, 95% interval
+hi@21	Upper limit, 95% interval
+OR_cagA@21	Odds ratio within study and cagA status
+lo_cagA@21	Its lower limit
+hi_cagA@21	Its upper limit
+p_cagA@21	Its p-value
+patient@21	Patient number in the published cohort
+outcome@21	Programmatic treatment outcome
+outcome_group@21	favorable, cured or completed; unfavorable, died or failed; unknown, lost to follow-up or not evaluated
+Rv0678@21	Class of coding mutation in the follow-up isolate
+mutations_at_follow_up@21	Mutations in at least 10% of reads, by nucleotide of the gene
+run@21	Sequencing run; in Rv0678 patients, the run of identical bases that changed
+locus_tag@21	Locus tag
+unit@21	Repeat unit
+usual_copies@21	Commonest number of copies
+change@21	any, shorter or longer than usual
+patients_with_change@21	Patients whose isolate has the change
+deaths@21	Deaths among them
+z@21	Score test within study
+informative_within_clone@21	Patients in strain families that contain both outcomes and both lengths; empty or 0, no test possible
+z_within_clone@21	Score test within study and strain family
+p_within_clone@21	Its p-value
+q_within_clone@21	Its false discovery rate
+sp@21	kp, K. pneumoniae; pa, P. aeruginosa; ab, A. baumannii; ec, E. coli; sa, S. aureus
+asm@21	Assembly accession
+biosample@21	BioSample
+project@21	BioProject
+death@21	1, patient died
+contig@21	Reference sequence
+pos@21	Position in it
+usual@21	Commonest number of copies
+where@21	gene, upstream or intergenic
+chg_good@21	Patients with a good outcome and another length
+n_good@21	Patients with a good outcome and a readable length
+chg_bad@21	Patients with a poor outcome and another length
+n_bad@21	Patients with a poor outcome and a readable length
+covered@21	Samples with at least 100 readable repeats
+good@21	Of these, good outcome
+bad@21	Of these, poor outcome
+median_loci@21	Median readable repeats in them
+mixed_good@21	Median share of repeats with a second length, good outcome
+mixed_bad@21	The same, poor outcome
+p_mixed@21	Mann-Whitney p-value, not corrected
+chg_heal@21	Healed patients with another length
+n_heal@21	Healed patients with a readable length
+family@22	Gene family
+genus_1@22	Genus of the first copy
+phylum_1@22	Phylum of the first copy
+genus_2@22	Genus of its closest relative
+phylum_2@22	Phylum of its closest relative
+protein_identity@22	Identity of the two proteins (%)
+aligned_aa@22	Aligned residues
+ribosomal_identity@22	Mean identity of the ribosomal proteins of the two hosts (%)
+same_neighbors@22	TRUE if the genes on either side are also shared
+assembly_1@22	Assembly with the first copy
+contig_1@22	Sequence with the first copy
+start_1@22	Start of the gene of the first copy, counted from 0
+end_1@22	End of the gene of the first copy
+upstream_1@22	Annotated product of the gene before the first copy
+downstream_1@22	Annotated product of the gene after the first copy
+assembly_2@22	Assembly with its closest relative
+contig_2@22	Sequence with its closest relative
+start_2@22	Start of the gene of its closest relative, counted from 0
+end_2@22	End of the gene of its closest relative
+upstream_2@22	Annotated product of the gene before its closest relative
+downstream_2@22	Annotated product of the gene after its closest relative
+family@22:Closest relatives	Protein family
+proteins@22	Proteins with a relative above the identity threshold (50% for the insertion families and transposases, 20% for ribosomal proteins)
+genera@22	Genera
+best_same_order@22	Share with the closest relative in the same order
+best_other_class_or_phylum@22	Share with the closest relative in another class or phylum
+best_other_phylum@22	Share with the closest relative in another phylum
+other_phylum_low@22	Lower end of the 95% interval of that share, from resampling genera
+other_phylum_high@22	Upper end
+identity_other_phylum@22	Median identity to closest relatives in another phylum (%)
+ribosomal_identity_other_phylum@22	Median ribosomal protein identity of the hosts in these pairs (%)
+genomes_with@22	Family that all genomes of the row carry
+protein@22	Protein compared; itself, the family
+proteins@22:Same genomes	Proteins
+family@22:Protein and host trees	Protein family
+draw@22	Random draw of one protein per genus, at most 300
+proteins@22:Protein and host trees	Proteins in the tree
+triplet_agreement@22	Share of random sets of three species in which both trees group the same two; unrelated trees, 0.333
+robinson_foulds@22	Robinson-Foulds distance between the trees, divided by its maximum
+distance_correlation@22	Spearman correlation of the distances in the two trees
+nearest_in_other_order@22	Share of proteins whose nearest neighbor in the tree is in another order, although the tree holds their own
+nearest_in_other_phylum@22	The same for phyla
+group@22	Number of the group
+genomes@22	Genomes
+order@22	Order
+members@22	Genera
+neighbor_pairs@22	Different pairs of neighboring genes
+element_vs_protein@22	Whole insertion and protein
+element_vs_host@22	Whole insertion and host tree
+arms_vs_protein@22	Arms alone and protein
+protein_vs_host@22	Protein and host tree
+ribosomal_vs_host@22	Ribosomal proteins and host tree
+triplets@22	Sets of three genomes compared
+species@22	Species (GTDB)
+assembly_with_copy@22	Assembly with the insertion
+assembly_without@22	Assembly of the same species without it
+genus@22	Genus (GTDB)
+phylum@22	Phylum (GTDB)
+upstream@22	Annotated product of the gene before the insertion
+downstream@22	Annotated product of the gene after the insertion
+paired_arms@22	TRUE if the arms can pair into a hairpin
+empty_site_class@22	What the strain without the insertion has at the site: clean junction, flanks meet within 3 bp; direct repeat, flanks overlap by 2 to 30 bp; other sequence, more than 3 bp between them
+flank_overlap_bp@22	Overlap of the two flanks at the empty site (bp); negative, bases between them
+repeated_sequence@22	Bases shared by both flanks
+inserted_bp@22	Length of the inserted piece
+start_vs_arm_bp@22	Start of the inserted piece relative to the start of the upstream arm
+end_vs_arm_bp@22	End of the inserted piece relative to the end of the downstream arm
+left_flank_identity@22	Identity of the upstream flank
+right_flank_identity@22	Identity of the downstream flank
+sequence_at_empty_site@22	Bases between the flanks in the strain without the insertion (first 300)
+contig@22	Sequence accession
+start@22	Start of the gene, counted from 0
+end@22	End of the gene
+strains@22	Other strains in which the site could be read
+strains_without_copy@22	Strains without the insertion
+assembly@22	Assembly with the insertion
+arm@22	Arm before or after the gene
+arm_and_spacer_bp@22	Length from the end of the insertion to the gene
+gc@22	GC content of the arm and spacer
+repeat_bp@22	Length of the repeat
+unit@22	Length of the unit (bp)
+copies@22	Copies of the unit
+motif@22	Unit, in its first form by alphabet
+assembly@22:Arm repeats	Assembly accession
+gene_start@22	Start of the gene, counted from 0
+gene_end@22	End of the gene
+quantile@22	Quantile
+arm5_bp@22	Upstream arm
+arm5_to_start_bp@22	Upstream arm to the start codon
+gene_bp@22	Gene
+stop_to_arm3_bp@22	Stop codon to the downstream arm
+arm3_bp@22	Downstream arm
+element_bp@22	Whole insertion, from arm to arm
+upstream_gene_to_arm_bp@22	Gene before the insertion to the upstream arm; negative, overlap
+arm_to_downstream_gene_bp@22	Downstream arm to the gene after the insertion
+paired_bases@22	Base pairs between the arms
+pairs@22	Pairs compared
+n@22	Number of pairs
+d5_median_diff@22	Median difference in the upstream distance (bp)
+d5_within10@22	Share of pairs that differ by at most 10 bp upstream
+d3_median_diff@22	Median difference in the downstream distance (bp)
+d3_within10@22	Share of pairs that differ by at most 10 bp downstream
+cds_median_diff@22	Median difference in gene length (bp)
+assembly@22:Short copies	Assembly accession
+start@22:Short copies	Start of the copy, counted from 0
+end@22:Short copies	End of the copy
+length_bp@22	Length
+full_copy_bp@22	Length of the full copy it was found with
+identity_5_end@22	Identity of the upstream end (%)
+identity_3_end@22	Identity of the downstream end (%)
+longest_ORF_bp@22	Longest open reading frame
+sequence@22	Sequence
+window_bp@22	Largest distance of the repeat from the ends of the insertion (bp)
+observed_6bp@22	Share of insertions with an exact direct repeat of at least 6 bp at the ends
+expected_6bp@22	The same with one end taken from another copy of the same genus
+observed_7bp@22	Share of insertions with an exact direct repeat of at least 7 bp at the ends
+expected_7bp@22	The same with one end taken from another copy of the same genus
+observed_8bp@22	Share of insertions with an exact direct repeat of at least 8 bp at the ends
+expected_8bp@22	The same with one end taken from another copy of the same genus
+model@22	alone, one family at a time; joint, all three together; further terms or the species used are named
+outcome@22	Repeat measure
+term@22	Family, or product of two families
+fold@22	Fold change in species with the family
+low@22	Lower end of the 95% interval
+high@22	Upper end
+p@22	p-value
+pagel_lambda@22	Pagel’s lambda
+species@22:Joint regression	Species
+model@22:Structure matches	Family and genus of the predicted structure
+pdb_chain@22	Protein Data Bank entry and chain
+title@22	Title of the entry
+identity@22	Sequence identity
+evalue@22	E-value
+probability@22	Probability of homology given by Foldseek
+TM_by_model@22	TM-score scaled by the length of the predicted structure
+TM_by_target@22	TM-score scaled by the length of the solved structure
+lddt@22	Local distance difference test
+model@22:TM-scores	Predicted structure
+GxxExxY DDH964@22	TM-score with this structure, scaled by the length of the model in the row
+GxxExxY Flavobacterium@22	TM-score with this structure, scaled by the length of the model in the row
+GxxExxY Parabacteroides@22	TM-score with this structure, scaled by the length of the model in the row
+DUF559 Methylocaldum@22	TM-score with this structure, scaled by the length of the model in the row
+DUF559 Pontibacter@22	TM-score with this structure, scaled by the length of the model in the row
+DUF559 Neorhizobium@22	TM-score with this structure, scaled by the length of the model in the row
+Cas4 SSO0001 4ic1@22	TM-score with this structure, scaled by the length of the model in the row
+lambda exonuclease 3syy@22	TM-score with this structure, scaled by the length of the model in the row
+Holliday junction resolvase 2wcz@22	TM-score with this structure, scaled by the length of the model in the row
+Vsr 1vsr@22	TM-score with this structure, scaled by the length of the model in the row
+I-Bth0305I homing nuclease 3r3p@22	TM-score with this structure, scaled by the length of the model in the row
+DUF559 family 3hrl@22	TM-score with this structure, scaled by the length of the model in the row
+TIGR02436 2rld@22	TM-score with this structure, scaled by the length of the model in the row
+model@22:Catalytic residues	Predicted structure
+solved_structure@22	Solved structure
+column_25@22	Conserved alignment column 25: residue of the model, then the residue opposite in the solved structure (- if none)
+column_28@22	Conserved alignment column 28: residue of the model, then the residue opposite in the solved structure (- if none)
+column_54@22	Conserved alignment column 54: residue of the model, then the residue opposite in the solved structure (- if none)
+column_65@22	Conserved alignment column 65: residue of the model, then the residue opposite in the solved structure (- if none)
+column_67@22	Conserved alignment column 67: residue of the model, then the residue opposite in the solved structure (- if none)
+column_68@22	Conserved alignment column 68: residue of the model, then the residue opposite in the solved structure (- if none)
+column_71@22	Conserved alignment column 71: residue of the model, then the residue opposite in the solved structure (- if none)
+column_78@22	Conserved alignment column 78: residue of the model, then the residue opposite in the solved structure (- if none)
+column_80@22	Conserved alignment column 80: residue of the model, then the residue opposite in the solved structure (- if none)
+column_92@22	Conserved alignment column 92: residue of the model, then the residue opposite in the solved structure (- if none)
+column_96@22	Conserved alignment column 96: residue of the model, then the residue opposite in the solved structure (- if none)
+Assembly@23	Assembly accession
+Organism@23	Organism
+Phylum@23	Phylum (GTDB)
+Genus@23	Genus (GTDB)
+Locus tag@23	Locus tag of the gene
+Neighbors on same strand@23	TRUE if both neighboring genes are on the same strand
+Hairpin score@23	Score of the pairing between the two sides of the gene; at least 30 counts as a hairpin
+Sense fragments@23	Fragments from the strand of the gene
+Antisense fragments@23	Fragments from the other strand
+Expression percentile@23	Rank of expression among the genes of the library, 0 to 1
+Tested for joining@23	TRUE if both neighbors are on the same strand and have enough reads
+Fragments joining upstream gene@23	Fragments that cover 10 bases of the gene and of the gene before it
+Fragments joining downstream gene@23	The same for the gene after it
+Joined to both@23	TRUE if at least two fragments join each neighbor
+Lowest/flanking coverage, upstream@23	Lowest coverage at the junction with the gene before, divided by the coverage nearby
+Lowest/flanking coverage, downstream@23	The same for the gene after
+Copy upstream@23	Lowest over flanking coverage at the upstream junction of the copy
+Copy downstream@23	The same at the downstream junction
+Copy joined to both@23	TRUE if the copy is joined to both neighbors
+Matched median upstream@23	Median of the matched genes, upstream junction
+Matched median downstream@23	Median of the matched genes, downstream junction
+Matched share joined to both@23	Share of matched genes that are joined to both neighbors
+N matched@23	Number of matched genes
+Gene@23	Gene
+Native 5′ ends near stop@23	5′ ends within 35 bases of the stop codon, native RNA
+Treated 5′ ends near stop@23	The same after exonuclease treatment, not scaled
+Native 5′ ends in rest of gene@23	5′ ends in the rest of the gene, native RNA
+Treated 5′ ends in rest of gene@23	The same after treatment
+log2 native/treated, scaled@23	log2 of native over treated ends near the stop codon, scaled to equal depth
+Share of ordinary genes with a lower value@23	Share of 1,308 ordinary genes with a smaller loss
+locus_tag@23	Locus tag
+product@23	Annotated product
+group@23	Ordinary gene or TIGR02436
+native_5prime_ends_at_stop@23	5′ ends within 35 bases of the stop codon, native RNA
+treated_5prime_ends_at_stop@23	The same after exonuclease treatment, not scaled
+native_5prime_ends_rest_of_gene@23	5′ ends in the rest of the gene, native RNA
+treated_5prime_ends_rest_of_gene@23	The same after treatment
+log2_loss@23	log2 of native over treated ends near the stop codon, scaled to equal depth
+Upstream gene@23	Annotated product of the first gene
+Downstream gene@23	Annotated product of the second gene
+Upstream tag@23	Locus tag of the first gene
+Insertion tag@23	Locus tag of the TIGR02436 gene
+Downstream tag@23	Locus tag of the second gene
+log2 down/up, with insertion@23	log2 expression of the second over the first gene
+log2 down/up, without (mean of genera)@23	The same, mean of other genera of the phylum in which the two genes are adjacent
+Genera without@23	Number of these genera
+Difference@23	With insertion minus without
+Upstream gene, centered log2@23	Expression of the first gene relative to the adjacent pairs of the genome, with insertion minus without
+Downstream gene, centered log2@23	The same for the second gene
+Product@23	Annotated product
+Group@23	TIGR02436 copy or direct neighbor
+Length (bp)@23	Length of the gene
+RNA reads@23	Reads from total RNA, antisense reads subtracted
+Ribosome footprints@23	Reads from ribosome footprints, antisense reads subtracted
+log2 footprints per transcript@23	log2 of footprints over RNA reads, each scaled to the size of its library
+Start (0-based)@23	Start of the copy, counted from 0
+Element length@23	Length (bp)
+Strand@23	Strand
+Gene to the left@23	Annotated product of the gene to the left
+Gene to the right@23	Annotated product of the gene to the right
+Fragments across 5′ edge@23	Fragments that cover at least 15 bases on each side of the upstream edge
+Fragments across 3′ edge@23	The same for the downstream edge
+Run@23	Accession in the Sequence Read Archive
+Paired@23	TRUE for paired-end reads
+Read pairs or reads used@23	Read pairs or reads used
+Mapped %@23	Mapped reads (%)
+Coding fragments@23	Fragments in coding sequence
+Sense share@23	Share of these on the strand of the gene
+Used in transcription and junction tests@23	TRUE if the library passed the filters
+Note@23	Use of the other libraries
+species@24	Species name in RefSeq
+locus@24	Number of the locus within the species
+catalogue_entries@24	Number of versions of the site that were merged
+example_assembly@24	Assembly with the insertion
+locus_tag@24	Locus tag of the gene in this assembly
+left_gene@24	Annotated product of the gene to the left
+right_gene@24	Annotated product of the gene to the right
+strains_examined@24	Strains of the species
+strains_occupied@24	Strains with the insertion
+strains_empty@24	Strains with the empty site
+strains_occupied_in_short_reads@24	Strains with the insertion according to Illumina reads
+strains_empty_in_short_reads@24	Strains with the empty site according to Illumina reads
+strains_mixed@24	Strains whose genomes or runs disagree; not counted as either
+median_reads_over_both_edges@24	Median reads across the edges in occupied Illumina runs
+median_reads_over_empty_site@24	Median reads across the joined flanks in empty Illumina runs
+closest_occupied_empty_pair_mash@24	Smallest Mash distance between an occupied and an empty strain
+largest_mash@24	Largest Mash distance between two strains
+fewest_changes@24	Smallest number of gains and losses on the strain tree, rooted at the midpoint
+fewest_gains@24	Smallest number of gains among the solutions with the fewest changes
+most_gains@24	Largest number of gains among these solutions
+state@24	Variable, same in all strains, too few strains judged, or excluded
+occupied_share@24	Strains with the insertion divided by strains judged
+long_read_runs_occupied@24	Long-read runs with the insertion
+long_read_runs_empty@24	Long-read runs with the empty site
+molecules_with_complete_element@24	Long reads that hold the complete insertion and at least 150 bp of each flank
+assembly_or_run@24	Accession
+strain_group@24	Number of the strain within the species
+source@24	Assembly or Illumina reads
+call@24	Occupied, empty, or not judged (all other values)
+reads_both_edges@24	Reads across the edges of the insertion (reads only)
+reads_empty_site@24	Reads across the joined flanks (reads only)
+run@24	Accession in the Sequence Read Archive
+platform@24	Sequencing platform
+biosample@24	BioSample accession
+mash_to_nearest_assembly@24	Mash distance to the nearest assembly of the species
+molecules_with_complete_element@24:Long reads	Reads that hold the complete insertion and at least 150 bp of each flank
+molecules_with_empty_site@24	Reads that skip the insertion
+assembly_state@24	State in the assembly of the same sample, if there is one
+molecules_read@24	Reads whose arms were searched for tandem repeats
+molecules_array_left@24	Reads with a tandem repeat in the left arm
+molecules_array_right@24	Reads with a tandem repeat in the right arm
+molecules_array_both@24	Reads with tandem repeats in both arms
+median_left_arm_bp@24	Median length of the left arm
+median_right_arm_bp@24	Median length of the right arm
+median_gene_bp@24	Median length of the gene
+identity@24	Median identity of the reads to the insertion in the assembly
+catalogue_left_arm_bp@24	Length of the left arm in the assembly used for comparison
+catalogue_right_arm_bp@24	Length of the right arm in this assembly
+call@24:Long reads	State; needs at least three reads and 90% of the evidence
+side@24	Arm
+unit@24	Repeat unit
+strains@24	Strains compared
+fewest@24	Smallest number of units
+most@24	Largest number of units
+different_counts@24	How many different numbers of units occur
+counts_in_each_assembly@24	Number of units in each assembly
+direct_repeat@24	Direct repeat of 7 or 8 bp at both edges of the insertion; empty if none
+strain@24	Strain
+call@24:C aponinum sites	Combined state
+assembly@24	State in the assembly
+illumina@24	State in Illumina reads
+nanopore@24	State in Nanopore reads
+variable@24	Yes if the site is occupied in some strains and empty in others
+assembly@24:C aponinum copies	Assembly accession
+contig@24	Sequence accession
+strand@24	Strand
+start@24	Start of the insertion in the sequence
+length@24	Length (bp)
+gene@24	Locus tag of the TIGR02436 gene; empty if none is annotated
+left_flank@24	25 bases before the insertion, including the direct repeat
+right_flank@24	25 bases after the insertion, including the direct repeat
+sequence@24	Sequence of the insertion
+element_start@24	First bases of the insertion
+element_end@24	Last bases of the insertion
+empty_strain@24	Strain with the empty site
+between@24	Sequence between the two flanks in this strain
+empty_sequence@24	Sequence of the empty site
+one_copy@24	Yes if it holds exactly one copy of the direct repeat
+locus_1@24	Locus of the first insertion
+locus_2@24	Locus of the second insertion
+gene_1@24	Locus tag, first insertion
+gene_2@24	Locus tag, second insertion
+assembly_1@24	Assembly, first insertion
+assembly_2@24	Assembly, second insertion
+identity@24:Similar insertions	Identity (%)
+aligned_bp@24	Aligned bases
+bases_beyond_neighboring_genes@24	Bases by which the alignment reaches into the neighboring genes, at four ends; negative values end before the gene
+same_genome@24	Yes if both are in one genome
+unrelated_flanks@24	Yes if the alignment ends within 60 bp of the neighboring genes, so that the surroundings differ
+strain_pairs_each_empty_at_the_other_site@24	Pairs of strains in which each has the empty site where the other has the insertion
+example_pair@24	Assemblies of one such pair
+locus_tag@24:Control genes	Locus tag
+strains_occupied@24:Control genes	Strains with the gene
+same_place@24	Yes if the site is a known locus
+assembly@24:Unconfirmed sites	Assembly in which both flanks were placed
+position@24	Position in this sequence
+gap@24	Bases between the two flanks
+other_locus@24	Number of the known locus at this place; −1 if none
+analysis@24	Short or long reads
+status@24	Used, or why not
+bioproject@24	BioProject accession
+z_random_mean@18	Mean z of the random sets of families
+z_random_sd@18	Standard deviation of z over the random sets
+random_sets@18	Number of random sets compared
+z_calibrated@18	z minus the mean of the random sets, divided by their standard deviation
+p@18:Functional_groups	Share of random sets at least as far from their mean, with one added to both counts
+q_all_groups@18	False discovery rate over all 493 groups of the measure; q is controlled within each source (Benjamini-Hochberg)
+genes_with@18	Functions of the genes
+number_of_genes@18	Number of genes
+shift_over_keep@18	Observed over expected for changes that shift the frame, divided by the same for changes that keep it
+low_genes@18	Lower 95% limit, genes resampled
+high_genes@18	Upper 95% limit, genes resampled
+p_genes@18	P-value, two-sided, genes resampled
+low_species@18	Lower 95% limit, species resampled
+high_species@18	Upper 95% limit, species resampled
+outcome@25	Outcome of the regression
+predictor@25	Predictor
+species@25	Number of species
+effect@25	Fold change, or difference in share for the presence of any locus
+low@25	Lower 95% limit
+high@25	Upper 95% limit
+lambda@25	Pagel's lambda
+minimum_loci@25	Smallest number of STR loci of the species used
+odds_ratio@25	Odds ratio that a locus has six or more units
+p@25	P-value, two-sided and not corrected
+species_used@25	Species used
+family@25	Gene family
+species_with@25	Species with the family
+fold@25	STR loci in species with the family relative to species without it, both families in one model
+locus_tag@26	Gene in PAO1
+gene@26	Gene name, or locus tag
+product@26	Product name
+length_bp@26	Length of the gene, bp
+readable_chronic@26	Genomes from chronic lung infection in which the gene could be judged
+readable_other@26	Other genomes in which the gene could be judged
+broken_chronic@26	Genomes from chronic lung infection with a broken gene
+broken_other@26	Other genomes with a broken gene
+origins_chronic@26	Putative independent origins in chronic lung infection
+origins_other@26	Putative independent origins in other isolates
+broken_chronic_without_repeat@26	As broken_chronic, without genomes that lost a base in the repeat (mucA, mexB, pirA)
+broken_other_without_repeat@26	As broken_other, without genomes that lost a base in the repeat
+origins_chronic_without_repeat@26	As origins_chronic, without genomes that lost a base in the repeat
+origins_other_without_repeat@26	As origins_other, without genomes that lost a base in the repeat
+tested@26	True, at least eight origins and broken in at most 20% of genomes
+share_chronic@26	Share of the origins in chronic lung infection
+p@26	One-sided binomial test against the share of all origins in chronic lung infection
+rank@26	Rank by p
+p_repair_intact@26	p in genomes with intact mutS, mutL and uvrD
+rank_repair_intact@26	Rank in genomes with intact mutS, mutL and uvrD
+source@26	Source of the isolates
+origin@26	Number of the origin
+genomes@26	Genomes of the origin
+cause@26	Most frequent cause of the break
+position_bp@26	Position in the gene, bp
+at_the_repeat@26	True, most genomes of the origin lost one base in the repeat
+position@26	Position of the repeat in PAO1
+both@26	Patients whose isolates carry the usual and the contracted length
+any_loss@26	Patients with at least two isolates and the contracted length
+gain@26	Patients whose isolates carry the usual length and one base more
+patient@26	Patient, as project and name used there; strain group, patients not identified and samples grouped by strain
+contracted@26:Patients	Isolates with four bases
+contracted@26:Dated_isolates	True, four bases; false, five
+intact@26	Isolates with five bases
+nearest@26	Smallest distance between an isolate with four and one with five bases
+mixed_state@26	True, both lengths in the patient
+accession@26	Assembly or run
+biosample@26	BioSample
+date@26	Date of collection
+samples_readable@26	Samples with at least eight reads across the repeat
+samples_contracted@26	Samples in which at least three reads and 10% have lost one base
+samples_longer@26	Samples in which at least three reads and 10% have gained one base
+projects_contracted@26	Projects with a contracted sample
+patients_readable@26	Patients with a readable sample, at least
+patients_contracted@26	Patients with a contracted sample, at least
+patients_longer@26	Patients with a longer sample, at least
+acc@26	Sequencing run
+bioproject@26	BioProject
+sample_name@26	Name of the sample
+depth@26	Median number of reads across the 2,181 repeats
+usual_reads@26	Reads with the usual length
+contracted_reads@26	Reads that have lost one base
+reads@26	Reads across the repeat
+share@26	Share of contracted reads
+host@27	Species or genus
+insertion_gene@27	Gene in the insertion
+structure@27	Whether the insertion encodes a transposase
+transposon_family@27	Family of the transposon in ISfinder
+end_sequence@27	Terminal inverted repeat, 5′ to 3′ into the element
+duplication_or_target@27	Target-site duplication, or target sequence
+transposase_in_the_same_genome@27	Whether a matching transposase was found in the genome
+evidence@27	Judgement of the evidence and its basis; all of it is from sequence
+strain@27	Strain
+assembly@27	RefSeq assembly
+contig@27	RefSeq accession of the contig
+strand@27	Strand of the element
+start@27	First base of the element in the contig
+length_bp@27	Length of the element in bp
+gene_locus_tag@27	Locus tag of the TIGR02436 gene; empty, no complete gene
+direct_repeat@27	Exact repeat of 7 or 8 bp on both sides of the insertion; empty, none
+left_flank@27	Bases left of the element
+right_flank@27	Bases right of the element
+sequence@27	Sequence of the element
+organism@27	Name in RefSeq
+end@27	Last base of the element in the contig
+left_end@27	First 20 bases of the element
+right_end_inverted@27	Last 20 bases of the element, reverse complement
+repeat_bp@27	Length of the exact direct repeat at both sides in bp; 0, none
+longest_protein_aa@27	Longest open reading frame in amino acids
+gene_start@27	First base of the transposase gene
+gene_end@27	Last base of the transposase gene
+identity_to_ISAeme11_transposase@27	Protein identity to the transposase of ISAeme11, per cent
+protein_aa@27	Length of the transposase in amino acids
+content@27	Genes found between the ends
+transposase_aligned_aa@27	Amino acids aligned to the ISL3 transposase; 0, none
+tigr02436_aa@27	Length of the TIGR02436 protein in amino acids; 0, none
+identity_to_reference_copy@27	DNA identity to the most typical copy, per cent
+test@27	What was counted
+set@27	Sequences tested
+observed@27	Number of insertions, or score of the best match
+expected_by_chance@27	The same with permuted transposon ends
+genus@27	Genus
+transposon@27	Transposon in ISfinder with the best match
+mismatches@27	Mismatches in the 28 bases of the two ends
+permutation@27	Number of the permutation
+position_order@27	Order of the 14 end positions
+insertions_matched@27	Insertions with matching ends and a duplication of the expected length
+genomes_with_a_match@27	Genomes with at least one such insertion
+insertions_with_ends_only@27	Insertions with matching ends, with or without a duplication
+gene@27	Gene family
+loci@27	Genes examined
+transposase_beside@27	Genes with a transposase gene directly beside them (within 700 bp), per cent
+integrase_or_recombinase_beside@27	Genes with an integrase or recombinase gene directly beside them (within 700 bp), per cent
+reverse_transcriptase_beside@27	Genes with a reverse transcriptase gene directly beside them (within 700 bp), per cent
+control_genes@27	Other genes of similar length from the same genomes
+control_transposase@27	Control genes with a transposase gene directly beside them, per cent
+control_integrase_or_recombinase@27	Control genes with an integrase or recombinase gene directly beside them, per cent
+control_reverse_transcriptase@27	Control genes with a reverse transcriptase gene directly beside them, per cent
+run@27	Run in the Sequence Read Archive
+read_type@27	Sequencing platform or type of read
+bases_searched@27	Bases of the run that were searched
+reads_with_any_hit@27	Reads with any protein similarity to the transposase
+best_hit@27	Best alignment and why it is not a match
+measure@28	What was measured
+with_TIGR02436@28	Value in genomes with TIGR02436
+same_genera_without@28	Value in genomes of the same genera without TIGR02436; empty, not measured
+unit@28	Unit of the value
+note@28	Basis of the value, or the value expected by chance
+family@28	Gene around which STR loci were counted
+from_bp@28	Inner distance of the ring from the gene in bp
+to_bp@28	Outer distance of the ring from the gene in bp
+loci@28	STR loci with their centre in the ring; a locus near two copies of the gene counts for each
+expected@28	Number expected from the STR loci per base of each genome
+ratio@28	Observed divided by expected
+low@28	Lower end of the 95% interval
+high@28	Upper end of the 95% interval
+control_loci@28	STR loci in the same ring around the control genes
+control_expected@28	Number expected around the control genes
+control_ratio@28	Observed divided by expected, control genes
+control_low@28	Lower end of the 95% interval, control genes
+control_high@28	Upper end of the 95% interval, control genes
+loci_with_the_same_unit@28	Least number of loci of the genome with the same unit
+expected_with_TIGR02436@28	Share expected from base composition in genomes with TIGR02436, per cent
+STR_loci@28	Group of STR loci. Apart from the first two rows, loci within 300 bp of TIGR02436 are left out
+genera@28	Genera with genomes of both kinds
+expected_from_same_genera@28	Number expected from the STR loci per base of genomes of the same genus without TIGR02436
+share_of_excess_percent@28	Share of the difference between observed and expected STR loci, per cent
+phylum@28	Phylum in GTDB
+unit_any_rotation_or_strand@28	Repeat unit, written the same way for all rotations and both strands
+str_loci@28	STR loci with a unit of 5-9 bp and at least four copies
+genomes@28	Genomes with the unit
+assembly@28	RefSeq assembly
+organism@28	Name at NCBI
+within_300_bp@28	STR loci within 300 bp of TIGR02436
+unit_at_5_or_more_loci@28	STR loci whose unit occurs at five or more loci of the genome, without those beside TIGR02436
+units_of_7_bp@28	STR loci with a 7-bp unit, without those beside TIGR02436
+replicon@28	Number of the sequence in the assembly file
+start@28	First base of the locus
+end@28	Last base of the locus
+unit_bp@28	Length of the unit in bp
+copies@28	Complete copies of the unit
+loci_with_this_unit@28	STR loci of the genome with the same unit, including this one
+place@28	Position relative to genes
+beside_tigr02436@28	Whether the locus lies within 300 bp of TIGR02436

@@ -1,0 +1,6 @@
+feature,type,first_base,last_base
+araD,gene,-732,-49
+BT_0352,gene,0,350
+araA,gene,431,1960
+left hairpin arm,arm,-45,-15
+right hairpin arm,arm,391,421

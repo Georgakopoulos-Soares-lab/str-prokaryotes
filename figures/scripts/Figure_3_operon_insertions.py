@@ -19,14 +19,14 @@ gene(-170,0,y,GEN,'accB',1); gene(gu,gu+L,y,FAM,'TIGR02436',0,tc='white'); gene(
 u0=gu-min(150,f.lu)+f.u0; u1=u0+f.u1-f.u0; v0=gu+L+f.v0; v1=gu+L+f.v1
 for s,e in ((max(u0,0),u1),(v0,v1)): d.add_patch(Rectangle((s,y-.25),e-s,.5,fc=ARM,ec='none',zorder=5))
 th=np.linspace(0,np.pi,60); mid,ra=((u0+u1)/2+(v0+v1)/2)/2,((v0+v1)/2-(u0+u1)/2)/2; d.plot(mid-ra*np.cos(th),y+.5+1.15*np.sin(th),color=ARM,lw=.9,zorder=2); d.text(mid,y+1.85,'arms pair over 27 bp',ha='center',va='bottom',fontsize=6,color=TX)
-gene(-170,0,y2,GEN,'accB',1); gene(10,170,y2,GEN,'accC',1,True); d.text(185,y2,'Rhodanobacter denitrificans',va='center',fontsize=6,style='italic'); d.text(-170,2.15,'Rhodanobacter\nthiooxydans',va='center',fontsize=6,style='italic',linespacing=1.05)
+gene(-170,0,y2,GEN,'accB',1); gene(10,170,y2,GEN,'accC',1,True); d.text(185,y2,'Rhodanobacter denitrificans',va='center',fontsize=6,style='italic'); d.text(-170,2.2,'Rhodanobacter\nthiooxydans',va='center',fontsize=6,style='italic',linespacing=1.2)
 d.plot([570,670],[y2-.25]*2,color=INK,lw=.8); d.text(620,y2-.1,'100 bp',ha='center',va='bottom',fontsize=6); d.text(-170,-2.85,'Arm before $\\it{accC}$: four copies of a 7 bp unit',fontsize=6,color=TX,va='center')
 z=ax_(4,43.2,86,5); z.set_xlim(0,86); z.set_ylim(5,0); z.axis('off')
 for i in range(4): nf.tiles(z,1.6+i*13.6,.4,13.6,3.9,['GAATCCC'],ARM if i%2==0 else '#EE9CA1',fs=5.4,tc='white' if i%2==0 else '#5A1620')
 nf.tiles(z,57,.4,8,3.9,['ATG'],GEN,fs=5.4,tc='#222222'); z.text(66,2.4,'start of $\\it{accC}$',fontsize=5.8,va='center')
 nf.picture(fig,[91/180,1-41/H,27/180,30/H],INP+'/struct/ring.png'); fig.text(104.5/180,1-7/H,'Family member,\nfive-copy ring',fontsize=6,ha='center',va='center',linespacing=1.1)
 # b tests
-e=ax_(143,12,33,34); T=[('Neighbors adjacent\nin a relative',(.9682,.951,.980),(.2874,.247,.321),HT['ins']),('Hairpin arms\naround the gene',(.5588,.5073,.6040),(.0243,.0182,.0299),HT['hp']),('Tandem array\nin the gaps',(.0897,.0696,.1171),(.0070,.0050,.0097),HT['ar'])]
+e=ax_(143,12,33,34); T=[('Neighbors adjacent\nin a relative',(.9682,.951,.980),(.2874,.247,.321),HT['ins']),('Hairpin arms\naround the gene',(.5588,.5073,.6040),(.0243,.0182,.0299),HT['hp']),('STR locus\nin the gaps',(.0897,.0696,.1171),(.0070,.0050,.0097),HT['ar'])]
 nf.rowbands(e,3)
 for i,(l,x,k,hh) in enumerate(T):
     for v,cl,dy,mk,fi in ((x,FAM,-.3,'o',1),(hh[0],HUM,-.1,'o',1),(k,CT,.1,'s',1),(hh[1],CT,.3,'s',0)): e.plot([100*v[1],100*v[2]],[i+dy]*2,color=cl,lw=1.1); e.plot(100*v[0],i+dy,mk,ms=4.4 if mk=='o' else 3.8,color=cl,mfc=cl if fi else 'white',mec='white' if fi else cl,mew=.4 if fi else .8)
@@ -43,7 +43,7 @@ Mz=sorted([('M. huakuii',5.4,13.4),('sp. B2-1-8',2.9,8.6),('sp. RIZ17',5.1,9.0),
 for i,(l,u,v) in enumerate(Mz):
     for n_,sg,c1,c2 in ((u,-1,ARM,'#EE9CA1'),(v,1,ARM,'#EE9CA1')):
         for q in range(int(np.ceil(n_))): wd=min(1,n_-q); x0=sg*(.55+q); h.add_patch(Rectangle((x0 if sg>0 else x0-wd,i-.32),wd-.08,.64,fc=c1 if q%2==0 else c2,ec='none'))
-h.spines['left'].set_visible(False); h.tick_params(axis='y',length=0); h.set_yticks(range(8)); h.set_yticklabels([r[0] for r in Mz],style='italic'); h.set_xlim(-14.6,14.6); h.set_xticks([-10.55,-5.55,0,5.55,10.55]); h.set_xticklabels([10,5,0,5,10]); h.set_xlabel('Copies of the 7 bp unit'); h.set_ylim(7.5,-.5); h.text(-7.4,-1.0,'arm before',ha='center',fontsize=6,color=TX); h.text(7.4,-1.0,'arm after',ha='center',fontsize=6,color=TX)
+h.spines['left'].set_visible(False); h.tick_params(axis='y',length=0); h.set_yticks(range(8)); h.set_yticklabels(['$\\it{M.}$ '+r[0] if r[0][:2]=='sp' else it(r[0]) for r in Mz]); h.set_xlim(-14.6,14.6); h.set_xticks([-10.55,-5.55,0,5.55,10.55]); h.set_xticklabels([10,5,0,5,10]); h.set_xlabel('Copies of the 7 bp unit'); h.set_ylim(7.5,-.5); h.text(-7.4,-1.0,'arm before',ha='center',fontsize=6,color=TX); h.text(7.4,-1.0,'arm after',ha='center',fontsize=6,color=TX)
 # e all families: insertion between neighbors against hairpin arms
 q=ax_(137,Y2,39,34); PT=pd.read_pickle(N+'/scr/layout.pkl'); NM4={'four helix bundle protein':('TIGR02436',FAM),'GxxExxY protein':('GxxExxY','#6A5FB0'),'endonuclease domain-containing protein':('DUF559',ARM),'DUF559 domain-containing protein':(None,ARM)}
 o_=PT[~PT.mobile&~PT.index.isin(NM4)]; mo=PT[PT.mobile]; cm=LinearSegmentedColormap.from_list('l',['#ECEAF3','#A9A3C9','#5E5780']); hb=q.hexbin(100*o_.i_share_genus_mean,100*o_.hpg,gridsize=(38,27),extent=(-3,113,-2,82),bins='log',mincnt=1,cmap=cm,lw=0.15,edgecolors='white',zorder=1); q.scatter(100*mo.i_share_genus_mean,100*mo.hpg,s=9,marker='^',color=nf.GCc,lw=.25,edgecolor='white',zorder=3)
@@ -51,7 +51,7 @@ q.add_patch(Rectangle((75,20),36,59,fc=ARM,alpha=.09,ec='none',zorder=0))
 for f_,(l,cl) in NM4.items():
     r=PT.loc[f_]; q.plot(100*r.i_share_genus_mean,100*r.hpg,'D',ms=4.8,color=cl,mec='white',mew=.5,zorder=5)
     if l: q.text(93,{'TIGR02436':74.5,'GxxExxY':68,'DUF559':61.5}[l],l,color=cl if cl!=ARM else TX,fontsize=6,va='center',ha='center')
-q.set_xlim(-3,113); q.set_ylim(-2,82); q.set_xticks([0,25,50,75,100]); q.set_yticks([0,20,40,60,80]); q.set_xlabel('Copies between genes that are\nneighbors in a relative (%)'); q.set_ylabel('Hairpin arms (%)'); q.scatter([0],[77],s=9,marker='^',color=nf.GCc,lw=0); q.text(3.2,79,'transposase,\nintegrase',fontsize=5.6,va='top',linespacing=1.05)
+q.set_xlim(-3,113); q.set_ylim(-2,82); q.set_xticks([0,25,50,75,100]); q.set_yticks([0,20,40,60,80]); q.set_xlabel('Copies between genes that are\nneighbors in a relative (%)'); q.set_ylabel('Hairpin arms (%)'); q.scatter([0],[77],s=9,marker='^',color=nf.GCc,lw=0); q.text(3.2,79,'transposase,\nintegrase',fontsize=5.6,va='top',linespacing=1.2)
 ca=ax_(163,Y2-4.1,12,1.6); cb=fig.colorbar(hb,cax=ca,orientation='horizontal'); cb.outline.set_visible(False); cb.set_ticks([1,10,100,1000]); cb.set_ticklabels(['1','10','','1,000']); ca.xaxis.set_ticks_position('top'); ca.tick_params(length=1.2,width=.4,labelsize=5.2,pad=.8); ca.minorticks_off(); ca.text(-.08,.4,'other families',transform=ca.transAxes,ha='right',va='center',fontsize=6)
 # f arm length between people
 Y3=119; w=ax_(37,Y3,56,30); O=pd.read_pickle(HB+'/O.pkl'); V=pd.read_pickle(HB+'/V.pkl'); A4=pd.read_pickle(HB+'/arms_target.pkl'); pk=[('Odoribacter splanchnicus','O. splanchnicus'),('CAG-110 sp900540635','CAG-110 sp900540635'),('Prevotella sp900557255','Prevotella sp900557255'),('Bacteroides stercoris','B. stercoris'),('Akkermansia muciniphila_B','A. muciniphila B')]; A5=A4[(A4.side=='dn')&A4.full].copy(); A5['units']=(A5.ln//A5.unit.str.len()).astype(int)
