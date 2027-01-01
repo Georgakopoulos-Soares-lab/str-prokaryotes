@@ -1,6 +1,6 @@
 # Repeats and patient outcome: steps from public data to the tables
 
-These are the analysis steps behind Supplementary Fig. 31 and Supplementary Data 21, as they were run. `../50_repeats_and_patient_outcome.py` recomputes the published numbers from Supplementary Data 21 and needs none of them. Paths that begin with `/work/outcome/` stand for folders of the original machine; give each part its own folder there. `get.py`, `meta.py` and `sum.py` print or save sample records; later scripts read what earlier ones wrote.
+These are the analysis steps behind Supplementary Fig. 31 and Supplementary Data 21, as they were run. `../50_repeats_and_patient_outcome.py` recomputes the published numbers from Supplementary Data 21 and needs none of them. The work folder is `$STR_WORK/outcome`, with one subfolder for each part. `get.py`, `meta.py` and `sum.py` print or save sample records; later scripts read what earlier ones wrote.
 
 | Folder | Order | What it does |
 | --- | --- | --- |

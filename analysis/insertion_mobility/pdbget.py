@@ -1,6 +1,7 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,gzip,sys,time,urllib.request
 from multiprocessing import Pool
-D='/work/mobility/pdb/ch/'; os.makedirs(D,exist_ok=True); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/data/structures/divided/mmCIF/'
+D=STR_WORK+'/mobility/pdb/ch/'; os.makedirs(D,exist_ok=True); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/data/structures/divided/mmCIF/'
 def one(k):
     pdb,ch=k.split('_',1); f=D+k+'.pdb'
     if os.path.exists(f): return 1
@@ -25,7 +26,7 @@ def one(k):
         open(f,'w').write('\n'.join(out)+'\nEND\n'); return 1
     except Exception as e: return repr(e)[:60]
 if __name__=='__main__':
-    K=open('/work/mobility/pdb/pick.txt').read().split('\n'); t0=time.time(); import collections; c=collections.Counter()
+    K=open(STR_WORK+'/mobility/pdb/pick.txt').read().split('\n'); t0=time.time(); import collections; c=collections.Counter()
     with Pool(24) as p:
         for i,r in enumerate(p.imap_unordered(one,K,chunksize=8)):
             c[str(r)]+=1

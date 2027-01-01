@@ -1,10 +1,10 @@
 # Supplementary Figure 28: contractions in P. aeruginosa
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/clin/figdata.pkl'
-import pickle,numpy as np,pandas as pd,sys
+N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/clin/figdata.npz'
+import numpy as np,pandas as pd,sys
 sys.path.insert(0,SRC); import natfig as nf; nf.style(); plt=nf.plt; mpl=nf.mpl
-F=pickle.load(open(DATA,'rb')); MM=nf.MM; WW,HH=180,188; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
+F=npz(DATA); MM=nf.MM; WW,HH=180,188; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH])
 def gl(ax,q,j,name,lim,tk):
     f=lambda v:np.log10(np.asarray(v,float)+1); rng=np.random.default_rng(3); o=q[q.j!=j]; ax.scatter(f(o.short)+rng.normal(0,.018,len(o)),f(o.long)+rng.normal(0,.018,len(o)),s=3.5,color='#A8A8A8',lw=0,alpha=.55); h=q[q.j==j].iloc[0]; ax.scatter(f(h.short),f(h.long),s=16,color=OR,lw=0,zorder=3)
@@ -18,7 +18,7 @@ for g_,p_,dx,ha in (('pirA',1019499,-5,'right'),('mexB',473785,4,'left')):
 # b losses against gains
 g=ax_(118,8,45,44); nf.letter(g,'b',dx=-28); q=F['gain_pa']; q=q[(q.cls=='GC')&(q.nm==5)&(q.major>.8)]; h_=q[q.j==888].iloc[0]; K_=nf.bubbles(g,q.short,q.long,[(h_.short,h_.long,'$\\it{mucA}$',0,8,'center')],lim=(2.75,2.75),ticks=(0,3,10,30,100,300)); g.legend(handles=K_,title='Tracts',title_fontsize=6,loc='upper left',bbox_to_anchor=(1.0,1.03),handletextpad=.2,alignment='left'); g.set_xlabel('Independent losses of a copy'); g.set_ylabel('Independent gains of a copy',labelpad=1); g.set_title(f'{len(q):,} five-base G/C tracts',fontsize=6.5,loc='center',pad=3)
 # c share by number of other changed repeats
-Z=pickle.load(open(INP+'/clin/pa_sites.pkl','rb')); B_=Z['burden']; bl=['0–2','3–9','10 or more']
+Z=npz(INP+'/clin/pa_sites.npz'); B_=Z['burden']; bl=['0–2','3–9','10 or more']
 for j,(g_,mx) in enumerate((('mucA',32),('pirA',17),('mexB',10.5))):
     c=ax_(24+j*30,73,26,34); 
     for grp,col,mk,off in (('chronic lung infection',OR,'o',-.14),('other isolates',GR,'s',.14)):

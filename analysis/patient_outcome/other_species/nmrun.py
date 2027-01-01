@@ -1,3 +1,4 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import sys,os,pickle,mappy,hashlib,zipfile,subprocess,re,json,time; from concurrent.futures import ProcessPoolExecutor,ThreadPoolExecutor
 import pandas as pd
 rc=mappy.revcomp; K,ML=pickle.load(open(sys.argv[2],'rb')); STOP={'TAA','TAG','TGA'}
@@ -40,7 +41,7 @@ def one(x):
         w=s[h.ctg][h.r_st:h.r_en]; M.append(hashlib.md5((w if h.strand>0 else rc(w)).encode()).hexdigest()[:8])
     return a,(o,M,sum(map(len,s.values())),len(s))
 def get(b):
-    z=f'/work/outcome/other_species/dl_{b[0]}.zip'
+    z=f'{STR_WORK}/outcome/other_species/dl_{b[0]}.zip'
     for _ in range(8):
         subprocess.run(['curl','-s','--http1.1','-m','60','--speed-limit','20000','--speed-time','15','-o',z,'https://api.ncbi.nlm.nih.gov/datasets/v2/genome/accession/'+'%2C'.join(b)+'/download?include_annotation_type=GENOME_FASTA'])
         try: Z=zipfile.ZipFile(z); r=[(n.split('/')[-2],Z.read(n).decode()) for n in Z.namelist() if n.endswith('.fna')]; os.remove(z); return r

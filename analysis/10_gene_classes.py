@@ -1,5 +1,5 @@
-# Repeats in 22 gene classes and between genes (Fig. 5c,d)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Repeats in 22 gene classes and between genes (Supplementary Figs. 22 to 24)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 
 # ---- Place every repeat in the finished-genome panel relative to genes, with gene names and classes
 

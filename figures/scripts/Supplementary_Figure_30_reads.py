@@ -1,7 +1,7 @@
 # Supplementary Figure 30: what public raw reads show about the recurrent changes
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-d=pickle.load(open(INP+'/results_from_reads.pkl','rb')); L,LS,PO,PT,R,T,G=[d[k] for k in ('L','LS','PO','PT','R','T','G')]; HH=178; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY
+d=npz(INP+'/results_from_reads.npz'); L,LS,PO,PT,R,T,G=[d[k] for k in ('L','LS','PO','PT','R','T','G')]; HH=178; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY
 ax_=lambda x,y,w,h: fig.add_axes([x/180,1-(y+h)/HH,w/180,h/HH]); GN=['mexB','pirA','mucA','mtrC','adeN','acrR','ompK36']; ORG=dict(mexB='P. aeruginosa',pirA='P. aeruginosa',mucA='P. aeruginosa',mtrC='N. gonorrhoeae',adeN='A. baumannii',acrR='K. pneumoniae',ompK36='K. pneumoniae')
 # a: lineages with reads and lineages confirmed
 a=ax_(20,11,62,42); y=np.arange(7); q=LS[LS.group=='changed'].set_index('gene').loc[GN]; nf.rowbands(a,7)

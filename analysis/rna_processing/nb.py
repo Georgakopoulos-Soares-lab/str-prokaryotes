@@ -1,11 +1,12 @@
 """neighbour expression: the same two genes with and without a TIGR02436 insertion between them, across species of a phylum.
 du = log2(downstream TPM / upstream TPM). For each pair in each genome: du minus the mean du of the uninterrupted pair in other genera of the phylum.
 Compared with uninterrupted pairs and with pairs parted by another short gene in the same genomes."""
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,sys; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import rnalib as R,numpy as np,pandas as pd,re
 from scipy.stats import wilcoxon
 rng=np.random.default_rng(3)
-I=pd.read_csv(R.C+'/runinfo.csv');I=I[I.pe&(I.n_cds>=3e4)&(I.overall>=50)]; cp=pd.read_csv('/work/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
+I=pd.read_csv(R.C+'/runinfo.csv');I=I[I.pe&(I.n_cds>=3e4)&(I.overall>=50)]; cp=pd.read_csv(STR_WORK+'/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
 norm=lambda p:re.sub(r'(family )?protein$','',str(p)).strip().lower(); bad=re.compile('hypothetical|^$|domain-containing|uncharacterized|^duf|transposase|integrase'); P=[]
 for a,q in I.groupby('asm'):
     g=R.genes(a);s=R.fasta(a); G=[pd.read_pickle(f'{R.C}/feat/{a}.{r}.pkl')['genes'] for r in q.run]; G=[x[~x.tag.duplicated()].set_index('tag') for x in G]

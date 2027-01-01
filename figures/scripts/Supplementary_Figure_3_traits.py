@@ -1,7 +1,7 @@
 # Supplementary Figure 3: traits against the number of arrays, and the temperature effect in subsets
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Figure_2_size_temperature'))
+globals().update(load('size_temperature_traits'))
 LSH={'Finished':('Complete genomes',nf.FIN,'o'),'Isolate draft':('Draft genomes',nf.ISO,'s'),'MAG':('Metagenome-assembled',nf.MAG,'^'),'All':('All species',nf.INK,'D')}
 def resid(d,y='y_arr'):
     r=S.fit(d,y); g=S.z(d.gcf.values); e=d[y]-np.column_stack([S.z(np.log2(d.bp.values)),g,g**2])@r['b']; return e-e.median()

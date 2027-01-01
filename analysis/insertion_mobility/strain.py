@@ -1,7 +1,8 @@
 # for each species: does another strain hold the site of a copy with the copy (filled) or without it (empty), and where exactly does the insertion begin and end
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,sys,re,gzip,pickle,ctypes,subprocess,shutil,collections,numpy as np,pandas as pd
 from multiprocessing import Pool
-W='/work/mobility'; _sw=ctypes.CDLL(W+'/s/sw.so')
+W=STR_WORK+'/mobility'; _sw=ctypes.CDLL(W+'/s/sw.so')
 def sw(a,b): o=(ctypes.c_int*6)(); s=_sw.sw(a.encode(),len(a),b.encode(),len(b),o); return (s,)+tuple(o)
 rc=lambda s:s.translate(str.maketrans('ACGTN','TGCAN'))[::-1]
 def fna(a):

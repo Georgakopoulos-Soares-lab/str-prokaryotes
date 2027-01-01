@@ -1,6 +1,6 @@
 # Known transposons at the insertions
 
-These are the analysis steps behind Supplementary Fig. 38 and Supplementary Data 27, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. The steps have not been rerun from the start in this form. To run one elsewhere, make a copy with your own folder: `python src/set_work_folder.py <work folder> <new folder for the scripts>`.
+These are the analysis steps behind Supplementary Fig. 38 and Supplementary Data 27, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. The work folder is `$STR_WORK/mobility`. The steps document the analysis as it was carried out; the complete sequence has not been repeated from the start. The input of each step is described in [docs/WORKING_FILES.md](../../docs/WORKING_FILES.md).
 
 | File | What it does |
 | --- | --- |

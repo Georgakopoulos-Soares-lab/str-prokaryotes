@@ -1,3 +1,4 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import gzip,re,mappy,pandas as pd,numpy as np,pickle,os
 from concurrent.futures import ProcessPoolExecutor
 S=''.join(l.strip() for l in gzip.open('GCF_000008525.1_ASM852v1_genomic.fna.gz','rt') if l[0]!='>'); rc=mappy.revcomp
@@ -25,7 +26,7 @@ def one(acc):
     for l in open(f'g/{acc}.fna'):
         if l[0]=='>': C.append([])
         else: C[-1].append(l.strip().upper())
-    fa=f'/work/outcome/tmp/{acc}.fa'; C=[''.join(c) for c in C]; open(fa,'w').write(''.join(f'>{i}\n{c}\n' for i,c in enumerate(C))); al=mappy.Aligner(fa,preset='asm20',best_n=5); os.remove(fa); o={}
+    fa=f'{STR_WORK}/outcome/tmp/{acc}.fa'; C=[''.join(c) for c in C]; open(fa,'w').write(''.join(f'>{i}\n{c}\n' for i,c in enumerate(C))); al=mappy.Aligner(fa,preset='asm20',best_n=5); os.remove(fa); o={}
     for k,(q,L,r) in Q.items():
         H=[h for h in al.map(q) if h.q_en-h.q_st>.5*len(q)]
         if not H: continue

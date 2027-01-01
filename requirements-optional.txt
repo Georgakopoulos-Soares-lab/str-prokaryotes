@@ -1,0 +1,12 @@
+# Python packages that only the analyses starting from genomes and sequencing reads import.
+# pysam is the version recorded during the analysis; the others were current when version 1.0.0 of this code was released.
+-r requirements.txt
+ete3==3.1.3
+joblib==1.6.0
+legacy-cgi==2.6.4   # ete3 imports cgi, which Python 3.13 no longer contains
+pyhmmer==0.12.3
+pymol-open-source-whl==3.2.0.3
+pyrodigal==3.7.1
+pysam==0.24.1
+requests==2.34.2
+six==1.17.0   # also imported by ete3

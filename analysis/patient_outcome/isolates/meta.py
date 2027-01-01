@@ -1,7 +1,8 @@
 # every WGS run whose sample record has an outcome-like attribute
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import re,subprocess,os,sys,json,pandas as pd,pyarrow.parquet as pq,pyarrow.compute as pc
 from concurrent.futures import ProcessPoolExecutor
-M='https://sra-pub-metadata-us-east-1.s3.amazonaws.com/'; W='/work/outcome/isolates'
+M='https://sra-pub-metadata-us-east-1.s3.amazonaws.com/'; W=STR_WORK+'/outcome/isolates'
 RX=r'(?i)"[^"]*(outcome|mortal|death|died|deceased|surviv|relaps|recurr|reinfect|severity|severe|cured?_|_cure|treatment_fail|treatment_resp|clinical_respon|disease_stage|disease_stat|eradicat|persist|vital_stat|alive|hospital_stay|intensive|icu)[^"]*"\s*:'
 def one(k):
     o=f'{W}/p_{os.path.basename(k)[:40]}.pkl'

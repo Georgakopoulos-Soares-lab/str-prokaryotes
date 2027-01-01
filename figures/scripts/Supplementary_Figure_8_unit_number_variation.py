@@ -1,7 +1,7 @@
 # Supplementary Figure 8: unit number and its variation
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_6_unit_number_variation'))
+globals().update(load('Supplementary_Figure_8_unit_number_variation'))
 UC=dict(zip(range(2,10),['#BDB7E0','#7A70BB','#3B2F63','#F5B9BD','#E9808A','#D04457','#8E2436','#1F8A7D'])); UM=dict(zip(range(2,10),['o','s','^','D','v','P','X','*']))
 # --- Figure 3
 fig=plt.figure(figsize=(nf.W,125*nf.MM)); gs_=fig.add_gridspec(2,2,left=.075,right=.985,top=.90,bottom=.085,wspace=.3,hspace=.62); a,b,c_,d_=[fig.add_subplot(gs_[i//2,i%2]) for i in range(4)]

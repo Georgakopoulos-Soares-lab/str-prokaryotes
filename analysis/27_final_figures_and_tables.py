@@ -1,5 +1,6 @@
-# Final figures, Source Data and Supplementary Data 8 and 10
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# Figures, Source Data and Supplementary Data of the trait and lineage analyses (Fig. 1a-c, Supplementary Figs. 1 to 6)
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Build the order-level tree for the introductory figure
 def parse_newick(t):
@@ -143,11 +144,11 @@ print([l.strip()[:150] for l in code_s1.split('\n') if "D['" in l]);
 def shape(x): return x.shape if hasattr(x,'shape') else type(x)
 import pickle
 S4=pickle.load(open(SCR+'/src4.pkl','rb')); print({k:(shape(v),list(getattr(v,'columns',[]))[:8]) for k,v in S4.items()})
-S5=pickle.load(open(SCR+'/fig5in.pkl','rb')); print({k:(shape(v),list(getattr(v,'columns',[]))[:8]) for k,v in S5.items()} if isinstance(S5,dict) else type(S5)); TR=pickle.load(open(SCR+'/tree.pkl','rb')); print(type(TR), {k:shape(v) for k,v in TR.items()} if isinstance(TR,dict) else [shape(z) for z in TR] if isinstance(TR,(tuple,list)) else TR.head()); print(open(N+'/src/fig1_overview.py').read()[:1500]); D0=pd.read_excel('/work/results/ncomms/Source_Data.xlsx',sheet_name='Contents'); print(D0.to_string()[:6000])
+S5=pickle.load(open(SCR+'/fig5in.pkl','rb')); print({k:(shape(v),list(getattr(v,'columns',[]))[:8]) for k,v in S5.items()} if isinstance(S5,dict) else type(S5)); TR=pickle.load(open(SCR+'/tree.pkl','rb')); print(type(TR), {k:shape(v) for k,v in TR.items()} if isinstance(TR,dict) else [shape(z) for z in TR] if isinstance(TR,(tuple,list)) else TR.head()); print(open(N+'/src/fig1_overview.py').read()[:1500]); D0=pd.read_excel(STR_WORK+'/results/ncomms/Source_Data.xlsx',sheet_name='Contents'); print(D0.to_string()[:6000])
 
 # ---- Renumber the Source Data workbook and add the new panels
 
-SDX='/work/results/ncomms/Source_Data.xlsx'; bak=W0+'/.cache/Source_Data_prev.xlsx'
+SDX=STR_WORK+'/results/ncomms/Source_Data.xlsx'; bak=W0+'/.cache/Source_Data_prev.xlsx'
 if not os.path.exists(bak): shutil.copy(SDX,bak)
 S0=pd.read_excel(bak,sheet_name=None); desc={r.iloc[0]:r.iloc[1] for _,r in S0['Contents'].iterrows()}
 mp={'SFig1a':'Fig1b','SFig1b':'Fig1c','SFig1c':'Fig1d','SFig1d':'SFig1a','SFig1e':'SFig1b','SFig1f':'SFig1c'}

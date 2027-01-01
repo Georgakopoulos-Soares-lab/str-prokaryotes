@@ -1,12 +1,13 @@
-# KEGG pathways and restriction systems (Fig. 5e, Supplementary Fig. 10a,b)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# KEGG pathways and restriction systems (Supplementary Figs. 15, 16 and 22 to 24)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 # The table of repeats per KEGG pathway needs the variables made by 17_pathways_origin.py.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Test raw-read archives and download the KEGG tables
 
 import os
 for u in ('https://ftp.sra.ebi.ac.uk/vol1/fastq/','https://sra-pub-run-odp.s3.amazonaws.com/','https://eutils.ncbi.nlm.nih.gov/entrez/eutils/einfo.fcgi','https://api.github.com/repos/mdmparis/defense-finder-models','https://raw.githubusercontent.com/mdmparis/defense-finder-models/master/README.md'): print(u,t(u,100))
-W0=os.environ['CS_WORKDIR']; N=W0+'/.cache/ncbi'; K=N+'/kegg'; os.makedirs(K,exist_ok=True)
+W0=STR_WORK; N=W0+'/.cache/ncbi'; K=N+'/kegg'; os.makedirs(K,exist_ok=True)
 for p in ('info/kegg','list/ko','list/pathway','list/module','link/pathway/ko','link/module/ko','link/ko/ec','get/br:ko00001','get/br:ko00002','list/organism'):
     f=K+'/'+p.replace('/','_').replace(':','_')+'.txt'
     if not os.path.exists(f):

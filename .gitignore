@@ -8,3 +8,5 @@ new_results/
 .ipynb_checkpoints/
 .DS_Store
 STR_prokaryotes_data/
+example/output/
+work/

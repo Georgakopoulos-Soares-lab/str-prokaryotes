@@ -1,6 +1,6 @@
 """Final figure numbers, Source Data and Supplementary Data 9 and 10
 
-Original analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 """
 
 # ---- Save the new figures and renumber the others

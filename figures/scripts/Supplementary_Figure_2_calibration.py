@@ -1,7 +1,7 @@
 # Supplementary Figure 2: species in the panel and calibration of drafts
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_1_calibration'))
+globals().update(load('Supplementary_Figure_2_calibration'))
 # Supplementary Figure 2: species in the panel and calibration of draft genomes
 nf.style(); LSH={'Finished':('Complete genomes',nf.FIN,'o'),'Isolate draft':('Draft genomes',nf.ISO,'s'),'MAG':('Metagenome-assembled',nf.MAG,'^')}
 fig=plt.figure(figsize=(nf.W,178*nf.MM)); HH=178

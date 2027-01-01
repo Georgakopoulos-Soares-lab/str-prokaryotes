@@ -1,5 +1,5 @@
-# Twelve species: tract matching, gene switching, mixed models (Figs. 7, 8b,e)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Twelve species: tract matching, gene switching and mixed models (Fig. 5a-c, Supplementary Figs. 7 and 25)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 # Run src/cases.py on the downloaded annotation and protein files between the first and second part.
 
 # ---- Choose twelve case-study species and start fetching annotations and proteins for up to 200 finished genomes each

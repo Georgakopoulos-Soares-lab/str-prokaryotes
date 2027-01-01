@@ -1,4 +1,10 @@
-*.pkl binary
+# byte-exact data files: no conversion of line endings
+*.csv -text
+*.tsv -text
+figures/inputs/** -text
+example/genomes/** -text
+analysis/rna_processing/library_list.txt -text
+analysis/transport_gene_contractions/genomes_read.txt -text
 *.npz binary
 *.gz binary
 *.png binary

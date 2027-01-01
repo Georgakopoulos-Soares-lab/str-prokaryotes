@@ -1,7 +1,7 @@
 # Figure 8: a six-base duplication in a porin and frameshifts in two pump repressors
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-H=pickle.load(open(INP+'/clin/health.pkl','rb')); MM=nf.MM; WW,HH=180,210; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR,TX=nf.FIN,nf.ISO,nf.MAG,'#9A97A6',nf.ACC; ST=INP+'/struct/'
+H=npz(INP+'/clin/health.npz'); MM=nf.MM; WW,HH=180,210; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR,TX=nf.FIN,nf.ISO,nf.MAG,'#9A97A6',nf.ACC; ST=INP+'/struct/'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH]); pic=lambda x,y,w,h,f,crop=None: nf.picture(fig,[x/WW,1-(y+h)/HH,w/WW,h/HH],ST+f+'.png',crop)
 let=lambda s,x,y: fig.text(x/WW,1-y/HH,s,fontsize=8,fontweight='bold',va='center')
 # a what changes in the three genes: porin seen from outside the cell, pore cut open above loop 3, and the repeats

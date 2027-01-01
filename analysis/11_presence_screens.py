@@ -1,5 +1,5 @@
-# Presence or absence of gene families against number and length of repeats (Fig. 8c,d)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Presence or absence of gene families against number and length of repeats (Supplementary Data 7)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 
 # ---- Look at the saved integration tables and gene-count tables for the unit-number screen
 

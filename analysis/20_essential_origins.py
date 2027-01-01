@@ -1,6 +1,7 @@
-# Essential genes and curated replication origins (Supplementary Fig. 10c,d)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Essential genes and curated replication origins (Supplementary Figs. 15 and 16)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 # The first cell also downloads the DEG and DoriC files.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Start counting tract lengths in raw reads of 108 strains
 
@@ -94,7 +95,7 @@ AGREE=set(m[m.dd<=.05].asm); pickle.dump((AGREE,m[['asm','dd']]),open(N+'/db/agr
 # ---- Repeat the position and strand analysis on chromosomes where both origin sources agree
 
 import contextlib
-nb=json.load(open('/work/results/notebook.ipynb')); CC=[''.join(c['source']) for c in nb['cells'] if c['cell_type']=='code']
+nb=json.load(open(STR_WORK+'/results/notebook.ipynb')); CC=[''.join(c['source']) for c in nb['cells'] if c['cell_type']=='code']
 def src(i):
     s=CC[i]; s=re.sub(r"pickle\.dump\([^;\n]*\)(?=;|\n|$)","0",s); s=re.sub(r"open\(N\+'/src/pathways\.py','w'\)\.write\(r'''.*?'''\)","0",s,flags=re.S); return s
 from scipy import stats,sparse
@@ -103,7 +104,7 @@ def quiet(s,tail=2500):
     b=io.StringIO()
     with contextlib.redirect_stdout(b): exec(s,globals())
     return b.getvalue()[-tail:]
-os.chdir('/work/results')
+os.chdir(STR_WORK+'/results')
 quiet(src(272)); quiet(src(273)); print(quiet(src(275),300)); ST0=pickle.load(open(N+'/path2.pkl','rb'))
 s277=src(277).replace("Xo=Xp[Xp.ok]","Xp['ok']=Xp.ok&Xp.asm.isin(AGREE); Xo=Xp[Xp.ok]"); assert s277!=src(277)
 print(quiet(s277,1)); LPa=LP.copy(); quiet(src(278)); STa=ST.copy(); PAa=PA.copy()

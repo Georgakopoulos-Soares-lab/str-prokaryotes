@@ -1,6 +1,6 @@
 """Do raw reads show the repeat changes found in assemblies? One isolate per independent origin (Supplementary Fig. 30a,b, Supplementary Data 20)
 
-A complete program: python 44_raw_reads_of_lineages.py WORK_FOLDER [folder of the package] [number of jobs, for a trial]
+A complete program: python 44_raw_reads_of_lineages.py WORK_FOLDER [data folder] [number of jobs, for a trial]
 For every independent origin of a change in mexB, pirA, mucA, mtrC, adeN, acrR and ompK36, and for 40 random isolates per gene with the usual sequence, it
 reads the public Illumina run of the isolate from the Sequence Read Archive (Open Data copy at Amazon) until 30 reads contain the repeat between exact flanks,
 and counts the repeat length in each. Runs come from the isolate tables of NCBI Pathogen Detection (0.4 GB). Up to four isolates are tried per origin.
@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from scipy import sparse
 from scipy.sparse.csgraph import connected_components
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','src')); import sra
-W=sys.argv[1]; A=sys.argv[2] if len(sys.argv)>2 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); C=A+'/7_Intermediate_files/clinical/'
+W=sys.argv[1]; A=sys.argv[2] if len(sys.argv)>2 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); C=A+'/7_Intermediate_files/clinical/'
 FD=os.environ.get('FASTQ_DUMP','fastq-dump'); PD='https://ftp.ncbi.nlm.nih.gov/pathogen/Results/'
 TAB={'pa':'Pseudomonas_aeruginosa/PDG000000036.1875/AMR/PDG000000036.1875','ng':'Neisseria_gonorrhoeae/PDG000000032.738/AMR/PDG000000032.738','ab':'Acinetobacter/PDG000000010.2041/AMR/PDG000000010.2041','kp':'Klebsiella/PDG000000012.2621/AMR/PDG000000012.2621'}
 rc=lambda s:s[::-1].translate(str.maketrans('ACGT[]','TGCA]['))

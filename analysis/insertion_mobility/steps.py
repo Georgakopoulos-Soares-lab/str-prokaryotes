@@ -1,10 +1,11 @@
 # Steps of the analysis of insertions, their hosts and their proteins, in the order they were run. See README.md.
-# Steps that failed, listed files or only drew figures are left out, so the numbers have gaps. /work/mobility stands for the work folder of the original machine.
+# Steps that failed, listed files or only drew figures are left out, so the numbers have gaps. The work folder is $STR_WORK/mobility.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- step 5
 try:
     import sys,lzma,shutil,re,numpy as np,pandas as pd,os,collections
-    H='/work/mobility'; S=H+'/z/STR_prokaryotes_data/7_Intermediate_files'; N=H+'/work/.cache/ncbi'
+    H=STR_WORK+'/mobility'; S=H+'/z/STR_prokaryotes_data/7_Intermediate_files'; N=H+'/work/.cache/ncbi'
     if not os.path.exists(N+'/panelgenes_compact.npz'):
         with lzma.open(S+'/panelgenes_compact.npz.xz') as a,open(N+'/panelgenes_compact.npz','wb') as b: shutil.copyfileobj(a,b,1<<24)
     unpack=lambda a:np.ascontiguousarray(a.T).reshape(-1).view(np.int32)
@@ -23,7 +24,7 @@ import pickle
 FH=N+'/fhb'
 F=pd.read_pickle(FH+'/F.pkl'); print(F.shape,F.columns.tolist()); 
 b=pd.read_pickle(FH+'/bound.pkl'); print(type(b)); print(b.head(3).to_string()[:1500] if hasattr(b,'head') else str(b)[:1500])
-import subprocess; print(subprocess.run("grep -n 'bound.pkl' -B70 /work/str-prokaryotes/analysis/22*.py | cut -c1-900 | tail -90",shell=True,capture_output=True,text=True).stdout)
+import subprocess; print(subprocess.run("grep -n 'bound.pkl' -B70 "+STR_WORK+"/str-prokaryotes/analysis/22*.py | cut -c1-900 | tail -90",shell=True,capture_output=True,text=True).stdout)
 
 # ---- step 8
 z=G[:,5]; print(z.min(),(z<0).sum(), z.max()); 
@@ -44,12 +45,12 @@ print(P.genome_size.loc[panel[sorted(set.union(*gs.values()))]].sum()/1e9)
 # ---- step 9
 d2=set(np.unique(G[z==nm['DUF559 domain-containing protein'],0]))
 U_=sorted(set.union(*gs.values())|d2); pr=sorted(gs['TIGR02436'])+[g for g in sorted(gs['GxxExxY']) if g not in gs['TIGR02436']]; pr+= [g for g in U_ if g not in set(pr)]
-os.makedirs('/work/mobility/fna',exist_ok=True)
-with open('/work/mobility/dl.txt','w') as f:
+os.makedirs(STR_WORK+'/mobility/fna',exist_ok=True)
+with open(STR_WORK+'/mobility/dl.txt','w') as f:
     for g in pr:
         fp=P.ftp_path[panel[g]].replace('ftp://','https://').rstrip('/'); f.write(f"{panel[g]} {fp}/{fp.rsplit('/',1)[1]}_genomic.fna.gz\n")
 print(len(pr))
-tsv=pd.read_csv('/work/mobility/hmm/hmm_PGAP.tsv',sep='\t',low_memory=False)
+tsv=pd.read_csv(STR_WORK+'/mobility/hmm/hmm_PGAP.tsv',sep='\t',low_memory=False)
 print(tsv[tsv.product_name.isin(['endonuclease domain-containing protein','DUF559 domain-containing protein','four helix bundle protein','GxxExxY protein'])].iloc[:,[0,1,2,3,5,6,8,10,19]].to_string())
 
 # ---- step 12
@@ -98,19 +99,19 @@ def fitch(T,D):
     return ch
 ch=fitch(T,Xd); g_=np.minimum(cnt[use],len(bi)-cnt[use]); RI=(g_-ch)/(g_-1)
 R=pd.DataFrame(dict(family=fm.family.values[use],cls=fm.gene_class.values[use],n=cnt[use],changes=ch,RI=RI)); R['per']=R.changes/g_
-R.to_csv('/work/mobility/patchiness_all.csv',index=False)
+R.to_csv(STR_WORK+'/mobility/patchiness_all.csv',index=False)
 for v in list(FAM.values())+['DUF559 domain-containing protein']: 
     r=R[R.family==v].iloc[0]; q=R[(R.n>r.n/1.25)&(R.n<r.n*1.25)&(R.family!=v)]; print(v,r.n,r.changes,round(r.per,3),'pctile among prevalence-matched',round((q.per<r.per).mean(),3),len(q)); print(q.groupby('cls').per.agg(['size','median']).round(3).T.to_string())
 
 # ---- step 13
 def sh(c): r=subprocess.run(c,shell=True,capture_output=True,text=True); return (r.stdout+r.stderr)
-print(sh("grep -n 'three_insertion\\|joint' -B25 -A6 /work/str-prokaryotes/analysis/37*.py | cut -c1-1200 | head -90"))
-print(sh("sed -n 80,140p /work/str-prokaryotes/src/strlib.py | cut -c1-900; cat /work/str-prokaryotes/Makefile; ls /work/mobility/fna | wc -l; du -sh /work/mobility/fna; ls /work/mobility/hmm"))
+print(sh("grep -n 'three_insertion\\|joint' -B25 -A6 "+STR_WORK+"/str-prokaryotes/analysis/37*.py | cut -c1-1200 | head -90"))
+print(sh("sed -n 80,140p "+STR_WORK+"/str-prokaryotes/src/strlib.py | cut -c1-900; cat "+STR_WORK+"/str-prokaryotes/Makefile; ls "+STR_WORK+"/mobility/fna | wc -l; du -sh "+STR_WORK+"/mobility/fna; ls "+STR_WORK+"/mobility/hmm"))
 
 # ---- step 17
 for t in ('bac','ar'):
     open(f'{N}/{t}.tree','w').write(gzip.open(f'{S}/gene_screen/{t}.tree.gz','rt').read())
-os.makedirs(N+'/src',exist_ok=True); print(sh(f'cp /work/str-prokaryotes/src/*.py /work/str-prokaryotes/src/*.c {N}/src/; cd {N}/src; gcc -O3 -march=native -shared -fPIC -o pic2.so pic.c -lm; gcc -O3 -march=native -shared -fPIC -o ir.so hairpin.c; ls {N}/src | wc -l'))
+os.makedirs(N+'/src',exist_ok=True); print(sh(f'cp {STR_WORK}/str-prokaryotes/src/*.py {STR_WORK}/str-prokaryotes/src/*.c {N}/src/; cd {N}/src; gcc -O3 -march=native -shared -fPIC -o pic2.so pic.c -lm; gcc -O3 -march=native -shared -fPIC -o ir.so hairpin.c; ls {N}/src | wc -l'))
 sys.path.insert(0,N+'/src'); import strlib as SL
 sp['y_arr_c']=np.log2(sp.arrays_corrected+.5)
 D=sp[['accession','tip','bp','gcf','draft','n_families','y_arrays','y_gc_tracts','y_at_tracts','y_units_2_4bp','y_all_STRs','order','class','phylum','family','genus']].copy(); D=D[D.tip.isin(SL.tipi)].reset_index(drop=True)
@@ -127,7 +128,7 @@ def run(y,tr,cov,lab):
 base=('ls','gz','gz2','draft')
 for f in ('fh','gx','du','duany'): run('y_arrays',[f],base,'alone')
 run('y_arrays',['fh','gx','du'],base,'joint'); run('y_arrays',['fh','gx','duany'],base,'joint'); print(round(time.time()-t0))
-J=pd.DataFrame(out,columns='model y terms term fold lo hi p lam n'.split()); print(J.round(4).to_string()); print(sh('ls /work/mobility/fna | wc -l'))
+J=pd.DataFrame(out,columns='model y terms term fold lo hi p lam n'.split()); print(J.round(4).to_string()); print(sh('ls '+STR_WORK+'/mobility/fna | wc -l'))
 
 # ---- step 18
 for y in ('y_gc_tracts','y_at_tracts','y_units_2_4bp','y_all_STRs'): run(y,['fh','gx','duany'],base,'joint')
@@ -138,17 +139,17 @@ full=D
 for lab,m in (('joint, complete genomes',D.draft==0),('joint, draft genomes',D.draft==1),('joint, Bacteroidota only',D.phylum=='Bacteroidota'),('joint, without Bacteroidota',D.phylum!='Bacteroidota')):
     D=full[m].reset_index(drop=True); run('y_arrays',['fh','gx','duany'],base if 'geno' not in lab else ('ls','gz','gz2'),lab)
 D=full
-J=pd.DataFrame(out,columns='model y terms term fold lo hi p lam n'.split()); J.to_csv('/work/mobility/joint.csv',index=False); print(J.iloc[10:].drop(columns='terms').round(4).to_string())
+J=pd.DataFrame(out,columns='model y terms term fold lo hi p lam n'.split()); J.to_csv(STR_WORK+'/mobility/joint.csv',index=False); print(J.iloc[10:].drop(columns='terms').round(4).to_string())
 ct=pd.crosstab([D.fh,D.gx],D.duany); print(ct); 
 print('genera-level phi',D.groupby('genus')[['fh','gx','duany']].mean().corr(method='spearman').round(2).to_string())
-print('species with both fh&gx',(D.fh*D.gx).sum(),'by phylum',D[(D.fh*D.gx)>0].phylum.value_counts().head(5).to_dict()); print(sh('ls /work/mobility/fna | wc -l'))
+print('species with both fh&gx',(D.fh*D.gx).sum(),'by phylum',D[(D.fh*D.gx)>0].phylum.value_counts().head(5).to_dict()); print(sh('ls '+STR_WORK+'/mobility/fna | wc -l'))
 
 # ---- step 24
 B_='TCAG'; CT={a+b+c:'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'[16*i+4*j+k] for i,a in enumerate(B_) for j,b in enumerate(B_) for k,c in enumerate(B_)}
 tr_=str.maketrans('ACGTN','TGCAN'); rc=lambda s:s.translate(tr_)[::-1]; aa=lambda s:''.join(CT.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
 def fna(a):
     S_=[]
-    for r in gzip.open(f'/work/mobility/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S_.append((h.split()[0],re.sub('[^ACGT]','N',q.replace('\n','').upper())))
+    for r in gzip.open(f'{STR_WORK}/mobility/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S_.append((h.split()[0],re.sub('[^ACGT]','N',q.replace('\n','').upper())))
     return S_
 gi={str(p):i for i,p in enumerate(panel)}; g0=np.searchsorted(G[:,0],np.arange(len(panel)+1))
 def test(a):
@@ -160,7 +161,7 @@ def test(a):
             if len(x)%3==0 and len(x): p=aa(x); res[(off,'ok' if p[-1]=='*' and '*' not in p[:-1] else 'bad')]+=1
     return res
 print(np.unique(G[:200000,4]),np.unique(G[:,6]))
-av=[f[:-7] for f in os.listdir('/work/mobility/fna') if f.endswith('.gz')]; print(len(av))
+av=[f[:-7] for f in os.listdir(STR_WORK+'/mobility/fna') if f.endswith('.gz')]; print(len(av))
 for a in av[:4]: print(a,test(a))
 # replicon check on multi-replicon genomes
 multi=[a for a in av[:200] if G[g0[gi[a]]:g0[gi[a]+1],1].max()>0][:6]
@@ -190,30 +191,31 @@ print('strong hairpins >=20 pairs with idn>=.8',((h.pairs>=20)&(h.idn>=.8)).sum(
 print(h.groupby('ph').agg(n=('pairs','size'),gen=('gen','nunique'),pairs=('pairs','median'),d5=('d5','median'),d3=('d3','median'),elen=('elen','median')).sort_values('n',ascending=False).head(10))
 # neighbouring overlap with adjacent genes: hairpin only within gap?
 print('arms reach into neighbour genes',((h.out5<0)|(h.out3<0)).mean())
-import subprocess as sbp; print(sh('ls /work/mobility/fna|wc -l; ls -la /work/mobility/af/params | head'))
+import subprocess as sbp; print(sh('ls '+STR_WORK+'/mobility/fna|wc -l; ls -la '+STR_WORK+'/mobility/af/params | head'))
 
 # ---- step 29
 WANT={'four helix bundle protein':'TIGR02436','GxxExxY protein':'GxxExxY','endonuclease domain-containing protein':'DUF559a','DUF559 domain-containing protein':'DUF559b',
  '50S ribosomal protein L20':'rpL20','50S ribosomal protein L19':'rpL19','30S ribosomal protein S13':'rpS13','50S ribosomal protein L18':'rpL18','30S ribosomal protein S11':'rpS11','50S ribosomal protein L17':'rpL17',
  'IS200/IS605 family transposase':'IS200','IS630 family transposase':'IS630','IS5 family transposase':'IS5','IS4 family transposase':'IS4','IS3 family transposase':'IS3','IS66 family insertion sequence element accessory protein TnpB':'IS66B','diversity-generating retroelement protein Avd':'Avd'}
 print({k:int(c[nm[k]]) if k in nm else None for k in WANT})
-pickle.dump(dict(want={nm[k]:v for k,v in WANT.items() if k in nm},pl=pl),open('/work/mobility/want.pkl','wb'))
-os.makedirs('/work/mobility/s',exist_ok=True)
-open('/work/mobility/s/extract.py','w').write(r'''
+pickle.dump(dict(want={nm[k]:v for k,v in WANT.items() if k in nm},pl=pl),open(STR_WORK+'/mobility/want.pkl','wb'))
+os.makedirs(STR_WORK+'/mobility/s',exist_ok=True)
+open(STR_WORK+'/mobility/s/extract.py','w').write(r'''
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')
 import os,sys,re,gzip,pickle,numpy as np
 from multiprocessing import Pool
-N='/work/mobility/work/.cache/ncbi'; O='/work/mobility/loci'; os.makedirs(O,exist_ok=True); FL=1500
+N=STR_WORK+'/mobility/work/.cache/ncbi'; O=STR_WORK+'/mobility/loci'; os.makedirs(O,exist_ok=True); FL=1500
 tr_=str.maketrans('ACGTN','TGCAN'); rc=lambda s:s.translate(tr_)[::-1]
 B='TCAG'; CT={a+b+c:'FFLLSSSSYY**CC*WLLLLPPPPHHQQRRRRIIIMTTTTNNKKSSRRVVVVAAAADDEEGGGG'[16*i+4*j+k] for i,a in enumerate(B) for j,b in enumerate(B) for k,c in enumerate(B)}
 aa=lambda s:''.join(CT.get(s[i:i+3],'X') for i in range(0,len(s)-2,3))
-w=pickle.load(open('/work/mobility/want.pkl','rb')); want,pl=w['want'],w['pl']
+w=pickle.load(open(STR_WORK+'/mobility/want.pkl','rb')); want,pl=w['want'],w['pl']
 z=np.load(N+'/genes.npz',allow_pickle=True); G=z['G']; panel=z['panel']; g0=np.searchsorted(G[:,0],np.arange(len(panel)+1)); gi={str(p):i for i,p in enumerate(panel)}
 KEEP={'TIGR02436','GxxExxY','DUF559a','DUF559b','IS200','Avd'}
 def one(a):
     f=f'{O}/{a}.pkl'
     if os.path.exists(f): return 1
     S=[]
-    for r in gzip.open(f'/work/mobility/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S.append((h.split()[0],re.sub('[^ACGT]','N',q.replace('\n','').upper())))
+    for r in gzip.open(f'{STR_WORK}/mobility/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S.append((h.split()[0],re.sub('[^ACGT]','N',q.replace('\n','').upper())))
     q=G[g0[gi[a]]:g0[gi[a]+1]]; n=len(q); out=[]
     for i in np.flatnonzero(np.isin(q[:,5],list(want))):
         _,r,s,e,st,p,ps=q[i]
@@ -228,15 +230,15 @@ def one(a):
         out.append(d)
     pickle.dump(out,open(f+'.t','wb')); os.replace(f+'.t',f); return 1
 if __name__=='__main__':
-    A=[f[:-7] for f in os.listdir('/work/mobility/fna') if f.endswith('.fna.gz')]; A=[a for a in A if not os.path.exists(f'{O}/{a}.pkl')]
+    A=[f[:-7] for f in os.listdir(STR_WORK+'/mobility/fna') if f.endswith('.fna.gz')]; A=[a for a in A if not os.path.exists(f'{O}/{a}.pkl')]
     with Pool(3) as p: r=p.map(one,A,chunksize=8)
     print(len(A),sum(r))
 ''')
-t0=time.time(); print(sh(f'{sys.executable} /work/mobility/s/extract.py; ls /work/mobility/fna | wc -l'),time.time()-t0)
+t0=time.time(); print(sh(f'{sys.executable} {STR_WORK}/mobility/s/extract.py; ls {STR_WORK}/mobility/fna | wc -l'),time.time()-t0)
 
 # ---- step 30
 try:
-    os.chdir('/work/mobility/pdb'); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/'
+    os.chdir(STR_WORK+'/mobility/pdb'); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/'
     print(sh(f'curl -sf -O {BP}derived_data/pdb_seqres.txt.gz; curl -sf -O {BP}derived_data/index/entries.idx; curl -sf -O {BP}derived_data/index/resolu.idx; ls -la; curl -sf -o 1vsr.cif.gz {BP}data/structures/divided/mmCIF/vs/1vsr.cif.gz; ls -la 1vsr.cif.gz'))
     o=[];
     for r in gzip.open('pdb_seqres.txt.gz','rt').read().split('>')[1:]:
@@ -278,10 +280,11 @@ pick=[]
 for r,m in cl.items():
     Lr=len(PS[r]); best=min(m,key=lambda x:(tot[x[:4]]>4000, max(res.get(x[:4],9),1.8)+ (tot[x[:4]]/4000) + (1-min(1,len(PS[x])/Lr))*2)); pick.append(best)
 open('pick.txt','w').write('\n'.join(pick)); print(len(pick),np.quantile([tot[x[:4]] for x in pick],[.5,.9,.99]),np.quantile([res.get(x[:4],9) for x in pick],[.1,.5,.9]))
-open('/work/mobility/s/pdbget.py','w').write(r'''
+open(STR_WORK+'/mobility/s/pdbget.py','w').write(r'''
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')
 import os,gzip,sys,time,urllib.request
 from multiprocessing import Pool
-D='/work/mobility/pdb/ch/'; os.makedirs(D,exist_ok=True); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/data/structures/divided/mmCIF/'
+D=STR_WORK+'/mobility/pdb/ch/'; os.makedirs(D,exist_ok=True); BP='https://pdbsnapshots.s3.us-west-2.amazonaws.com/20260101/pub/pdb/data/structures/divided/mmCIF/'
 def one(k):
     pdb,ch=k.split('_',1); f=D+k+'.pdb'
     if os.path.exists(f): return 1
@@ -306,7 +309,7 @@ def one(k):
         open(f,'w').write('\n'.join(out)+'\nEND\n'); return 1
     except Exception as e: return repr(e)[:60]
 if __name__=='__main__':
-    K=open('/work/mobility/pdb/pick.txt').read().split('\n'); t0=time.time(); import collections; c=collections.Counter()
+    K=open(STR_WORK+'/mobility/pdb/pick.txt').read().split('\n'); t0=time.time(); import collections; c=collections.Counter()
     with Pool(24) as p:
         for i,r in enumerate(p.imap_unordered(one,K,chunksize=8)):
             c[str(r)]+=1
@@ -315,7 +318,7 @@ if __name__=='__main__':
 ''')
 
 # ---- step 36
-open('/work/mobility/s/sw.c','w').write(r'''
+open(STR_WORK+'/mobility/s/sw.c','w').write(r'''
 #include <string.h>
 #include <stdlib.h>
 // local alignment, match +1 mismatch -2 gap -3; o: i0,i1,j0,j1,matches,len
@@ -324,18 +327,18 @@ int sw(const char*a,int n,const char*b,int m,int*o){ int W=m+1; int*H=calloc((si
  int i=bi,j=bj,M=0,L=0; while(T[i*W+j]){ L++; if(T[i*W+j]==1){M+=a[i-1]==b[j-1];i--;j--;} else if(T[i*W+j]==2)i--; else j--; }
  o[0]=i;o[1]=bi;o[2]=j;o[3]=bj;o[4]=M;o[5]=L; free(H);free(T); return best; }
 ''')
-print(sh('gcc -O3 -march=native -shared -fPIC -o /work/mobility/s/sw.so /work/mobility/s/sw.c'))
-import ctypes; _sw=ctypes.CDLL('/work/mobility/s/sw.so')
+print(sh('gcc -O3 -march=native -shared -fPIC -o '+STR_WORK+'/mobility/s/sw.so '+STR_WORK+'/mobility/s/sw.c'))
+import ctypes; _sw=ctypes.CDLL(STR_WORK+'/mobility/s/sw.so')
 def sw(a,b): o=(ctypes.c_int*6)(); s=_sw.sw(a.encode(),len(a),b.encode(),len(b),o); return (s,)+tuple(o)
 def loadloci(fam=('TIGR02436',)):
     r=[]
-    for f in os.listdir('/work/mobility/loci'):
-        r+= [d for d in pickle.load(open('/work/mobility/loci/'+f,'rb')) if d['fam'] in fam]
+    for f in os.listdir(STR_WORK+'/mobility/loci'):
+        r+= [d for d in pickle.load(open((STR_WORK+'/mobility/loci/')+f,'rb')) if d['fam'] in fam]
     return pd.DataFrame(r)
-print(sh(f'{sys.executable} /work/mobility/s/extract.py'))
+print(sh(f'{sys.executable} {STR_WORK}/mobility/s/extract.py'))
 TL=loadloci(); TL['genus']=P.genus.reindex(TL.asm).values; print(len(TL),TL.asm.nunique(),TL.genus.nunique())
 def genus_run(ge,d,asms,thr=3):
-    W_=f'/work/mobility/tmp/{re.sub("[^A-Za-z0-9]","_",str(ge))}'; os.makedirs(W_,exist_ok=True); seqs={}
+    W_=f'{STR_WORK}/mobility/tmp/{re.sub("[^A-Za-z0-9]","_",str(ge))}'; os.makedirs(W_,exist_ok=True); seqs={}
     with open(W_+'/db.fa','w') as f:
         for a in asms:
             for n_,s in fna(a): seqs[(a,n_)]=s; f.write(f'>{a}|{n_}\n{s}\n')
@@ -344,7 +347,7 @@ def genus_run(ge,d,asms,thr=3):
     sh(f'cd {W_}; makeblastdb -in db.fa -dbtype nucl -out db >/dev/null; blastn -task blastn -reward 1 -penalty -1 -gapopen 2 -gapextend 1 -query q.fa -db db -evalue 1e-10 -perc_identity 70 -num_threads {thr} -max_target_seqs 200 -outfmt "6 qseqid sseqid pident length qstart qend sstart send evalue bitscore qlen" -out o.tsv')
     o=pd.read_csv(W_+'/o.tsv',sep='\t',header=None,names='q s id len qs qe ss se ev bit ql'.split()) if os.path.getsize(W_+'/o.tsv') else pd.DataFrame(columns='q s id len qs qe ss se ev bit ql'.split()); shutil.rmtree(W_)
     return o,seqs
-os.makedirs('/work/mobility/tmp',exist_ok=True)
+os.makedirs(STR_WORK+'/mobility/tmp',exist_ok=True)
 def empties(ge,d,asms):
     o,seqs=genus_run(ge,d,asms); out=[]
     if not len(o): return out
@@ -373,12 +376,12 @@ def empties(ge,d,asms):
     return out
 t0=time.time(); ge=TL.genus.value_counts().index[:3]; 
 for x in ge: 
-    d=TL[TL.genus==x]; as_=[a for a in P.index[P.genus==x] if os.path.exists(f'/work/mobility/fna/{a}.fna.gz')][:12]; o=pd.DataFrame(empties(x,d,as_)); print(x,len(d),len(as_),len(o),round(time.time()-t0)); 
+    d=TL[TL.genus==x]; as_=[a for a in P.index[P.genus==x] if os.path.exists(f'{STR_WORK}/mobility/fna/{a}.fna.gz')][:12]; o=pd.DataFrame(empties(x,d,as_)); print(x,len(d),len(as_),len(o),round(time.time()-t0)); 
     if len(o): z=o[(o.lid>.9)&(o.rid>.9)&(o.llen>60)&(o.rlen>60)]; print(z.ov.value_counts().sort_index().to_dict()); print(z[['llen','lid','rlen','rid','ov','left_keep','right_keep','ins','tsd','dist']].head(8).to_string())
 
 # ---- step 39
 import zipfile
-zf=zipfile.ZipFile('/work/STR_prokaryotes_data_tables.zip')
+zf=zipfile.ZipFile(STR_WORK+'/STR_prokaryotes_data_tables.zip')
 A1=pd.read_csv(gzip.open(zf.open('STR_prokaryotes_data/3_Supplementary_Data/Supplementary_Data_1_all_genomes.csv.gz')),low_memory=False); print(A1.shape,A1.columns.tolist()[:40]); print(A1.iloc[0].astype(str).str[:80].to_dict())
 f1=pd.read_csv(S+'/csv/finished_genome_repeat_counts.csv.gz',usecols=['index','spid']); pspid=f1.set_index('index').spid
 tp=[panel[g] for g in gs['TIGR02436']]; gp_=[panel[g] for g in gs['GxxExxY']]; 
@@ -387,8 +390,8 @@ for lab,x in (('TIGR',tp),('Gxx',gp_)):
     k=pspid.reindex(x).dropna(); m=n.reindex(k); print(lab,len(k),'species with >=2 finished',(m>=2).sum(),'>=4',(m>=4).sum(),'sum capped 6',np.minimum(m-1,6).sum())
 
 # ---- step 40
-print(sh('curl -sf -m 600 -o /work/mobility/as.txt https://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/assembly_summary.txt; ls -la /work/mobility/as.txt; ls /work/mobility/pdb/ch | wc -l; ls /work/mobility/fna | wc -l'))
-AS=pd.read_csv('/work/mobility/as.txt',sep='\t',skiprows=1,low_memory=False,usecols=lambda c:c.lstrip('#') in('assembly_accession','species_taxid','organism_name','assembly_level','contig_count','genome_size','ftp_path','scaffold_count','excluded_from_refseq')).rename(columns=lambda c:c.lstrip('#')).set_index('assembly_accession'); print(AS.shape)
+print(sh('curl -sf -m 600 -o '+STR_WORK+'/mobility/as.txt https://ftp.ncbi.nlm.nih.gov/genomes/refseq/bacteria/assembly_summary.txt; ls -la '+STR_WORK+'/mobility/as.txt; ls '+STR_WORK+'/mobility/pdb/ch | wc -l; ls '+STR_WORK+'/mobility/fna | wc -l'))
+AS=pd.read_csv(STR_WORK+'/mobility/as.txt',sep='\t',skiprows=1,low_memory=False,usecols=lambda c:c.lstrip('#') in('assembly_accession','species_taxid','organism_name','assembly_level','contig_count','genome_size','ftp_path','scaffold_count','excluded_from_refseq')).rename(columns=lambda c:c.lstrip('#')).set_index('assembly_accession'); print(AS.shape)
 A1s=A1.set_index('assembly').species; print(A1.source.value_counts().to_dict())
 tsp=pspid.reindex(tp).dropna(); cand=A1[A1.species.isin(set(tsp))&A1.assembly.isin(AS.index)]; cand=cand[~cand.assembly.isin(set(tp))]; cand['cc']=AS.contig_count.reindex(cand.assembly).astype(float).values
 print(len(cand),cand.species.nunique()); 
@@ -396,17 +399,18 @@ cand['r']=np.random.default_rng(0).random(len(cand)); cand['comp']=cand.source.e
 sel=cand.sort_values(['comp','r'],ascending=[False,True]).groupby('species').head(6); print(len(sel),sel.species.nunique(),sel.comp.sum())
 
 # ---- step 41
-sel.to_csv('/work/mobility/strains.csv',index=False)
-L=[l.split() for l in open('/work/mobility/dl.txt')]; prio=set(panel[g] for g in gs['TIGR02436']|gs['GxxExxY'])
+sel.to_csv(STR_WORK+'/mobility/strains.csv',index=False)
+L=[l.split() for l in open(STR_WORK+'/mobility/dl.txt')]; prio=set(panel[g] for g in gs['TIGR02436']|gs['GxxExxY'])
 l1=[x for x in L if x[0] in prio]; du=[x for x in L if x[0] not in prio]; dg=pd.Series([x[0] for x in du]); gn=P.genus.reindex(dg).values; keep=dg[pd.Series(gn).fillna('x').groupby(gn).cumcount().fillna(0)<1].tolist(); print(len(l1),len(du),len(keep))
 u=lambda a:(lambda fp:f"{fp}/{fp.rsplit('/',1)[1]}_genomic.fna.gz")(AS.ftp_path[a].replace('ftp://','https://').rstrip('/'))
 l2=[(a,u(a)) for a in sel.assembly]; ks=set(keep); l3=[x for x in du if x[0] in ks]
 M=[]; i=0
-full=l1+l2+l3; open('/work/mobility/dl2.txt','w').write('\n'.join(f'{a} {b}' for a,b in full)+'\n'); print(len(full))
-open('/work/mobility/s/dl.py','w').write(r'''
+full=l1+l2+l3; open(STR_WORK+'/mobility/dl2.txt','w').write('\n'.join(f'{a} {b}' for a,b in full)+'\n'); print(len(full))
+open(STR_WORK+'/mobility/s/dl.py','w').write(r'''
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')
 import os,time,threading,subprocess
 from concurrent.futures import ThreadPoolExecutor
-os.chdir('/work/mobility/fna')
+os.chdir(STR_WORK+'/mobility/fna')
 for f in os.listdir('.'):
     if f.endswith('.tmp'): os.remove(f)
 lock=threading.Lock(); nxt=[time.time()]
@@ -421,20 +425,20 @@ def get(l):
         if r==0 and subprocess.run(['gzip','-t',a+'.tmp']).returncode==0: os.rename(a+'.tmp',a+'.fna.gz'); return 1
         time.sleep(5*(k+1))
     return a
-L=open('/work/mobility/dl2.txt').read().split('\n')[:-1]; t0=time.time()
+L=open(STR_WORK+'/mobility/dl2.txt').read().split('\n')[:-1]; t0=time.time()
 with ThreadPoolExecutor(16) as ex: r=list(ex.map(get,L))
 print(sum(x==1 for x in r),[x for x in r if x!=1][:20],round(time.time()-t0))
 ''')
 
 # ---- step 43
-x=open('/work/mobility/s/extract.py').read().replace("A=[a for a in A if not","A=[a for a in A if a in gi and not"); open('/work/mobility/s/extract.py','w').write(x)
-print(sh(f'{sys.executable} /work/mobility/s/extract.py'))
+x=open(STR_WORK+'/mobility/s/extract.py').read().replace("A=[a for a in A if not","A=[a for a in A if a in gi and not"); open(STR_WORK+'/mobility/s/extract.py','w').write(x)
+print(sh(f'{sys.executable} {STR_WORK}/mobility/s/extract.py'))
 AL=loadloci(('TIGR02436','GxxExxY','DUF559a','DUF559b','Avd')); print(AL.fam.value_counts().to_dict())
 ok=(AL.ps==0)&AL.prot.str.endswith('*')&~AL.prot.str[:-1].str.contains(r'\*'); print('intact',ok.groupby(AL.fam).mean().round(3).to_dict()); AL=AL[ok].reset_index(drop=True); AL['prot']=AL.prot.str[:-1]
-open('/work/mobility/all.faa','w').write(''.join(f'>{i}|{f}\n{p}\n' for i,f,p in zip(AL.index,AL.fam,AL.prot)))
+open(STR_WORK+'/mobility/all.faa','w').write(''.join(f'>{i}|{f}\n{p}\n' for i,f,p in zip(AL.index,AL.fam,AL.prot)))
 print(AL.groupby('fam').prot.apply(lambda s:s.str.len().quantile([.05,.5,.95]).tolist()))
-print(sh('cd /work/mobility; cat hmm/*.HMM > q.hmm; hmmsearch --cut_tc --tblout h.tbl --noali q.hmm all.faa > /dev/null; hmmsearch --noali --tblout h2.tbl -E 1e-3 q.hmm all.faa >/dev/null; grep -c . h.tbl; grep -v "^#" h2.tbl | head -2'))
-rows=[l.split()[:6] for l in open('/work/mobility/h2.tbl') if l[0]!='#']; H2=pd.DataFrame(rows,columns='t a q qa ev sc'.split()); H2['fam']=H2.t.str.split('|').str[1]; H2['sc']=H2.sc.astype(float); print(pd.crosstab(H2.fam,H2.q)); print(H2.groupby(['fam','q']).sc.median())
+print(sh('cd '+STR_WORK+'/mobility; cat hmm/*.HMM > q.hmm; hmmsearch --cut_tc --tblout h.tbl --noali q.hmm all.faa > /dev/null; hmmsearch --noali --tblout h2.tbl -E 1e-3 q.hmm all.faa >/dev/null; grep -c . h.tbl; grep -v "^#" h2.tbl | head -2'))
+rows=[l.split()[:6] for l in open(STR_WORK+'/mobility/h2.tbl') if l[0]!='#']; H2=pd.DataFrame(rows,columns='t a q qa ev sc'.split()); H2['fam']=H2.t.str.split('|').str[1]; H2['sc']=H2.sc.astype(float); print(pd.crosstab(H2.fam,H2.q)); print(H2.groupby(['fam','q']).sc.median())
 
 # ---- step 45
 AL['phylum']=P.phylum.reindex(AL.asm).values; AL['order']=P.order.reindex(AL.asm).values; AL['family']=P.family.reindex(AL.asm).values; AL['genus']=P.genus.reindex(AL.asm).values
@@ -446,39 +450,39 @@ for k,c_ in enumerate(['irs','u0','u1','v0','v1','pairs','L']): AL[c_]=[t[k] for
 AL['lu']=np.minimum(AL.a,150); AL['op']=AL.su&AL.sd
 print(AL.groupby('fam').agg(n=('irs','size'),hp=('irs',lambda x:(x>=30).mean()),op=('op','mean'),gu=('gu','median'),gd=('gd','median'),gen=('genus','nunique')).round(3))
 famset={'TIGR02436':['TIGR02436'],'GxxExxY':['GxxExxY'],'DUF559':['DUF559a','DUF559b']}
-os.makedirs('/work/mobility/aln',exist_ok=True); CLU={}
+os.makedirs(STR_WORK+'/mobility/aln',exist_ok=True); CLU={}
 for f,v in famset.items():
-    x=AL[AL.fam.isin(v)&AL.prot.str.len().between(80,200)]; x=x.drop_duplicates('prot'); open(f'/work/mobility/aln/{f}.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(x.index,x.prot)))
-    sh(f'cd /work/mobility/aln; mmseqs easy-cluster {f}.fa {f}_c70 tmp --min-seq-id 0.7 -c 0.8 --threads 3 -v 1; mmseqs easy-cluster {f}.fa {f}_c50 tmp --min-seq-id 0.5 -c 0.8 --threads 3 -v 1')
-    c7=pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None); c5=pd.read_csv(f'/work/mobility/aln/{f}_c50_cluster.tsv',sep='\t',header=None); CLU[f]=c7; print(f,len(x),'c70',c7[0].nunique(),'c50',c5[0].nunique()); big=c5[0].value_counts().head(6); print([(int(k),int(v),AL.asm[k],P.organism_name[AL.asm[k]],len(AL.prot[k]),int(AL.irs[k])) for k,v in big.items()])
+    x=AL[AL.fam.isin(v)&AL.prot.str.len().between(80,200)]; x=x.drop_duplicates('prot'); open(f'{STR_WORK}/mobility/aln/{f}.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(x.index,x.prot)))
+    sh(f'cd {STR_WORK}/mobility/aln; mmseqs easy-cluster {f}.fa {f}_c70 tmp --min-seq-id 0.7 -c 0.8 --threads 3 -v 1; mmseqs easy-cluster {f}.fa {f}_c50 tmp --min-seq-id 0.5 -c 0.8 --threads 3 -v 1')
+    c7=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None); c5=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c50_cluster.tsv',sep='\t',header=None); CLU[f]=c7; print(f,len(x),'c70',c7[0].nunique(),'c50',c5[0].nunique()); big=c5[0].value_counts().head(6); print([(int(k),int(v),AL.asm[k],P.organism_name[AL.asm[k]],len(AL.prot[k]),int(AL.irs[k])) for k,v in big.items()])
 
 # ---- step 47
 del G,z,zs,o,X,Xb,Xd,M; import gc as _gc; _gc.collect()
-AL.to_pickle('/work/mobility/AL_part.pkl')
+AL.to_pickle(STR_WORK+'/mobility/AL_part.pkl')
 for f in famset:
-    c5=pd.read_csv(f'/work/mobility/aln/{f}_c50_cluster.tsv',sep='\t',header=None); c7=pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None); big=c5[0].value_counts().head(6); print(f,len(c5),'c70',c7[0].nunique(),'c50',c5[0].nunique(),[(int(k),int(v),P.organism_name[AL.asm[k]],len(AL.prot[k]),int(AL.irs[k])) for k,v in big.items()])
+    c5=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c50_cluster.tsv',sep='\t',header=None); c7=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None); big=c5[0].value_counts().head(6); print(f,len(c5),'c70',c7[0].nunique(),'c50',c5[0].nunique(),[(int(k),int(v),P.organism_name[AL.asm[k]],len(AL.prot[k]),int(AL.irs[k])) for k,v in big.items()])
 print(sh('free -g | head -2'))
 # alignment per family from cluster representatives at 70% identity, both long rendition for trees and a3m for AlphaFold
-ps=[sbp.Popen(f'cd /work/mobility/aln; mafft --thread 1 --retree 2 --maxiterate 0 --quiet {f}_c70_rep_seq.fasta > {f}_c70.aln',shell=True) for f in famset]; print([p.wait() for p in ps])
+ps=[sbp.Popen(f'cd {STR_WORK}/mobility/aln; mafft --thread 1 --retree 2 --maxiterate 0 --quiet {f}_c70_rep_seq.fasta > {f}_c70.aln',shell=True) for f in famset]; print([p.wait() for p in ps])
 def rfa(f): 
     d={}
     for r in open(f).read().split('>')[1:]: h_,q_=r.split('\n',1); d[h_.split()[0]]=q_.replace('\n','')
     return d
 def a3m(f,qid,out):
-    a=rfa(f'/work/mobility/aln/{f}_c70.aln'); q=a[qid]; keep=np.array([c!='-' for c in q]); L=[f'>{qid}\n{q.replace("-","")}']
+    a=rfa(f'{STR_WORK}/mobility/aln/{f}_c70.aln'); q=a[qid]; keep=np.array([c!='-' for c in q]); L=[f'>{qid}\n{q.replace("-","")}']
     for k,s in a.items():
         if k==qid: continue
         t=''.join(c if m else c.lower() for c,m in zip(s,keep) if m or c!='-'); 
         cov=sum(c!='-' for c,m in zip(s,keep) if m)/keep.sum()
         if cov>.6: L.append(f'>{k}\n{t}')
     open(out,'w').write('\n'.join(L)+'\n'); return len(L)
-print({f:(len(rfa(f'/work/mobility/aln/{f}_c70.aln')),) for f in famset})
+print({f:(len(rfa(f'{STR_WORK}/mobility/aln/{f}_c70.aln')),) for f in famset})
 
 # ---- step 48
 try:
-    os.makedirs('/work/mobility/af/in',exist_ok=True)
-    PT,PS=pickle.load(open('/work/mobility/pdb/names.pkl','rb')); bt=PS['2rld_A'].replace('X','M'); print(len(bt),bt)
-    for f,q_ in (('GxxExxY',8495),('GxxExxY',3577),('GxxExxY',101),('DUF559',1555),('DUF559',5156),('DUF559',6197)): print(f,q_,AL.prot[q_],a3m(f,str(q_),f'/work/mobility/af/in/{f}_{q_}.a3m'))
+    os.makedirs(STR_WORK+'/mobility/af/in',exist_ok=True)
+    PT,PS=pickle.load(open(STR_WORK+'/mobility/pdb/names.pkl','rb')); bt=PS['2rld_A'].replace('X','M'); print(len(bt),bt)
+    for f,q_ in (('GxxExxY',8495),('GxxExxY',3577),('GxxExxY',101),('DUF559',1555),('DUF559',5156),('DUF559',6197)): print(f,q_,AL.prot[q_],a3m(f,str(q_),f'{STR_WORK}/mobility/af/in/{f}_{q_}.a3m'))
     # validation target with a known crystal structure, no template given
 except Exception:
     __import__("builtins").print("cell 48 failed; going on:", __import__("builtins").ascii(__import__("sys").exc_info()[1]))
@@ -486,44 +490,44 @@ except Exception:
 # ---- step 49
 import time,subprocess,os
 time.sleep(20)
-r=subprocess.run('nice -n 3 colabfold_batch --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --sort-queries-by length /work/mobility/af/in /work/mobility/af/out > /work/mobility/af/log 2>&1; tail -5 /work/mobility/af/log',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run('nice -n 3 colabfold_batch --data '+STR_WORK+'/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --sort-queries-by length '+STR_WORK+'/mobility/af/in '+STR_WORK+'/mobility/af/out > '+STR_WORK+'/mobility/af/log 2>&1; tail -5 '+STR_WORK+'/mobility/af/log',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 50
-PT,PS=pickle.load(open('/work/mobility/pdb/names.pkl','rb')); bt=PS['2rld_A'].replace('X','M'); del PT,PS; _gc.collect(); os.makedirs('/work/mobility/af/in2',exist_ok=True)
-rep={f:pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None).set_index(1)[0] for f in famset}; AFQ={}
+PT,PS=pickle.load(open(STR_WORK+'/mobility/pdb/names.pkl','rb')); bt=PS['2rld_A'].replace('X','M'); del PT,PS; _gc.collect(); os.makedirs(STR_WORK+'/mobility/af/in2',exist_ok=True)
+rep={f:pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None).set_index(1)[0] for f in famset}; AFQ={}
 for f,q_ in (('GxxExxY',3577),('GxxExxY',101),('DUF559',1555),('DUF559',5156),('DUF559',6197)):
-    r_=int(rep[f][q_]); AFQ[f'{f}_{r_}']=r_; print(f,q_,r_,P.organism_name[AL.asm[r_]],AL.prot[r_],a3m(f,str(r_),f'/work/mobility/af/in2/{f}_{r_}.a3m'))
-open('/work/mobility/aln/bt.fa','w').write('>bt\n'+bt+'\n'); sh('cd /work/mobility/aln; mafft --thread 2 --quiet --add bt.fa TIGR02436_c70.aln > BT_c70.aln'); print('bt',a3m('BT','bt','/work/mobility/af/in2/BT0352_2rld.a3m'))
-print(sh('ls /work/mobility/af/in2 /work/mobility/af/in; tail -3 /work/mobility/af/log; curl -s https://ftp.ncbi.nlm.nih.gov/pub/mmdb/cdd/little_endian/ | sed "s/<[^>]*>//g"'))
+    r_=int(rep[f][q_]); AFQ[f'{f}_{r_}']=r_; print(f,q_,r_,P.organism_name[AL.asm[r_]],AL.prot[r_],a3m(f,str(r_),f'{STR_WORK}/mobility/af/in2/{f}_{r_}.a3m'))
+open(STR_WORK+'/mobility/aln/bt.fa','w').write('>bt\n'+bt+'\n'); sh('cd '+STR_WORK+'/mobility/aln; mafft --thread 2 --quiet --add bt.fa TIGR02436_c70.aln > BT_c70.aln'); print('bt',a3m('BT','bt',STR_WORK+'/mobility/af/in2/BT0352_2rld.a3m'))
+print(sh('ls '+STR_WORK+'/mobility/af/in2 '+STR_WORK+'/mobility/af/in; tail -3 '+STR_WORK+'/mobility/af/log; curl -s https://ftp.ncbi.nlm.nih.gov/pub/mmdb/cdd/little_endian/ | sed "s/<[^>]*>//g"'))
 
 # ---- step 53
-print(sh(f'{sys.executable} /work/mobility/s/extract.py; cat /work/mobility/af/log; ls /work/mobility/fna | wc -l; ls /work/mobility/pdb/ch | wc -l'))
-allr=[d for f in os.listdir('/work/mobility/loci') for d in pickle.load(open('/work/mobility/loci/'+f,'rb'))]
+print(sh(f'{sys.executable} {STR_WORK}/mobility/s/extract.py; cat {STR_WORK}/mobility/af/log; ls {STR_WORK}/mobility/fna | wc -l; ls {STR_WORK}/mobility/pdb/ch | wc -l'))
+allr=[d for f in os.listdir(STR_WORK+'/mobility/loci') for d in pickle.load(open((STR_WORK+'/mobility/loci/')+f,'rb'))]
 AA=pd.DataFrame([{k:d.get(k) for k in ('asm','fam','ctg','s','e','st','ps','prot','i')} for d in allr]); print(len(AA),AA.asm.nunique()); 
 AA=AA[(AA.ps==0)&AA.prot.str.endswith('*')&~AA.prot.str[:-1].str.contains(r'\*')]; AA['prot']=AA.prot.str[:-1]
 for c_ in ('genus','family','order','class','phylum'): AA[c_]=P[c_].reindex(AA.asm).values
 AA['fam2']=AA.fam.replace({'DUF559a':'DUF559','DUF559b':'DUF559'})
 AA['ln']=AA.prot.str.len(); print(AA.groupby('fam2').agg(n=('ln','size'),g=('asm','nunique'),gen=('genus','nunique'),ph=('phylum','nunique'),ln=('ln','median')))
-AA.to_pickle('/work/mobility/AA.pkl')
+AA.to_pickle(STR_WORK+'/mobility/AA.pkl')
 
 # ---- step 54
 # sample: same genomes for every family; trees of equal size
 rng=np.random.default_rng(1)
 FM=['TIGR02436','GxxExxY','DUF559','IS200','IS66B','IS630','rpL20','rpL19','rpS13','rpL18','rpS11','rpL17']
-os.makedirs('/work/mobility/tr',exist_ok=True); lines=[]; TS={}
+os.makedirs(STR_WORK+'/mobility/tr',exist_ok=True); lines=[]; TS={}
 def cdh(ix): return ix
 for f in FM:
     x=AA[(AA.fam2==f)&AA.family.notna()&AA.phylum.notna()]; lo,hi=(80,200) if f!='IS630' else (150,400); x=x[x.ln.between(lo,hi)].drop_duplicates(['prot','genus'])
     # one random copy per genus per replicate, up to 300 genera
     for rep_ in range(3):
-        y=x.sample(frac=1,random_state=rep_).groupby('genus').head(1); y=y.sample(min(300,len(y)),random_state=rep_); k=f'{f}_{rep_}'; TS[k]=y; open(f'/work/mobility/tr/{k}.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(y.index,y.prot)))
+        y=x.sample(frac=1,random_state=rep_).groupby('genus').head(1); y=y.sample(min(300,len(y)),random_state=rep_); k=f'{f}_{rep_}'; TS[k]=y; open(f'{STR_WORK}/mobility/tr/{k}.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(y.index,y.prot)))
         lines.append(k)
-open('/work/mobility/tr/list','w').write('\n'.join(lines)); print(len(lines),{k:len(v) for k,v in TS.items() if k.endswith('_0')})
-t0=time.time(); print(sh("cd /work/mobility/tr; cat list | xargs -P 4 -I{} sh -c 'mafft --auto --quiet --thread 1 {}.fa > {}.aln 2>/dev/null; trimal -in {}.aln -out {}.tr -gt 0.3 >/dev/null; FastTree -quiet -lg -gamma {}.tr > {}.nwk 2>/dev/null'; ls *.nwk | wc -l"),round(time.time()-t0))
+open(STR_WORK+'/mobility/tr/list','w').write('\n'.join(lines)); print(len(lines),{k:len(v) for k,v in TS.items() if k.endswith('_0')})
+t0=time.time(); print(sh("cd "+STR_WORK+"/mobility/tr; cat list | xargs -P 4 -I{} sh -c 'mafft --auto --quiet --thread 1 {}.fa > {}.aln 2>/dev/null; trimal -in {}.aln -out {}.tr -gt 0.3 >/dev/null; FastTree -quiet -lg -gamma {}.tr > {}.nwk 2>/dev/null'; ls *.nwk | wc -l"),round(time.time()-t0))
 
 # ---- step 55
 import subprocess
-r=subprocess.run('mv /work/mobility/af/in/*.a3m /work/mobility/af/in2/; nice -n 3 colabfold_batch --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; tail -5 /work/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run('mv '+STR_WORK+'/mobility/af/in/*.a3m '+STR_WORK+'/mobility/af/in2/; nice -n 3 colabfold_batch --data '+STR_WORK+'/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length '+STR_WORK+'/mobility/af/in2 '+STR_WORK+'/mobility/af/out > '+STR_WORK+'/mobility/af/log2 2>&1; tail -5 '+STR_WORK+'/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 57
 from ete3 import Tree as ET
@@ -566,7 +570,7 @@ def fitchk(t,lab):
             s_[nd]=cur
     return st,len(set(codes))
 def evalt(k):
-    y=TS[k]; y=y[P.tip.reindex(y.asm).isin(ixb).values]; g=ET(open(f'/work/mobility/tr/{k}.nwk').read()); nn=[str(i) for i in y.index]; g.prune(nn,preserve_branch_length=True); g.set_outgroup(g.get_midpoint_outgroup()); h_=ET(sub_newick(P.tip[y.asm].values,nn)); r_=dict(k=k,n=len(nn))
+    y=TS[k]; y=y[P.tip.reindex(y.asm).isin(ixb).values]; g=ET(open(f'{STR_WORK}/mobility/tr/{k}.nwk').read()); nn=[str(i) for i in y.index]; g.prune(nn,preserve_branch_length=True); g.set_outgroup(g.get_midpoint_outgroup()); h_=ET(sub_newick(P.tip[y.asm].values,nn)); r_=dict(k=k,n=len(nn))
     rf=g.robinson_foulds(h_,unrooted_trees=True); r_['nRF']=rf[0]/rf[1]
     A_,B__=dmat(g,nn),dmat(h_,nn); iu=np.triu_indices(len(nn),1); r_['rho']=stats.spearmanr(A_[iu],B__[iu])[0]
     # triplet agreement on random triples
@@ -581,11 +585,11 @@ def evalt(k):
     for lv in ('order','phylum'):
         v=y[lv].values; c_=pd.Series(v).map(pd.Series(v).value_counts()).values>=2; r_['nn_other_'+lv]=np.mean(v[nn1][c_]!=v[c_])
     return r_
-import time; t0=time.time(); done=[k for k in lines if os.path.exists(f'/work/mobility/tr/{k}.nwk') and os.path.getsize(f'/work/mobility/tr/{k}.nwk')>100]; print(len(done)); r0=evalt('TIGR02436_0'); print(r0,round(time.time()-t0,1)); print(evalt('rpL20_0'))
+import time; t0=time.time(); done=[k for k in lines if os.path.exists(f'{STR_WORK}/mobility/tr/{k}.nwk') and os.path.getsize(f'{STR_WORK}/mobility/tr/{k}.nwk')>100]; print(len(done)); r0=evalt('TIGR02436_0'); print(r0,round(time.time()-t0,1)); print(evalt('rpL20_0'))
 
 # ---- step 59
 import subprocess
-open('/work/mobility/s/cf.py','w').write(r'''
+open(STR_WORK+'/mobility/s/cf.py','w').write(r'''
 # run ColabFold on the CPU: switch off bfloat16, which the CPU backend does not support
 import sys
 from alphafold.model import config
@@ -601,15 +605,15 @@ from colabfold.batch import main
 sys.argv[0]='colabfold_batch'; main()
 ''')
 import sys
-r=subprocess.run(f'cd /work/mobility/af; grep -rn "bfloat16" $({sys.executable} -c "import alphafold,os;print(list(alphafold.__path__)[0])")/model/*.py | head; rm -rf out; nice -n 3 {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; tail -5 /work/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-2500:])
+r=subprocess.run(f'cd {STR_WORK}/mobility/af; grep -rn "bfloat16" $({sys.executable} -c "import alphafold,os;print(list(alphafold.__path__)[0])")/model/*.py | head; rm -rf out; nice -n 3 {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; tail -5 {STR_WORK}/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-2500:])
 
 # ---- step 61
-t0=time.time(); EV=pd.DataFrame([evalt(k) for k in lines]); EV['fam']=EV.k.str.rsplit('_',n=1).str[0]; EV.to_csv('/work/mobility/tree_compare.csv',index=False)
+t0=time.time(); EV=pd.DataFrame([evalt(k) for k in lines]); EV['fam']=EV.k.str.rsplit('_',n=1).str[0]; EV.to_csv(STR_WORK+'/mobility/tree_compare.csv',index=False)
 print(EV.groupby('fam')[['n','nRF','rho','triplet','phylum_RI','order_RI','nn_other_order','nn_other_phylum']].mean().round(3).sort_values('triplet').to_string(),round(time.time()-t0))
 
 # ---- step 62
 import subprocess,sys
-open('/work/mobility/s/cf.py','w').write(r'''
+open(STR_WORK+'/mobility/s/cf.py','w').write(r'''
 # run ColabFold on the CPU: bfloat16, which the CPU backend does not support, is switched off
 import sys
 import colabfold.batch as b
@@ -618,7 +622,7 @@ def run(*a,**k): k['use_bfloat16']=False; return _r(*a,**k)
 b.run=run
 sys.argv[0]='colabfold_batch'; b.main()
 ''')
-r=subprocess.run(f'cd /work/mobility/af; rm -rf out; nice -n 3 {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; tail -5 /work/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run(f'cd {STR_WORK}/mobility/af; rm -rf out; nice -n 3 {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 256:512 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; tail -5 {STR_WORK}/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 63
 LX=pd.DataFrame([d for d in allr if 'seq' in d]); del allr; _gc.collect()
@@ -629,10 +633,10 @@ tmp=[ir(s[max(0,a-150):a],s[b:b+150]) for s,a,b in zip(LX.seq,LX.a,LX.b)]
 for k,c_ in enumerate(['irs','u0','u1','v0','v1','pairs','L']): LX[c_]=[t[k] for t in tmp]
 LX['lu']=np.minimum(LX.a,150); LX['hp']=LX.irs>=30
 LX['es']=np.where(LX.hp,LX.a-LX.lu+LX.u0,LX.a); LX['ee']=np.where(LX.hp,LX.b+LX.v1,LX.b)
-LX.to_pickle('/work/mobility/LX.pkl'); print(LX.groupby('fam2').agg(n=('hp','size'),hp=('hp','sum')))
+LX.to_pickle(STR_WORK+'/mobility/LX.pkl'); print(LX.groupby('fam2').agg(n=('hp','size'),hp=('hp','sum')))
 # whole neighbourhood +-1 kb against each other
 def ava(f,flank=600,thr=2):
-    x=LX[(LX.fam2==f)&(LX.b-LX.a<700)&LX.genus.notna()]; W_=f'/work/mobility/ava_{f}'; os.makedirs(W_,exist_ok=True)
+    x=LX[(LX.fam2==f)&(LX.b-LX.a<700)&LX.genus.notna()]; W_=f'{STR_WORK}/mobility/ava_{f}'; os.makedirs(W_,exist_ok=True)
     with open(W_+'/a.fa','w') as h_:
         for i,s,a,b in zip(x.index,x.seq,x.a,x.b): h_.write(f'>{i}\n{s[max(0,a-flank):b+flank]}\n')
     sh(f'cd {W_}; makeblastdb -in a.fa -dbtype nucl -out a >/dev/null; blastn -task blastn -reward 1 -penalty -1 -gapopen 2 -gapextend 1 -word_size 14 -query a.fa -db a -evalue 1e-8 -perc_identity 75 -num_threads {thr} -max_target_seqs 3000 -max_hsps 1 -outfmt "6 qseqid sseqid pident length qstart qend sstart send bitscore sstrand" -out o.tsv')
@@ -658,7 +662,7 @@ z=g[(g.lvl.isin(['family','order','class','phylum','domain']))&(g.el_cov>=.95)&g
 
 # ---- step 67
 def ava(f,flank=600,thr=2):
-    x=LX[(LX.fam2==f)&(LX.b-LX.a<700)&LX.genus.notna()]; W_=f'/work/mobility/ava_{f}'; os.makedirs(W_,exist_ok=True)
+    x=LX[(LX.fam2==f)&(LX.b-LX.a<700)&LX.genus.notna()]; W_=f'{STR_WORK}/mobility/ava_{f}'; os.makedirs(W_,exist_ok=True)
     with open(W_+'/a.fa','w') as h_:
         for i,s,a,b in zip(x.index,x.seq,x.a,x.b): h_.write(f'>{i}\n{s[max(0,a-flank):b+flank]}\n')
     e=sh(f'cd {W_}; makeblastdb -in a.fa -dbtype nucl -out a >/dev/null; blastn -task megablast -word_size 16 -reward 1 -penalty -2 -gapopen 2 -gapextend 2 -query a.fa -db a -evalue 1e-10 -perc_identity 78 -num_threads {thr} -max_target_seqs 1000 -max_hsps 1 -outfmt "6 qseqid sseqid pident length qstart qend sstart send bitscore sstrand" -out o.tsv')
@@ -674,7 +678,7 @@ for f,o in OA.items():
 import subprocess,sys,time
 t0=time.time()
 while time.time()-t0<240 and subprocess.run('pgrep -f s/pdbget.py',shell=True,capture_output=True).stdout: time.sleep(5)
-r=subprocess.run(f'cd /work/mobility/af; rm -rf out; nice -n 2 {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; grep -v onednn /work/mobility/af/log2 | tail -5',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run(f'cd {STR_WORK}/mobility/af; rm -rf out; nice -n 2 {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; grep -v onednn {STR_WORK}/mobility/af/log2 | tail -5',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 70
 try:
@@ -707,7 +711,7 @@ print(m[m.lvl.isin(['family','order','class','phylum','domain'])].sort_values('i
 
 # ---- step 72
 import subprocess,sys,time
-r=subprocess.run(f'cd /work/mobility/af; rm -rf out; XLA_PYTHON_CLIENT_PREALLOCATE=false {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 1 --num-recycle 1 --max-msa 64:128 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; grep -v onednn /work/mobility/af/log2 | tail -5',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run(f'cd {STR_WORK}/mobility/af; rm -rf out; XLA_PYTHON_CLIENT_PREALLOCATE=false {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 1 --num-recycle 1 --max-msa 64:128 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; grep -v onednn {STR_WORK}/mobility/af/log2 | tail -5',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 73
 def drep(sl,es,sr,ee,k0=6,w=15):
@@ -742,7 +746,7 @@ print(T_[T_.ok].groupby('fam').t.apply(lambda s:s.value_counts().head(12).to_dic
 print(P[P.genus.isin(['Cyanobacterium'])].organism_name.tolist())
 
 # ---- step 74
-pr_=sbp.Popen(f'cd /work/mobility; {sys.executable} s/strain.py 2 > strain.log 2>&1',shell=True)
+pr_=sbp.Popen(f'cd {STR_WORK}/mobility; {sys.executable} s/strain.py 2 > strain.log 2>&1',shell=True)
 T2=[]; rg=np.random.default_rng(3)
 for f in ('TIGR02436','GxxExxY','DUF559'):
     x=LX[(LX.fam2==f)&LX.hp&LX.genus.notna()&(LX.es>=60)]
@@ -759,11 +763,11 @@ print(T2.groupby(['fam','w'])[['o6','n6','o7','n7','o8','n8']].mean().round(4));
 
 # ---- step 77
 import subprocess,sys,time
-r=subprocess.run(f'pkill -f s/cf.py; sleep 1; cd /work/mobility/af; rm -rf out; {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; tail -5 /work/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run(f'pkill -f s/cf.py; sleep 1; cd {STR_WORK}/mobility/af; rm -rf out; {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; tail -5 {STR_WORK}/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 78
 import subprocess,sys,time
-r=subprocess.run(f'cd /work/mobility/af; rm -rf out; {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length /work/mobility/af/in2 /work/mobility/af/out > /work/mobility/af/log2 2>&1; tail -5 /work/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
+r=subprocess.run(f'cd {STR_WORK}/mobility/af; rm -rf out; {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 3 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 --sort-queries-by length {STR_WORK}/mobility/af/in2 {STR_WORK}/mobility/af/out > {STR_WORK}/mobility/af/log2 2>&1; tail -5 {STR_WORK}/mobility/af/log2',shell=True,capture_output=True,text=True); print(r.stdout[-1500:])
 
 # ---- step 79
 # protein pairs: is the element protein more alike than the hosts' ribosomal proteins?
@@ -780,15 +784,15 @@ def rpid(a,b):
 # all-against-all protein search
 FQ=['TIGR02436','GxxExxY','DUF559','IS200','IS66B']; HT={}
 for f in FQ:
-    x=AA[(AA.fam2==f)&AA.ln.between(70,250)&AA.family.notna()].drop_duplicates(['asm','prot']); open('/work/mobility/p.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(x.index,x.prot)))
-    sh('cd /work/mobility; diamond makedb --in p.fa -d p --quiet; diamond blastp -q p.fa -d p -o p.tsv --quiet --very-sensitive -k 3000 -e 1e-10 --id 50 --query-cover 85 --subject-cover 85 --threads 2 -f 6 qseqid sseqid pident length')
-    h_=pd.read_csv('/work/mobility/p.tsv',sep='\t',header=None,names='q s id len'.split()); h_=h_[h_.q<h_.s]; 
+    x=AA[(AA.fam2==f)&AA.ln.between(70,250)&AA.family.notna()].drop_duplicates(['asm','prot']); open(STR_WORK+'/mobility/p.fa','w').write(''.join(f'>{i}\n{p}\n' for i,p in zip(x.index,x.prot)))
+    sh('cd '+STR_WORK+'/mobility; diamond makedb --in p.fa -d p --quiet; diamond blastp -q p.fa -d p -o p.tsv --quiet --very-sensitive -k 3000 -e 1e-10 --id 50 --query-cover 85 --subject-cover 85 --threads 2 -f 6 qseqid sseqid pident length')
+    h_=pd.read_csv(STR_WORK+'/mobility/p.tsv',sep='\t',header=None,names='q s id len'.split()); h_=h_[h_.q<h_.s]; 
     for t in 'qs':
         for c_ in ('asm','genus','family','order','class','phylum'): h_[t+'_'+c_]=AA[c_].loc[h_[t]].values
     HT[f]=(h_[h_.q_family!=h_.s_family],len(x)); print(f,len(x),len(h_),len(HT[f][0]),flush=True)
 
 # ---- step 81
-OS=pd.read_pickle('/work/mobility/strain_sites.pkl'); X_=LX[['fam2','asm','genus','phylum','a','b','es','ee','hp','gu','gd','pu','pd','su','sd','intact']]; OS=OS.join(X_,on='i')
+OS=pd.read_pickle(STR_WORK+'/mobility/strain_sites.pkl'); X_=LX[['fam2','asm','genus','phylum','a','b','es','ee','hp','gu','gd','pu','pd','su','sd','intact']]; OS=OS.join(X_,on='i')
 OS['ins']=OS.left_keep+(OS.b-OS.a)+OS.right_keep+np.maximum(OS.ov,0)
 E1=OS[(OS.state=='empty')&(OS.lid>=.93)&(OS.rid>=.93)&(OS.llen>=100)&(OS.rlen>=100)&(OS.left_keep>=0)].copy(); print(len(E1),E1.i.nunique(),E1.sp.nunique()); print(E1.groupby('fam2').agg(pairs=('i','size'),loci=('i','nunique'),sp=('sp','nunique'),hp=('hp','mean')))
 # one row per locus: the relative with the best flanks
@@ -796,7 +800,7 @@ E2=E1.assign(sc=E1.lid*E1.llen+E1.rid*E1.rlen).sort_values('sc',ascending=False)
 E2['cls']=np.select([E2.ov.between(2,30),E2.ov.between(-3,1),E2.ov<-3],['direct repeat','clean junction','other sequence at the empty site'],'>30'); 
 for f,d in E2.groupby('fam2'):
     print('##',f,len(d),d.cls.value_counts().to_dict()); print(' ov counts',d[d.ov.between(-12,20)].ov.astype(int).value_counts().sort_index().to_dict()); d1=d[d.hp&(d.ins<1500)]; print(' ins length',d1.ins.quantile([.1,.25,.5,.75,.9]).tolist(),'start vs arm',d1.d5.quantile([.1,.25,.5,.75,.9]).tolist(),'end vs arm',d1.d3.quantile([.1,.25,.5,.75,.9]).tolist())
-z=E2[(E2.ov>=5)&(E2.ov<=30)&(E2.ins<1500)]; print(z[['fam2','sp','hp','ov','over','ins','d5','d3','pu','pd']].sort_values('sp').to_string(max_colwidth=26)); print(sh('grep -v oneDNN /work/mobility/af/log2 | tail -2 | cut -c1-200'))
+z=E2[(E2.ov>=5)&(E2.ov<=30)&(E2.ins<1500)]; print(z[['fam2','sp','hp','ov','over','ins','d5','d3','pu','pd']].sort_values('sp').to_string(max_colwidth=26)); print(sh('grep -v oneDNN '+STR_WORK+'/mobility/af/log2 | tail -2 | cut -c1-200'))
 
 # ---- step 82
 E2['left']=[e[int(l):int(r)] if r>l else '' for e,l,r in zip(E2.E,E2.eL,E2.eR)]; E2['ll']=E2.left.str.len()
@@ -834,7 +838,7 @@ print([k for k in globals() if not k.startswith('_')][-90:])
 
 # ---- step 85
 import subprocess
-print(subprocess.run("cp /work/mobility/strain_sites.pkl /work/mobility/strain_sites_1.pkl; cd /work/mobility && python -I s/strain.py 2 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout)
+print(subprocess.run("cp "+STR_WORK+"/mobility/strain_sites.pkl "+STR_WORK+"/mobility/strain_sites_1.pkl; cd "+STR_WORK+"/mobility && python -I s/strain.py 2 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout)
 
 # ---- step 86
 h=HT['TIGR02436'][0]; print(h.columns.tolist()); print(h.head(3).T)
@@ -856,7 +860,7 @@ for f,(h,n) in HT.items():
 import inspect
 RP=['rpL17','rpL19','rpL18','rpL20','rpS13']
 hostset=set(AA[AA.fam2.isin(['TIGR02436','GxxExxY'])].asm)
-wd='/work/mobility/rpava'; os.makedirs(wd,exist_ok=True); CT={}
+wd=STR_WORK+'/mobility/rpava'; os.makedirs(wd,exist_ok=True); CT={}
 meta=AA[['asm','genus','family','order','class','phylum']]
 for f in RP:
     a=AA[(AA.fam2==f)&AA.asm.isin(hostset)&AA.family.notna()].drop_duplicates('asm')
@@ -879,7 +883,7 @@ k=t[t.lvl=='kingdom']; print(collections.Counter(tuple(sorted(p)) for p in zip(k
 
 # ---- step 89
 import pandas as pd,subprocess,gzip,os
-W='/work/mobility'; AA=pd.read_pickle(W+'/AA.pkl'); X=AA[AA.fam2.isin(['TIGR02436','GxxExxY','DUF559'])]
+W=STR_WORK+'/mobility'; AA=pd.read_pickle(W+'/AA.pkl'); X=AA[AA.fam2.isin(['TIGR02436','GxxExxY','DUF559'])]
 r=pd.concat([d.sample(min(300,len(d)),random_state=1) for _,d in X.groupby('fam')]); os.makedirs(W+'/rps',exist_ok=True)
 open(W+'/rps/q.fa','w').writelines(f'>{i}\n{s}\n' for i,s in zip(r.index,r.prot))
 print(subprocess.run(f'cd {W}/cdd && rpsblast -query ../rps/q.fa -db Pfam -evalue 10 -num_threads 1 -max_target_seqs 60 -outfmt "6 qseqid sseqid evalue bitscore qstart qend sstart send slen" -out ../rps/o.tsv',shell=True,capture_output=True,text=True).stderr[-500:])
@@ -892,7 +896,7 @@ for f,d in o.groupby('fam'):
 
 # ---- step 90
 import re,numpy as np,collections,os
-W='/work/mobility/aln/'
+W=STR_WORK+'/mobility/aln/'
 def fa(p):
     d={}
     for r in open(p).read().split('>')[1:]: h,s=r.split('\n',1); d[h.split()[0]]=s.replace('\n','').upper()
@@ -912,9 +916,10 @@ for f in ['GxxExxY','DUF559','TIGR02436']:
 
 # ---- step 91
 code=r'''# copies that keep both ends of an element but not its gene: both end sequences of every element with paired arms are searched in the genome that holds it
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')
 import os,sys,re,gzip,subprocess,shutil,numpy as np,pandas as pd
 from multiprocessing import Pool
-W='/work/mobility'; rc=lambda s:s.translate(str.maketrans('ACGTN','TGCAN'))[::-1]
+W=STR_WORK+'/mobility'; rc=lambda s:s.translate(str.maketrans('ACGTN','TGCAN'))[::-1]
 def fna(a):
     S={}
     for r in gzip.open(f'{W}/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S[h.split()[0]]=re.sub('[^ACGT]','N',q.replace('\n','').upper())
@@ -962,17 +967,17 @@ if __name__=='__main__':
         for r in p.imap_unordered(one,J,chunksize=4): out+=r
     O=pd.DataFrame(out); O.to_pickle(W+'/noncds.pkl'); print(len(J),len(O)); 
 '''
-open('/work/mobility/s/noncds.py','w').write(code)
+open(STR_WORK+'/mobility/s/noncds.py','w').write(code)
 import subprocess,time; t=time.time()
-print(subprocess.run("cd /work/mobility && python -I s/noncds.py 1 25 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout,time.time()-t)
-import pandas as pd; O=pd.read_pickle('/work/mobility/noncds.pkl'); print(O.assign(r=O.n/O.span)[['asm','i','n','span','lid','rid','orf']].sort_values('n').head(12))
+print(subprocess.run("cd "+STR_WORK+"/mobility && python -I s/noncds.py 1 25 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout,time.time()-t)
+import pandas as pd; O=pd.read_pickle(STR_WORK+'/mobility/noncds.pkl'); print(O.assign(r=O.n/O.span)[['asm','i','n','span','lid','rid','orf']].sort_values('n').head(12))
 
 # ---- step 92
 import subprocess
-print(subprocess.run("cd /work/mobility && python -I s/noncds.py 1 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout)
+print(subprocess.run("cd "+STR_WORK+"/mobility && python -I s/noncds.py 1 2>&1 | tail -5",shell=True,capture_output=True,text=True).stdout)
 
 # ---- step 93
-OS=pd.read_pickle('/work/mobility/strain_sites.pkl').join(X_,on='i'); print(OS.groupby(['fam2','state']).size().unstack(), OS.groupby('fam2').agg(sp=('sp','nunique'),loci=('i','nunique')))
+OS=pd.read_pickle(STR_WORK+'/mobility/strain_sites.pkl').join(X_,on='i'); print(OS.groupby(['fam2','state']).size().unstack(), OS.groupby('fam2').agg(sp=('sp','nunique'),loci=('i','nunique')))
 OS['ins']=OS.left_keep+(OS.b-OS.a)+OS.right_keep+np.maximum(OS.ov,0)
 E1=OS[(OS.state=='empty')&(OS.lid>=.93)&(OS.rid>=.93)&(OS.llen>=100)&(OS.rlen>=100)&(OS.left_keep>=0)].copy(); print(E1.groupby('fam2').agg(pairs=('i','size'),loci=('i','nunique'),sp=('sp','nunique'),hp=('hp','mean')))
 E2=E1.assign(sc=E1.lid*E1.llen+E1.rid*E1.rlen).sort_values('sc',ascending=False).drop_duplicates('i').copy(); E2['d5']=(E2.a-E2.left_keep)-E2.es; E2['d3']=(E2.b+E2.right_keep)-E2.ee
@@ -984,10 +989,10 @@ z=E2[(E2.ov>=5)&(E2.ov<=30)&(E2.ins<1500)]; print(z[['fam2','sp','hp','ov','over
 
 # ---- step 94
 import subprocess,sys
-print(subprocess.run(f"cd /work/mobility/af; {sys.executable} /work/mobility/s/cf.py --data /work/mobility/af --model-type alphafold2_ptm --num-models 1 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 in3 out3 > log3 2>&1; tail -3 log3 | cut -c1-300",shell=True,capture_output=True,text=True).stdout)
+print(subprocess.run(f"cd {STR_WORK}/mobility/af; {sys.executable} {STR_WORK}/mobility/s/cf.py --data {STR_WORK}/mobility/af --model-type alphafold2_ptm --num-models 1 --num-recycle 3 --max-msa 128:256 --recompile-padding 40 in3 out3 > log3 2>&1; tail -3 log3 | cut -c1-300",shell=True,capture_output=True,text=True).stdout)
 
 # ---- step 95
-pd.to_pickle((TRB,CT),'/work/mobility/transfer.pkl')
+pd.to_pickle((TRB,CT),STR_WORK+'/mobility/transfer.pkl')
 y=CT['rpS13'].dropna(subset=['rp']) if 'rpS13' in CT else None
 if y is not None: print('rpS13',len(y),'other phylum',(y.lvl=='kingdom').mean().round(3),'>10',(y.id>y.rp+10).mean().round(3))
 R_=[]
@@ -1006,7 +1011,7 @@ for tf in ('TIGR02436','GxxExxY','DUF559'):
     hs=set(AA[(AA.fam2==tf)].asm)
     t=TRB[tf]; t=t[t.lvl!='family']; r2.append((tf,'itself',len(t),round((t.q_order==t.s_order).mean(),3),round((t.q_phylum!=t.s_phylum).mean(),3)))
     for f in RP:
-        x=pd.read_csv(f'/work/mobility/rpava/{f}.tsv',sep='\t',header=None,names=['q','s','id','len'],dtype={'q':'int32','s':'int32','id':'float32','len':'int16'}); ok=AA.index[(AA.fam2==f)&AA.asm.isin(hs)]; x=x[x.q.isin(ok)&x.s.isin(ok)]
+        x=pd.read_csv(f'{STR_WORK}/mobility/rpava/{f}.tsv',sep='\t',header=None,names=['q','s','id','len'],dtype={'q':'int32','s':'int32','id':'float32','len':'int16'}); ok=AA.index[(AA.fam2==f)&AA.asm.isin(hs)]; x=x[x.q.isin(ok)&x.s.isin(ok)]
         x=x[fa_.reindex(x.q).values!=fa_.reindex(x.s).values].sort_values('id',ascending=False).drop_duplicates('q')
         r2.append((tf,f,len(x),round((od.reindex(x.q).values==od.reindex(x.s).values).mean(),3),round((ph.reindex(x.q).values!=ph.reindex(x.s).values).mean(),3)))
 CP=pd.DataFrame(r2,columns=['genomes_with','protein','n','best_hit_same_order','best_hit_other_phylum']); print(CP.to_string())
@@ -1044,7 +1049,7 @@ for f in ('TIGR02436','GxxExxY','DUF559'):
     x=LX[LX.fam2==f]; pr=pd.concat([x.pu,x.pd]).astype(str); print(f,pr.str.contains('ribosomal RNA').sum(),pr[pr.str.contains('ribosomal RNA|tRNA-|ransposase|ntegrase|reverse transcriptase|formylglycine',case=False)].value_counts().head(12).to_dict())
 # is a copy inside 23S rRNA?  compare 250 bp on each side with a conserved 23S gene from the same genomes
 print(LX[LX.pu.astype(str).str.contains('23S ribosomal RNA$')|LX.pd.astype(str).str.contains('23S ribosomal RNA$')].groupby('fam2').agg(n=('asm','size'),genera=('genus','nunique')))
-print([c for c in P.columns][:20]); print(sum(1 for _ in open('/work/STR_prokaryotes_data/7_Intermediate_files/x')) if 0 else '')
+print([c for c in P.columns][:20]); print(sum(1 for _ in open(STR_WORK+'/STR_prokaryotes_data/7_Intermediate_files/x')) if 0 else '')
 
 # ---- step 99
 pat=re.compile('TTGGCTTAGAAGCAGC|GCGGCGAGCGAA|GGATAACAGGCT|GCCGTAACTATAACGGT')
@@ -1069,7 +1074,7 @@ for f in ('TIGR02436','GxxExxY','DUF559'):
     for l,d in t.groupby('lvl'): 
         e=d[d.id>=d.rp+10]; res.append((f,l,len(d),round((d.share>0).mean(),3),round(d.ctx.mean(),3),'| element >10 points above ribosomal:',len(e),'different neighbours',int((~e.ctx).sum()),'max id',e[~e.ctx].id.max() if len(e) else None))
 for r in res: print(*r)
-pd.to_pickle(keep_,'/work/mobility/transfer_ctx.pkl')
+pd.to_pickle(keep_,STR_WORK+'/mobility/transfer_ctx.pkl')
 for f in ('TIGR02436','GxxExxY'):
     e=keep_[f]; e=e[(e.lvl=='kingdom')&~e.ctx].sort_values('id',ascending=False).drop_duplicates(['q_genus','s_genus']).head(14)
     print(e[['q_genus','q_phylum','s_genus','s_phylum','id','len','rp']].assign(a=[LX.pu[i][:22]+'/'+LX.pd[i][:22] if isinstance(LX.pu[i],str) and isinstance(LX.pd[i],str) else '' for i in e.li],b=[LX.pu[i][:22]+'/'+LX.pd[i][:22] if isinstance(LX.pu[i],str) and isinstance(LX.pd[i],str) else '' for i in e.lj]).to_string(index=False))
@@ -1098,7 +1103,7 @@ for r in LX[LX.hp&LX.intact&LX.fam2.isin(['TIGR02436','GxxExxY','DUF559'])].iter
     for side,x in (('5',U),('3',V)):
         if len(x)<20: continue
         t=tandem(x); c=tandem(shuf(x)); O_.append((r.Index,r.fam2,side,len(x),(x.count('G')+x.count('C'))/len(x),t[0] if t else 0,t[1] if t else 0,t[2] if t else 0,t[3] if t else '',c is not None,r.genus,r.phylum))
-TM=pd.DataFrame(O_,columns='i fam side len gc L unit copies motif shuffled genus phylum'.split()); TM['has']=TM.L>0; pd.to_pickle(TM,'/work/mobility/arm_tandem.pkl')
+TM=pd.DataFrame(O_,columns='i fam side len gc L unit copies motif shuffled genus phylum'.split()); TM['has']=TM.L>0; pd.to_pickle(TM,STR_WORK+'/mobility/arm_tandem.pkl')
 print(TM.groupby('fam')[['has','shuffled','len','gc']].mean().round(3)); g=TM.groupby(['fam','i']).agg(has=('has','max'),both=('has','min'),genus=('genus','first'),phylum=('phylum','first')); print(g.groupby('fam')[['has','both']].mean().round(3),g.groupby('fam').size())
 for f,d in TM[TM.has].groupby('fam'):
     print('##',f,len(d),'unit length',d.unit.value_counts(normalize=True).sort_index().round(2).to_dict()); m=d.groupby('motif').agg(arms=('i','size'),genera=('genus','nunique'),unit=('unit','first'),maxcop=('copies','max')).sort_values('genera',ascending=False).head(14); print(m.to_string())
@@ -1111,10 +1116,10 @@ X=LX[LX.hp&LX.intact]; X=X.assign(d5=X.a-(X.a-0),)
 # ---- step 101
 try:
     print(TM[TM.has].groupby('fam').motif.nunique().to_dict(), 'motifs in one genus only', (TM[TM.has&(TM.fam=='TIGR02436')].groupby('motif').genus.nunique()==1).mean().round(3))
-    cl_=pd.read_csv('/work/mobility/aln/TIGR02436_c70_cluster.tsv',sep='\t',header=None,names=['rep','m']); print(cl_.head(3)); 
+    cl_=pd.read_csv(STR_WORK+'/mobility/aln/TIGR02436_c70_cluster.tsv',sep='\t',header=None,names=['rep','m']); print(cl_.head(3)); 
     sp_=[]
     for f in ('TIGR02436','GxxExxY','DUF559'):
-        c=pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m']); c['li']=[LK.get(key(i)) for i in c.m]; c=c.dropna(subset=['li']); c['li']=c.li.astype(int); x=LX.loc[c.li]; c=c.assign(genus=x.genus.values,fam_=x.family.values,hp=x.hp.values,d5=(x.a-x.es-x.lu).values if 'lu' in x else 0,e5=(x.a-x.es).values,e3=(x.ee-x.b).values,cds=(x.b-x.a).values); c=c[c.hp]
+        c=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m']); c['li']=[LK.get(key(i)) for i in c.m]; c=c.dropna(subset=['li']); c['li']=c.li.astype(int); x=LX.loc[c.li]; c=c.assign(genus=x.genus.values,fam_=x.family.values,hp=x.hp.values,d5=(x.a-x.es-x.lu).values if 'lu' in x else 0,e5=(x.a-x.es).values,e3=(x.ee-x.b).values,cds=(x.b-x.a).values); c=c[c.hp]
         rg=np.random.default_rng(1)
         def pairs(c,by):
             o=[]
@@ -1132,15 +1137,15 @@ except Exception:
     __import__("builtins").print("cell 101 failed; going on:", __import__("builtins").ascii(__import__("sys").exc_info()[1]))
 
 # ---- step 102
-fa_t={int(r.split('\n')[0]):r.split('\n',1)[1].replace('\n','') for r in open('/work/mobility/aln/TIGR02436.fa').read().split('>')[1:]}
+fa_t={int(r.split('\n')[0]):r.split('\n',1)[1].replace('\n','') for r in open(STR_WORK+'/mobility/aln/TIGR02436.fa').read().split('>')[1:]}
 print(len(fa_t),[ (k in AA.index and AA.prot[k]==v, k in LX.index and LX.prot[k]==v) for k,v in list(fa_t.items())[:6]], np.mean([k in LX.index and LX.prot[k]==v for k,v in fa_t.items()]))
-print({f:len(open(f'/work/mobility/aln/{f}.fa').read().split('>'))-1 for f in ('TIGR02436','GxxExxY','DUF559')})
+print({f:len(open(f'{STR_WORK}/mobility/aln/{f}.fa').read().split('>'))-1 for f in ('TIGR02436','GxxExxY','DUF559')})
 
 # ---- step 103
 try:
     LX['c70']=None
     for f in ('TIGR02436','GxxExxY','DUF559'):
-        d_={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','') for r in open(f'/work/mobility/aln/{f}.fa').read().split('>')[1:]}; c=pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m'],dtype=str); mp={d_[m]:r for r,m in zip(c.rep,c.m)}
+        d_={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','') for r in open(f'{STR_WORK}/mobility/aln/{f}.fa').read().split('>')[1:]}; c=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m'],dtype=str); mp={d_[m]:r for r,m in zip(c.rep,c.m)}
         ix=LX.index[LX.fam2==f]; LX.loc[ix,'c70']=[mp.get(p) for p in LX.prot[ix]]
     sp_=[]
     for f in ('TIGR02436','GxxExxY','DUF559'):
@@ -1158,7 +1163,7 @@ print(list(fa_t.values())[0]); print(LX[LX.fam2=='TIGR02436'].prot.iloc[0], LX.c
 
 # ---- step 105
 for f in ('TIGR02436','GxxExxY','DUF559'):
-    d_={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','') for r in open(f'/work/mobility/aln/{f}.fa').read().split('>')[1:]}; c=pd.read_csv(f'/work/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m'],dtype=str); mp={d_[m]:r for r,m in zip(c.rep,c.m)}
+    d_={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','') for r in open(f'{STR_WORK}/mobility/aln/{f}.fa').read().split('>')[1:]}; c=pd.read_csv(f'{STR_WORK}/mobility/aln/{f}_c70_cluster.tsv',sep='\t',header=None,names=['rep','m'],dtype=str); mp={d_[m]:r for r,m in zip(c.rep,c.m)}
     ix=LX.index[LX.fam2==f]; LX.loc[ix,'c70']=[mp.get(p.rstrip('*')) for p in LX.prot[ix]]
 sp_=[]
 for f in ('TIGR02436','GxxExxY','DUF559'):
@@ -1190,7 +1195,7 @@ for f in ('TIGR02436','GxxExxY','DUF559'):
     for r in o.itertuples():
         A,B=LX.loc[r.q],LX.loc[r.s]; z0=sw(A.seq[A.a:A.b],B.seq[B.a:B.b]); z5=sw(A.seq[A.es:A.a],B.seq[B.es:B.a]); z3=sw(A.seq[A.b:A.ee],B.seq[B.b:B.ee]); same=nshare(r.q,r.s)>0; ar_.append((f,r.q,r.s,same,100*z0[5]/max(z0[6],1),z0[6],z5[0],z5[5]/max(z5[6],1),z5[6]/max(A.a-A.es,1),z3[0],z3[5]/max(z3[6],1),z3[6]/max(A.ee-A.b,1),abs((A.a-A.es)-(B.a-B.es)),abs((A.ee-A.b)-(B.ee-B.b))))
 ar_=pd.DataFrame(ar_,columns='f q s same gene gl s5 i5 c5 s3 i3 c3 dd5 dd3'.split()); ar_['bin']=pd.cut(ar_.gene,[0,82,88,100]); print(ar_.groupby(['f','same','bin'],observed=True).agg(n=('q','size'),s5=('s5',lambda v:(v>=15).mean()),s3=('s3',lambda v:(v>=15).mean()),c5=('c5','median'),c3=('c3','median'),i5=('i5','median'),dd5=('dd5','median'),dd3=('dd3','median')).round(2))
-NC=pd.read_pickle('/work/mobility/noncds.pkl'); print(NC.shape); NC['r']=NC.n/NC.span
+NC=pd.read_pickle(STR_WORK+'/mobility/noncds.pkl'); print(NC.shape); NC['r']=NC.n/NC.span
 # keep one row per place
 NC=NC[(NC.lid>=80)&(NC.rid>=80)].copy(); NC['short']=(NC.n<=.7*NC.span)&(NC.orf<200)
 x=NC[NC.short].sort_values('lid',ascending=False)
@@ -1216,7 +1221,7 @@ print(st.groupby(['fam','genus','phylum']).agg(n=('asm','size'),genomes=('asm','
 # full-length copies annotated without an intact gene
 for f in ('TIGR02436','GxxExxY','DUF559'): x=LX[LX.fam2==f]; print(f,'annotated copies',len(x),'broken reading frame',(~x.intact.astype(bool)).sum(), round((~x.intact.astype(bool)).mean(),3))
 t=st[(st.fam=='TIGR02436')].groupby('genus').head(2); print(t[['genus','asm','i','n','span','lid','rid','orf','seq']].head(8).to_string(max_colwidth=250))
-pd.to_pickle(SC,'/work/mobility/short_copies.pkl')
+pd.to_pickle(SC,STR_WORK+'/mobility/short_copies.pkl')
 
 # ---- step 108
 print(inspect.signature(fitchk), inspect.getsource(fitchk)[:600]); print(inspect.getsource(dmat)[:400])
@@ -1251,7 +1256,7 @@ for g in a:
 
 # ---- step 109
 import itertools
-os.makedirs('/work/mobility/eltree',exist_ok=True)
+os.makedirs(STR_WORK+'/mobility/eltree',exist_ok=True)
 def trip(A,B):
     n=len(A); ok=t=0
     for i,j,k in itertools.combinations(range(n),3):
@@ -1261,7 +1266,7 @@ def trip(A,B):
         t+=1; ok+=int(np.argmin(a)==np.argmin(b))
     return ok/t if t else np.nan,t
 def tree(seqs,nt,tag):
-    p=f'/work/mobility/eltree/{tag}'; open(p+'.fa','w').writelines(f'>{k}\n{v}\n' for k,v in seqs.items())
+    p=f'{STR_WORK}/mobility/eltree/{tag}'; open(p+'.fa','w').writelines(f'>{k}\n{v}\n' for k,v in seqs.items())
     sh(f'mafft --quiet --auto --thread 1 {p}.fa > {p}.aln; fasttree -quiet {"-nt -gtr" if nt else "-lg"} -gamma {p}.aln > {p}.nwk 2>/dev/null'); g=ET(open(p+'.nwk').read()); g.set_outgroup(g.get_midpoint_outgroup()) if len(seqs)>2 else None; return g
 E_=[]
 for r in G5[(G5.genera>=4)].itertuples():
@@ -1272,19 +1277,19 @@ for r in G5[(G5.genera>=4)].itertuples():
     De,Dp,Dh,Da=[dmat(t,nn) for t in (ge,gp,h,ga)]; nr=[l.name for l in gr]; Dr=dmat(gr,nr); Dh2=dmat(ET(sub_newick(P.tip[d.asm[[int(x) for x in nr]]].values,nr)),nr); el=(d.ee-d.es)
     sites=len({(norm(a),norm(b)) for a,b in zip(d.pu,d.pd)})
     E_.append((r.f,r.k,len(nn),d.genus.nunique(),str(d['order'].iloc[0]),', '.join(sorted(set(d.genus)))[:70],sites,trip(De,Dp)[0],trip(De,Dh)[0],trip(Da,Dp)[0],trip(Dp,Dh)[0],trip(Dr,Dh2)[0],trip(De,Dh)[1]))
-ELT=pd.DataFrame(E_,columns='fam group n genera order members neighbour_pairs element_vs_protein element_vs_host arms_vs_protein protein_vs_host ribosomal_vs_host triplets'.split()); print(ELT.round(2).to_string()); print(ELT[['element_vs_protein','element_vs_host','arms_vs_protein','protein_vs_host','ribosomal_vs_host']].agg(['mean','median']).round(3)); ELT.to_csv('/work/mobility/element_trees.csv',index=False)
+ELT=pd.DataFrame(E_,columns='fam group n genera order members neighbour_pairs element_vs_protein element_vs_host arms_vs_protein protein_vs_host ribosomal_vs_host triplets'.split()); print(ELT.round(2).to_string()); print(ELT[['element_vs_protein','element_vs_host','arms_vs_protein','protein_vs_host','ribosomal_vs_host']].agg(['mean','median']).round(3)); ELT.to_csv(STR_WORK+'/mobility/element_trees.csv',index=False)
 
 # ---- step 110
 print(ELT.iloc[:,7:12].mean().round(3).to_dict())
 import glob
-os.makedirs('/work/mobility/fs',exist_ok=True); 
+os.makedirs(STR_WORK+'/mobility/fs',exist_ok=True); 
 M_={}
-for p in glob.glob('/work/mobility/af/out3/*rank_001*.pdb')+['/work/mobility/af/done1/DUF559_6197_unrelaxed_alphafold2_ptm_model_2_seed_000.pdb']:
+for p in glob.glob(STR_WORK+'/mobility/af/out3/*rank_001*.pdb')+[STR_WORK+'/mobility/af/done1/DUF559_6197_unrelaxed_alphafold2_ptm_model_2_seed_000.pdb']:
     M_[os.path.basename(p).split('_unrelaxed')[0]]=p
 print(M_)
-PT,PS=pd.read_pickle('/work/mobility/pdb/names.pkl'); print(list(PT.items())[:2] if isinstance(PT,dict) else type(PT)); print(os.listdir('/work/mobility/pdb')[:12])
+PT,PS=pd.read_pickle(STR_WORK+'/mobility/pdb/names.pkl'); print(list(PT.items())[:2] if isinstance(PT,dict) else type(PT)); print(os.listdir(STR_WORK+'/mobility/pdb')[:12])
 def fseek(k):
-    o=f'/work/mobility/fs/{k}.tsv'; sh(f'cd /work/mobility/fs; rm -rf t_{k}; foldseek easy-search {M_[k]} /work/mobility/pdb/fsdb {o} t_{k} --threads 2 -e 10 -s 9.5 --max-seqs 2000 --format-output "query,target,fident,alnlen,qstart,qend,tstart,tend,evalue,bits,prob,qtmscore,ttmscore,alntmscore,lddt,qaln,taln" >/dev/null 2>&1; rm -rf t_{k}')
+    o=f'{STR_WORK}/mobility/fs/{k}.tsv'; sh(f'cd {STR_WORK}/mobility/fs; rm -rf t_{k}; foldseek easy-search {M_[k]} {STR_WORK}/mobility/pdb/fsdb {o} t_{k} --threads 2 -e 10 -s 9.5 --max-seqs 2000 --format-output "query,target,fident,alnlen,qstart,qend,tstart,tend,evalue,bits,prob,qtmscore,ttmscore,alntmscore,lddt,qaln,taln" >/dev/null 2>&1; rm -rf t_{k}')
     d=pd.read_csv(o,sep='\t',header=None,names='q t id len qs qe ts te ev bits prob qtm ttm atm lddt qaln taln'.split()); d['title']=[PT.get(x.replace('.pdb','').lower() if x.replace('.pdb','').lower() in PT else x.replace('.pdb',''),'') if isinstance(PT,dict) else '' for x in d.t]; return d
 FS={}
 for k in M_: 
@@ -1292,7 +1297,7 @@ for k in M_:
 
 # ---- step 111
 REF={'Cas4 SSO0001 4ic1':'4ic1_A','lambda exonuclease 3syy':'3syy_A','Holliday junction resolvase 2wcz':'2wcz_A','Vsr 1vsr':'1vsr_A','I-Bth0305I homing nuclease 3r3p':'3r3p_A','DUF559 family 3hrl':'3hrl_A'}
-for k,v in REF.items(): print(k,glob.glob(f'/work/mobility/pdb/ch/{v}*'),PT.get(v))
+for k,v in REF.items(): print(k,glob.glob(f'{STR_WORK}/mobility/pdb/ch/{v}*'),PT.get(v))
 def seq_ca(p):
     from Bio.Data.IUPACData import protein_letters_3to1 as t3
     s='';n=[]
@@ -1308,13 +1313,13 @@ for k in ('GxxExxY_8495','DUF559_6197'):
     s,n=seq_ca(M_[k]); print(k,s); print([ (m.start()+1,m.group()) for m in re.finditer('G..E..Y|E.K|D|EVD|Q...Y|Q',s)])
 r=us(pg,pd_); print('GxxExxY vs DUF559',r)
 for k,v in REF.items():
-    f=glob.glob(f'/work/mobility/pdb/ch/{v}*')[0]
+    f=glob.glob(f'{STR_WORK}/mobility/pdb/ch/{v}*')[0]
     for q in ('GxxExxY_8495','DUF559_6197'):
         r=us(M_[q],f); print('\n',q,'vs',k,'TM(norm model, norm ref)',r[0],'aligned',r[1],'rmsd',r[2],'id',r[3]); print('\n'.join(r[4]))
 
 # ---- step 112
-tc=pd.read_csv('/work/mobility/tree_compare.csv'); print(tc.head(3).to_string()); jt=pd.read_csv('/work/mobility/joint.csv'); print(jt.to_string()); pa=pd.read_csv('/work/mobility/patchiness_all.csv',nrows=3); print(pa)
-print(T2.groupby(['fam','w'])[['o6','n6','o7','n7']].mean().round(3)); pd.to_pickle(dict(E2=E2.drop(columns=['E']),T2=T2,TM=TM,ELT=ELT,R_=R_,CP=CP,SPC=SPC,ar_=ar_,LXs=LX.drop(columns=['seq'])),'/work/mobility/results1.pkl')
+tc=pd.read_csv(STR_WORK+'/mobility/tree_compare.csv'); print(tc.head(3).to_string()); jt=pd.read_csv(STR_WORK+'/mobility/joint.csv'); print(jt.to_string()); pa=pd.read_csv(STR_WORK+'/mobility/patchiness_all.csv',nrows=3); print(pa)
+print(T2.groupby(['fam','w'])[['o6','n6','o7','n7']].mean().round(3)); pd.to_pickle(dict(E2=E2.drop(columns=['E']),T2=T2,TM=TM,ELT=ELT,R_=R_,CP=CP,SPC=SPC,ar_=ar_,LXs=LX.drop(columns=['seq'])),STR_WORK+'/mobility/results1.pkl')
 for f in ('TIGR02436','GxxExxY','DUF559'):
     d=E2[(E2.fam2==f)&E2.hp&(E2.ins<1500)]; print(f,len(d),d.sp.nunique(),((d.d5.abs()<=20)).mean().round(3),((d.d3.abs()<=20)).mean().round(3),d.d5.median(),d.d3.median())
 
@@ -1327,7 +1332,7 @@ q=(OS[OS.state!='longer'].groupby(['fam2','sp','i']).state.agg(lambda v:(v=='emp
 # ---- step 116
 # conservation profiles for figure 3
 def prof(f):
-    a={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','').upper() for r in open(f'/work/mobility/aln/{f}_c70.aln').read().split('>')[1:]}; M=np.array([list(s) for s in a.values()]); K=np.where((M!='-').mean(0)>=.5)[0]; o=[]
+    a={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','').upper() for r in open(f'{STR_WORK}/mobility/aln/{f}_c70.aln').read().split('>')[1:]}; M=np.array([list(s) for s in a.values()]); K=np.where((M!='-').mean(0)>=.5)[0]; o=[]
     for k in K:
         c=collections.Counter(x for x in M[:,k] if x in 'ACDEFGHIKLMNPQRSTVWY'); t=sum(c.values()); p=np.array(list(c.values()))/t; aa_,n=c.most_common(1)[0]; o.append((aa_,n/t,np.log2(20)+(p*np.log2(p)).sum()))
     return pd.DataFrame(o,columns='aa f bits'.split()),len(M)
@@ -1367,10 +1372,10 @@ T['Layout']=AR.reset_index().rename(columns={'fam2':'family','level_1':'quantile
 T['Short_copies_without_gene']=SC[SC.strict][['fam','genus','phylum','asm','ctg','lo','hi','n','span','lid','rid','orf','seq']].rename(columns=dict(fam='family',asm='assembly',ctg='contig',lo='start',hi='end',n='length_bp',span='full_copy_bp',lid='identity_5_end',rid='identity_3_end',orf='longest_ORF_bp',seq='sequence'))
 ts=T2.groupby(['fam','w'])[['o6','n6','o7','n7','o8','n8']].mean().reset_index(); T['Direct_repeats_at_ends']=ts.rename(columns=dict(fam='family',w='window_bp',o6='observed_6bp',n6='expected_6bp',o7='observed_7bp',n7='expected_7bp',o8='observed_8bp',n8='expected_8bp')).round(4)
 T['Joint_regression']=jt.replace({'term':{'fh':'TIGR02436','gx':'GxxExxY','du':'DUF559 (endonuclease domain-containing protein)','duany':'DUF559 (either name)','fhgx':'TIGR02436 x GxxExxY','fhdu':'TIGR02436 x DUF559','gxdu':'GxxExxY x DUF559'}}).drop(columns='terms').rename(columns=dict(y='outcome',lam='pagel_lambda'))
-pa=pd.read_csv('/work/mobility/patchiness_all.csv'); print(pa.columns.tolist(),len(pa)); print(pa[pa.family.str.contains('^four helix bundle|GxxExxY|DUF559|^endonuclease domain-containing')].to_string())
+pa=pd.read_csv(STR_WORK+'/mobility/patchiness_all.csv'); print(pa.columns.tolist(),len(pa)); print(pa[pa.family.str.contains('^four helix bundle|GxxExxY|DUF559|^endonuclease domain-containing')].to_string())
 print({k:len(v) for k,v in T.items()}); print(T['Variable_loci'].groupby('family').agg(n=('species','size'),sp=('species','nunique')))
 k=T['Transfers_between_phyla']; print(k.groupby(['family','same_neighbours']).size()); print(k[~k.same_neighbours].groupby('family').agg(genera=('genus_1','nunique'),mx=('protein_identity','max')))
-pd.to_pickle(T,'/work/mobility/tables.pkl')
+pd.to_pickle(T,STR_WORK+'/mobility/tables.pkl')
 E2h=OS[(OS.state!='longer')&(OS.fam2=='TIGR02436')]
 
 # ---- step 120
@@ -1382,11 +1387,11 @@ def coords(p,ch=None):
     return s,n,np.array(X)
 def superpose(mob,ref):
     # USalign matrix that places the first structure on the second
-    m=f'/work/mobility/fs/mat.txt'; o=sh(f'USalign {mob} {ref} -m {m}'); 
+    m=f'{STR_WORK}/mobility/fs/mat.txt'; o=sh(f'USalign {mob} {ref} -m {m}'); 
     M=[l.split() for l in open(m) if re.match(r'^\s*[012]\s',l)][:3]; M=np.array(M,float); t,R=M[:,1],M[:,2:]; al=[x for x in o.split('residue pairs')[-1].split('\n') if x.strip()][1:4]; return t,R,al
 def catal(name,f):
     # positions of the conserved catalytic columns in a model, through the family alignment
-    a={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','').upper() for r in open(f'/work/mobility/aln/{f}_c70.aln').read().split('>')[1:]}; M=np.array([list(s) for s in a.values()]); K=np.where((M!='-').mean(0)>=.5)[0]
+    a={r.split('\n')[0]:r.split('\n',1)[1].replace('\n','').upper() for r in open(f'{STR_WORK}/mobility/aln/{f}_c70.aln').read().split('>')[1:]}; M=np.array([list(s) for s in a.values()]); K=np.where((M!='-').mean(0)>=.5)[0]
     s,n=seq_ca(M_[name]); ks=[k for k,v in a.items() if v.replace('-','')==s]
     if not ks: 
         best=max(a,key=lambda k:sw(a[k].replace('-',''),s)[0] if 0 else sum(x==y for x,y in zip(a[k].replace('-',''),s))); ks=[best]
@@ -1405,11 +1410,11 @@ def mapped(al,qpos):
 for q,f in (('GxxExxY_8495','GxxExxY'),('DUF559_6197','DUF559')):
     ct_=catal(q,f)[1]; ps_=[v[1] for v in ct_.values()]
     for k,v in REF.items():
-        t,R,al=superpose(M_[q],f'/work/mobility/pdb/ch/{v}.pdb'); s2,n2,_=coords(f'/work/mobility/pdb/ch/{v}.pdb'); m=mapped(al,ps_); print(q,'|',k,'|',{p:(x[0]+str(p),(x[1][0]+str(n2[int(x[1][1:])-1])) if x[1]!='-' else '-',x[2]) for p,x in m.items()})
+        t,R,al=superpose(M_[q],f'{STR_WORK}/mobility/pdb/ch/{v}.pdb'); s2,n2,_=coords(f'{STR_WORK}/mobility/pdb/ch/{v}.pdb'); m=mapped(al,ps_); print(q,'|',k,'|',{p:(x[0]+str(p),(x[1][0]+str(n2[int(x[1][1:])-1])) if x[1]!='-' else '-',x[2]) for p,x in m.items()})
 t,R,al=superpose(M_['GxxExxY_8495'],M_['DUF559_6197']); print(mapped(al,[v[1] for v in catal('GxxExxY_8495','GxxExxY')[1].values()]))
 
 # ---- step 123
-print(us(M_['BT0352_2rld'],'/work/mobility/pdb/ch/2rld_A.pdb')[:4])
+print(us(M_['BT0352_2rld'],STR_WORK+'/mobility/pdb/ch/2rld_A.pdb')[:4])
 # how sure is the empty-site picture: loci by phylum, and patchiness percentiles printed again
 print(E2[E2.fam2=='TIGR02436'].phylum.value_counts().head(6).to_dict())
 e=OA['TIGR02436']; print(ar_.groupby(['f','same']).agg(n=('q','size'),s5=('s5',lambda v:(v>=15).mean()),s3=('s3',lambda v:(v>=15).mean()),mx=('gene','max')).round(2))
@@ -1440,14 +1445,14 @@ for m in mods:
     ct_=catal(m,m.split('_')[0])[1]; pp=[v[1] for v in ct_.values()]
     for k,v in REF.items():
         if k=='DUF559 family 3hrl' and 0: continue
-        al=superpose(M_[m],f'/work/mobility/pdb/ch/{v}.pdb')[2]; s2,n2,_=coords(f'/work/mobility/pdb/ch/{v}.pdb'); mm=mapped(al,pp); r_.append({'model':short(m),'solved_structure':k,**{f'column_{c}':f'{a_}{p}:'+((mm[p][1][0]+str(n2[int(mm[p][1][1:])-1])) if p in mm and mm[p][1]!='-' else '-') for c,(a_,p) in ct_.items()}})
+        al=superpose(M_[m],f'{STR_WORK}/mobility/pdb/ch/{v}.pdb')[2]; s2,n2,_=coords(f'{STR_WORK}/mobility/pdb/ch/{v}.pdb'); mm=mapped(al,pp); r_.append({'model':short(m),'solved_structure':k,**{f'column_{c}':f'{a_}{p}:'+((mm[p][1][0]+str(n2[int(mm[p][1][1:])-1])) if p in mm and mm[p][1]!='-' else '-') for c,(a_,p) in ct_.items()}})
 T['Catalytic_residues']=pd.DataFrame(r_); print(T['Catalytic_residues'].to_string())
 
 # ---- step 125
 import shutil
 T['Ribosomal_and_best_hits']=None; del T['Ribosomal_and_best_hits']
 desc={'Transfers_between_phyla':'Proteins whose closest relative outside their taxonomic family is in another phylum and at least 10 points more similar than the ribosomal proteins of the two hosts','Closest_relative_level':'Per family: where the closest relative lies (Fig. 1d), with 95% intervals from resampling genera','Same_genomes_control':'The same for ribosomal proteins, using only the genomes that carry each family','Protein_vs_host_trees':'Protein trees against the host tree (Fig. 1e), three draws per family','Insertion_trees':'Trees of whole insertions, arms, proteins and ribosomal proteins in 15 groups (Fig. 2c)','Empty_sites':'One relative without the copy per locus, with the ends of the insertion and what the site holds (Fig. 2a,d)','Variable_loci':'Loci present in some and absent in other strains of a species','Arm_repeats':'Tandem repeats in the arms (Fig. 2b); arm 5 = upstream, 3 = downstream','Layout':'Quartiles of arm, spacer and gene lengths (Fig. 4a)','Arm_spacing':'Difference in arm-to-gene distance between related and unrelated copies','Short_copies_without_gene':'Shorter copies that keep both ends but no gene','Direct_repeats_at_ends':'Exact direct repeats at the element ends, observed against ends of another copy in the same genus','Joint_regression':'Phylogenetic regressions with the three families (Fig. 4b)','Structure_matches':'Foldseek matches of each AlphaFold model','TM_scores':'US-align TM-scores (Fig. 3c), scaled by the model in the row','Catalytic_residues':'Conserved residues of each model and the residue opposite in solved structures; numbers count residues along the solved chain sequence, not the author numbering'}
-O_='/work/mobility/results'; print(os.path.exists(O_)); 
+O_=STR_WORK+'/mobility/results'; print(os.path.exists(O_)); 
 with pd.ExcelWriter('mobility/Tables_insertion_mobility.xlsx',engine='openpyxl') as w:
     pd.DataFrame([(k,desc[k],len(v)) for k,v in T.items()],columns=['sheet','content','rows']).to_excel(w,sheet_name='Contents',index=False)
     for k,v in T.items(): v.to_excel(w,sheet_name=k[:31],index=False)
@@ -1459,6 +1464,6 @@ with pd.ExcelWriter('mobility/Tables_insertion_mobility.xlsx',engine='openpyxl')
             for c in row:
                 if c.data_type=='f': c.data_type='s'
     w.book['Contents'].column_dimensions['B'].width=110
-print({k:len(v) for k,v in T.items()}); pd.to_pickle(T,'/work/mobility/tables.pkl'); print(os.path.getsize('mobility/Tables_insertion_mobility.xlsx'),os.getcwd())
+print({k:len(v) for k,v in T.items()}); pd.to_pickle(T,STR_WORK+'/mobility/tables.pkl'); print(os.path.getsize('mobility/Tables_insertion_mobility.xlsx'),os.getcwd())
 for m in mods: shutil.copy(M_[m],f"mobility/AlphaFold_{short(m).replace(' ','_')}.pdb")
 print(os.listdir('mobility'))

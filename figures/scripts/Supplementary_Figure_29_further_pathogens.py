@@ -1,7 +1,7 @@
 # Supplementary Figure 29: invasive disease in four species, the porin duplication over time, and the check against assembly errors
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-H=pickle.load(open(INP+'/clin/health.pkl','rb')); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
+H=npz(INP+'/clin/health.npz'); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH])
 # a observed against expected p-values, one panel per species
 nm={'nm':'N. meningitidis','sp':'S. pneumoniae','sa':'S. aureus','hi':'H. influenzae'}

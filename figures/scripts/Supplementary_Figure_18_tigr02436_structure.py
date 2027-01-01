@@ -1,14 +1,14 @@
 # Supplementary Figure 18: structure of the TIGR02436 family
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-import os,sys,re,pickle,subprocess,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+import os,sys,re,subprocess,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle,Polygon
 N=INP+'/ncbi'
 from Bio.PDB import MMCIFParser,PDBParser
 from scipy.interpolate import splprep,splev
 HT={'ins': ((0.9273, 0.8727, 0.9552), (0.1706, 0.121, 0.2045)), 'hp': ((0.519, 0.4425, 0.5687), (0.0148, 0.0098, 0.0201)), 'ar': ((0.0537, 0.0343, 0.0674), (0.0015, 0.0004, 0.0029)), 'ph': {'Bacteroidota': 52.18093699515347, 'Verrucomicrobiota': 34.84848484848485, 'Desulfobacterota': 0.0, 'Campylobacterota': 0.0, 'Pseudomonadota': 1.9830028328611897, 'Bacillota': 9.254992319508448, 'Cyanobacteriota': 25.806451612903224}}  # human-body values, see analysis/23
 FH=N+'/fhb'; HB=N+'/hb'; P=FH+'/pdb'; nf.style(); MM=nf.MM; INK=nf.INK; FAM='#3B2F63'; HUM='#8F86C9'; CT='#8A8A8A'; ARM='#E35D6A'; ARM2='#F2B3B7'; H=62
-F=pd.read_pickle(FH+'/F.pkl'); fig=plt.figure(figsize=(180*MM,H*MM))
+F=npz(FH+'/F.npz'); fig=plt.figure(figsize=(180*MM,H*MM))
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
 def lab(l,x,y): fig.text(x/180,1-y/H,l,fontsize=8,fontweight='bold',va='center')
 # structures

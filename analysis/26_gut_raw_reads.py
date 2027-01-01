@@ -1,5 +1,5 @@
-# Raw reads of gut samples against assembled insertions and arms (Fig. 4i, Supplementary Fig. 11f); needs src/gutreads.py and readscan15.c
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# Raw reads of gut samples against assembled insertions and arms (Fig. 3, Supplementary Fig. 20); needs src/gutreads.py and readscan15.c
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
 
 # ---- Find the public sequencing runs behind the gut genomes
 import gzip,numpy as np,pandas as pd,pickle,urllib.request
@@ -22,7 +22,7 @@ RU['gb']=RU.fastq_bytes.map(lambda x:sum(int(z) for z in x.split(';') if z)/1e9 
 # ---- Match gut genomes to their sequencing runs
 exec('''
 import os,sys,re,time,gzip,pickle,subprocess,ctypes,numpy as np,pandas as pd
-W0='$CS_WORKDIR'; N=W0+'/.cache/ncbi'; HB=N+'/hb'; AF=N+'/af'; R=W0+'/.cache/repo/STR_prokaryotes_code'; MS=W0+'/.cache/ms'
+W0=STR_WORK; N=W0+'/.cache/ncbi'; HB=N+'/hb'; AF=N+'/af'; R=W0+'/.cache/repo/STR_prokaryotes_code'; MS=W0+'/.cache/ms'
 def sh(c,t=600):
     r=subprocess.run(c,shell=True,capture_output=True,text=True,timeout=t); return (r.stdout+r.stderr)[-9000:]
 rc=lambda s:s[::-1].translate(str.maketrans('ACGTN','TGCAN'))

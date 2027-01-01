@@ -1,5 +1,6 @@
-# Check of tract lengths in raw reads (Supplementary Fig. 11)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Check of tract lengths in raw reads (Supplementary Fig. 25)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- List database downloads, count usable raw reads per species, and check the restriction-enzyme site certificate
 
@@ -156,7 +157,7 @@ for nm_,z_ in (('mismatch repair',mmr),('replication',dr)): x=i.reindex(z_).fill
 # ---- Draw the extended Figure 5 and two new supplementary figures
 
 import matplotlib; matplotlib.use('Agg'); import natfig as nf, matplotlib.pyplot as plt, matplotlib as mpl; nf.style(); from matplotlib.colors import LinearSegmentedColormap; from matplotlib.lines import Line2D
-os.chdir('/work/results')
+os.chdir(STR_WORK+'/results')
 def save(fig,nm): fig.savefig(f'figures_nc/{nm}.pdf'); fig.savefig(f'figures_nc/{nm}.png'); plt.close(fig)
 FC=pd.read_pickle(N+'/FC.pkl'); A1,A2,IGO=pickle.load(open(N+'/A12.pkl','rb')); xl=pd.ExcelFile('ncomms/Source_Data.xlsx'); F5a=xl.parse('Fig5a'); F5b=xl.parse('Fig5b')
 s=[c for c in CC if "code5=r'''" in c][-1]; code5=re.search(r"code5=r'''(.*?)'''",s,re.S).group(1)

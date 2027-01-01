@@ -3,7 +3,7 @@ import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__
 from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
 # Supplementary figure: other genes linked to repeats
-INS,HA,J3=pickle.load(open(SCR+'/three.pkl','rb')); IGd=pd.read_pickle(SCR+'/IGd.pkl'); RES=pd.read_pickle(SCR+'/RES.pkl'); nc=pd.read_pickle(SCR+'/nc.pkl'); SW_=pd.read_pickle(SCR+'/swtab.pkl'); AN=pickle.load(open(SCR+'/annot_out.pkl','rb'))
+INS,HA,J3=npz(SCR+'/three.npz'); IGd=npz(SCR+'/IGd.npz'); RES=npz(SCR+'/RES.npz'); nc=npz(SCR+'/nc.npz'); SW_=npz(SCR+'/swtab.npz'); AN=npz(SCR+'/annot_out.npz')
 nf.style(); HH=196; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); FAM='#3B2F63'; HUM='#8F86C9'; ARM='#E35D6A'; CT='#8A8A8A'; MET='#1F8A7D'
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/HH,w/180,h/HH])
 SRC={}
@@ -18,7 +18,7 @@ for j,(t,cols) in enumerate((('Between neighbors\nin a relative (%)','ins'),('Ha
     a.set_ylim(-.6,6.6); a.set_yticks(y,[l for _,l,_ in FM]+['Control genes'] if j==0 else []); a.tick_params(axis='y',length=0); a.set_title(t,loc='center',fontsize=6); a.set_xlim((-3,103) if j==0 else (-2,64) if j==1 else (-.4,11)); a.set_xticks([0,50,100] if j==0 else [0,30,60] if j==1 else [0,5,10])
 SRC['a']=pd.DataFrame(r_,columns=['family','sign','share','low','high'])
 # b joint model
-b=ax_(143,13,33,36); k=0; J3=pd.read_pickle(SCR+'/joint_all_species.pkl'); yy=[]; lb=[]
+b=ax_(143,13,33,36); k=0; J3=npz(SCR+'/joint_all_species.npz'); yy=[]; lb=[]
 for f,l,c in (('fh','TIGR02436',FAM),('gx','GxxExxY',HUM),('du','DUF559',ARM)):
     for s_,m in (('All species','o'),):
         for mo,fi in (('alone',False),('joint',True)):

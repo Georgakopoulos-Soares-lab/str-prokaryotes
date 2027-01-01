@@ -1,0 +1,4 @@
+assembly	species	bp	STRs	STRs_published	STRs_expected_at_random	ratio	STR_loci	STR_loci_published	loci_in_genes	loci_that_shift_a_reading_frame
+GCF_000008805.1	Neisseria meningitidis	2272360	832	832	283	2.94	11	11	4	2
+GCF_000027325.1	Mycoplasmoides genitalium	580076	116	116	156	0.74	1	1	1	0
+GCF_000186245.1	Nitratifractor salsuginis	2101285	615	615	156	3.94	81	81	24	24

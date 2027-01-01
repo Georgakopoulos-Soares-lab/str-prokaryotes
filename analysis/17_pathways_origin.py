@@ -1,15 +1,16 @@
-# Repeats in 43 pathways, position from origin to terminus, and strand (Figs. 5 and 6, Supplementary Fig. 9)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Repeats in 43 pathways, position from origin to terminus, and strand (Supplementary Figs. 15, 16 and 22 to 24)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Reload saved tables and link gene names to Gene Ontology processes
 
 import os,sys,re,json,time,glob,pickle,shutil,subprocess,collections,gc,importlib,numpy as np,pandas as pd
 from scipy import stats,sparse
-W0=os.environ['CS_WORKDIR']; N=W0+'/.cache/ncbi'; sys.path.insert(0,N+'/src'); os.chdir('/work/results')
+W0=STR_WORK; N=W0+'/.cache/ncbi'; sys.path.insert(0,N+'/src'); os.chdir(STR_WORK+'/results')
 print(os.listdir(N+'/goterm')[:10],[os.path.getsize(N+'/goterm/'+f) for f in os.listdir(N+'/goterm')[:10]]); 
 for f in os.listdir(N+'/goterm')[:3]: print(f,open(N+'/goterm/'+f,errors='ignore').read(600))
 a=pd.read_csv('supplement/Table_S18a_processes_arrays.csv'); print(a.shape,a.columns.tolist()); print(a.head(3).to_string()); b=pd.read_csv('supplement/Table_S21b_repeats_in_processes.csv'); print(b.shape,b.columns.tolist()); print(b.head(3).to_string())
-t0=time.time(); npz=np.load(N+'/panelgenes.npz'); GT=npz['GT']; HT=npz['HT']; plist=npz['pl'].tolist(); panel=npz['panel'].tolist(); print(GT.shape,HT.shape,len(plist),round(time.time()-t0)); print(subprocess.run('free -g | sed -n 2p; ls -la /work/results /work/results/ncomms',shell=True,capture_output=True,text=True).stdout)
+t0=time.time(); npz=np.load(N+'/panelgenes.npz'); GT=npz['GT']; HT=npz['HT']; plist=npz['pl'].tolist(); panel=npz['panel'].tolist(); print(GT.shape,HT.shape,len(plist),round(time.time()-t0)); print(subprocess.run('free -g | sed -n 2p; ls -la '+STR_WORK+'/results '+STR_WORK+'/results/ncomms',shell=True,capture_output=True,text=True).stdout)
 
 
 # ---- Learn which Gene Ontology processes each annotated product carries and define pathway groups
@@ -298,7 +299,7 @@ SC_=pd.DataFrame(SC_,columns='repeat control n lag_lead lo hi'.split()); pickle.
 # ---- Draw the new figure on pathways and the origin of replication
 
 import matplotlib; matplotlib.use('Agg'); import natfig as nf, matplotlib.pyplot as plt, matplotlib as mpl; nf.style(); from matplotlib.colors import LinearSegmentedColormap; from matplotlib.lines import Line2D
-FD='/work/results/figures_nc'
+FD=STR_WORK+'/results/figures_nc'
 def save(fig,nm): fig.savefig(f'figures_nc/{nm}.pdf'); fig.savefig(f'figures_nc/{nm}.png'); plt.close(fig)
 OT,MAPS,per,rL,PC,CP2,CG2,EP,EG,LP,LG,ST,PA,WI=pickle.load(open(N+'/path4.pkl','rb')); SC_,nseq,_=pickle.load(open(N+'/path5.pkl','rb'))
 gcx=EP[EP['repeat']=='G/C tract'].set_index('name').ratio; print('G/C enrichment against position of the pathway',stats.spearmanr(gcx.reindex(LP.name),LP.late_early)); 

@@ -1,13 +1,14 @@
 """Losses at every five-base G/C repeat in P. aeruginosa genes, chronic lung infection against other isolates (Fig. 7e,f, Supplementary Fig. 28c),
 growth temperature against number and length (Fig. 1e), and the share of accessory families against array number (Supplementary Data 10).
 
-A complete program: python 33_recurrent_repeats_and_open_genomes.py [folder of the package]. The first part needs folder 7_Intermediate_files after restore.py.
-The second and third parts also need the compiled src/pic2.so and the GTDB trees (bac.tree, ar.tree) in CS_WORKDIR/.cache/ncbi; they are skipped without them.
+A complete program: python 33_recurrent_repeats_and_open_genomes.py [data folder]. The data folder is the unpacked Zenodo deposit; the first part also needs 7_Intermediate_files/clinical (docs/WORKING_FILES.md).
+The second and third parts also need the compiled src/pic2.so and the GTDB trees (bac.tree, ar.tree) in STR_WORK/.cache/ncbi; they are skipped without them.
 """
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,sys,gzip,pickle,collections,numpy as np,pandas as pd
 from scipy import stats,sparse
 from scipy.sparse.csgraph import connected_components
-A=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); I7=A+'/7_Intermediate_files'
+A=sys.argv[1] if len(sys.argv)>1 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); I7=A+'/7_Intermediate_files'
 z=np.load(I7+'/clinical/repeat_lengths_P_aeruginosa.npz',allow_pickle=True); O,NB=z['lengths'],z['neighbors']; OK=O<250
 L=pd.read_pickle(I7+'/clin/pa_L.pkl'); G=pd.read_pickle(I7+'/clin/pa_G.pkl')
 g=pd.read_excel(A+'/3_Supplementary_Data/Supplementary_Data_16_clinical_contractions.xlsx',sheet_name='P aeruginosa genomes').set_index('assembly').loc[list(z['assembly'])]; src=g.source.values; bur=g.other_GC_tracts_changed.values
@@ -35,7 +36,7 @@ for r in top.itertuples():
     print(r.gene,'binomial p %.1g'%stats.binomtest(int(r.loss_chronic),int(n),p0,alternative='greater').pvalue,'| at most two other changes',a,b,'Fisher p %.1g'%stats.fisher_exact([[a[0],a[1]-a[0]],[b[0],b[1]-b[0]]])[1])
     print('   by source',{s:(int((loss&(src==s)).sum()),int((ok&(src==s)).sum())) for s in ('cystic fibrosis','bronchiectasis or COPD','other infections','environment')})
 
-N=os.path.join(os.environ.get('CS_WORKDIR','.'),'.cache','ncbi')
+N=os.path.join(STR_WORK,'.cache','ncbi')
 if not (os.path.exists(N+'/src/pic2.so') and os.path.exists(N+'/bac.tree')): print('trees or src/pic2.so not found: the regressions are skipped'); sys.exit()
 sys.path.insert(0,N+'/src'); import strlib as SL
 rd=lambda f: pickle.load(open(N+'/'+f,'rb')); I=rd('integ.pkl'); AL=I['AL']; SL.ordlab=AL.set_index('tip')[['order','class','phylum']]; SL.ordlab=SL.ordlab[~SL.ordlab.index.duplicated()]; Q=rd('final2.pkl')['Q']; FT=pd.read_pickle(N+'/FT.pkl')

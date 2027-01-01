@@ -1,6 +1,6 @@
 """Which five-base G/C repeats lose a base in the P. aeruginosa isolates that exist only as raw reads? (Supplementary Fig. 30e-g, Supplementary Data 20)
 
-A complete program: python 47_pseudomonas_replication.py WORK_FOLDER [folder of the package] [output folder]
+A complete program: python 47_pseudomonas_replication.py WORK_FOLDER [data folder] [output folder]
 WORK_FOLDER is that of script 46, or 7_Intermediate_files/reads, which holds its results in one file (pseudomonas_reads.npz). One minute.
 A length is accepted if at least five reads span the repeat and at least 80% of them agree. Independent origins are counted as in script 32: isolates with the change share an origin if one is
 among the five closest isolates of the other (shared 31-mers, one in 1,500 sampled by hash value).
@@ -8,7 +8,7 @@ among the five closest isolates of the other (shared 31-mers, one in 1,500 sampl
 import sys,os,numpy as np,pandas as pd
 from scipy import sparse,stats
 from scipy.sparse.csgraph import connected_components
-W=sys.argv[1]; A=sys.argv[2] if len(sys.argv)>2 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); OUT=sys.argv[3] if len(sys.argv)>3 else 'new_results/pseudomonas_reads'; os.makedirs(OUT,exist_ok=True)
+W=sys.argv[1]; A=sys.argv[2] if len(sys.argv)>2 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); OUT=sys.argv[3] if len(sys.argv)>3 else 'new_results/pseudomonas_reads'; os.makedirs(OUT,exist_ok=True)
 S16=A+'/3_Supplementary_Data/Supplementary_Data_16_clinical_contractions.xlsx'; NAMED={'mexB':473785,'pirA':1019499,'mucA':832338}
 PK=(W if os.path.isdir(W) else '')+'/pseudomonas_reads.npz'
 if os.path.isdir(W+'/scan'):   # collect the files of script 46 into one: counts by isolate, repeat and length (2-9 bp), and the sampled 31-mers as numbers in a common list

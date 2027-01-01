@@ -1,10 +1,11 @@
 # Final numbering of figures and data sheets, and the Word files
 # These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Finish the text edits, extend the data workbooks, and rename figures and sheets
 
 import shutil,subprocess,re,openpyxl,sys,importlib,json
-os.chdir('/work/results'); OUT='/work/results/ncomms'; FD='/work/results/figures_nc'; MS=W0+'/.cache/ms'
+os.chdir(STR_WORK+'/results'); OUT=STR_WORK+'/results/ncomms'; FD=STR_WORK+'/results/figures_nc'; MS=W0+'/.cache/ms'
 RF=pickle.load(open(W0+'/.cache/refs.pkl','rb'))
 if '10.1038/ng1209' not in RF: RF['10.1038/ng1209']=v['10.1038/ng1209']; pickle.dump(RF,open(W0+'/.cache/refs.pkl','wb'))
 b=open(MS+'/build.py').read()
@@ -68,7 +69,7 @@ rep("In type III systems, which switch gene expression through their methylase[@
 open(MS+'/main.md','w').write(t)
 import shutil,openpyxl
 s=[c for c in CC if 'def book(fn,sheets,title)' in c][-1]; exec(s[s.index('def book(fn,sheets,title)'):s.index("en=dict(obs='observed'")],globals()); s=[c for c in CC if 'def build_all():' in c and 'Supplementary Figs. 1–10' in c][-1]; s_b=s
-OUT='/work/results/ncomms'; SDD=OUT+'/supplementary_data/'; f=lambda i:glob.glob(f'{SDD}Supplementary_Data_{i}_*')[0]
+OUT=STR_WORK+'/results/ncomms'; SDD=OUT+'/supplementary_data/'; f=lambda i:glob.glob(f'{SDD}Supplementary_Data_{i}_*')[0]
 en=dict(obs='observed',exp='expected',name='pathway'); ccn=dict(b='effect_finished',se='se_finished',p='p_finished',b_new='effect_new',bc='effect_combined',sec='se_combined',infl='inflation',pc='p_combined',qc='q_inflation_corrected')
 EKx=EK.rename(columns=en); LKx=LK.rename(columns=dict(name='pathway',leading='share_codirectional',l_lo='share_lo',l_hi='share_hi')); CKx=CK.rename(columns={**ccn,'name':'pathway'}); P2Kx=pd.DataFrame([(plist[p],'; '.join(k),int(fc[p])) for p,k in P2K.items()],columns=['product','kegg_groups','genes_in_panel']).sort_values('genes_in_panel',ascending=False); EXx=pd.DataFrame([(n,k,e,k and e/k) for n,(e,k) in PE.items() if k>=3],columns=['product','species_with_product','species_where_essential','share']).sort_values('share',ascending=False)
 OKx=m[['asm','ori','L','dd']] if 'dd' in getattr(m,'columns',[]) else None

@@ -1,11 +1,11 @@
 # Supplementary Figure 26: drug resistance
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/amr/figdata.pkl'
-# supplementary figure: repeats and drug concentrations in M. tuberculosis (reads figdata.pkl made by analysis/31)
-import pickle,numpy as np,pandas as pd,sys
+N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/amr/figdata.npz'
+# supplementary figure: repeats and drug concentrations in M. tuberculosis (reads figdata.npz made by analysis/31)
+import numpy as np,pandas as pd,sys
 sys.path.insert(0,SRC); import natfig as nf; nf.style(); plt=nf.plt; mpl=nf.mpl
-F=pickle.load(open(DATA,'rb')); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY
+F=npz(DATA); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH])
 a=ax_(16,10,38,38); nf.letter(a,'a',dx=-26); R=F['RS']; R=R[R.change=='any']; p=np.sort(np.clip(R.p.values,1e-300,1)); e=-np.log10((np.arange(len(p))+.5)/len(p)); a.plot([0,4.2],[0,4.2],color=GR,lw=.6,ls=(0,(4,3))); a.scatter(e,-np.log10(p),s=4,color=FIN,lw=0); a.set_xlabel('Expected −log$_{10}$ p'); a.set_ylabel('Observed −log$_{10}$ p'); a.set_xlim(0,4.3); a.set_ylim(0,14)
 b=ax_(76,10,42,38); nf.letter(b,'b',dx=-28); M=F['MP']; x0=0; tk=[]

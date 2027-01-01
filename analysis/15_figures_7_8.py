@@ -1,5 +1,5 @@
-# Figures 7 and 8 and Supplementary Figure 8, and an earlier Figure 5 (final version in 17_pathways_origin.py)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Values of the case-study figures (Fig. 5a-c, Supplementary Fig. 25); final version of the gene figures in 17_pathways_origin.py
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 
 # ---- Prepare the values for the case-study figure
 

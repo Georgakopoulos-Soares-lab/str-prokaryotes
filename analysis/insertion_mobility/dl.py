@@ -1,6 +1,7 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,time,threading,subprocess
 from concurrent.futures import ThreadPoolExecutor
-os.chdir('/work/mobility/fna')
+os.chdir(STR_WORK+'/mobility/fna')
 for f in os.listdir('.'):
     if f.endswith('.tmp'): os.remove(f)
 lock=threading.Lock(); nxt=[time.time()]
@@ -15,6 +16,6 @@ def get(l):
         if r==0 and subprocess.run(['gzip','-t',a+'.tmp']).returncode==0: os.rename(a+'.tmp',a+'.fna.gz'); return 1
         time.sleep(5*(k+1))
     return a
-L=open('/work/mobility/dl2.txt').read().split('\n')[:-1]; t0=time.time()
+L=open(STR_WORK+'/mobility/dl2.txt').read().split('\n')[:-1]; t0=time.time()
 with ThreadPoolExecutor(16) as ex: r=list(ex.map(get,L))
 print(sum(x==1 for x in r),[x for x in r if x!=1][:20],round(time.time()-t0))

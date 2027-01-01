@@ -1,7 +1,8 @@
 # copies that keep both ends of an element but not its gene: both end sequences of every element with paired arms are searched in the genome that holds it
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import os,sys,re,gzip,subprocess,shutil,numpy as np,pandas as pd
 from multiprocessing import Pool
-W='/work/mobility'; rc=lambda s:s.translate(str.maketrans('ACGTN','TGCAN'))[::-1]
+W=STR_WORK+'/mobility'; rc=lambda s:s.translate(str.maketrans('ACGTN','TGCAN'))[::-1]
 def fna(a):
     S={}
     for r in gzip.open(f'{W}/fna/{a}.fna.gz','rt').read().split('>')[1:]: h,q=r.split('\n',1); S[h.split()[0]]=re.sub('[^ACGT]','N',q.replace('\n','').upper())

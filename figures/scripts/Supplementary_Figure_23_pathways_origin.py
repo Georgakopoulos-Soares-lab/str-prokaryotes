@@ -1,7 +1,7 @@
 # Supplementary Figure 23: pathways and chromosome position
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_16_pathways_origin'))
+globals().update(load('Supplementary_Figure_23_pathways_origin'))
 fig=plt.figure(figsize=(nf.W,170*nf.MM)); od=EP[EP['repeat']=='G/C tract'].sort_values('ratio',ascending=False).name.tolist(); nr=len(od); y0,hh=.315,.60
 h=fig.add_axes([.205,y0,.265,hh]); g=lambda c:EP.pivot(index='name',columns='repeat',values=c)[TY].loc[od].values; M_=np.log2(np.maximum(g('ratio'),.06)); sg_=(g('q')<.05); cm=LinearSegmentedColormap.from_list('d',['#B3364A','#EE9CA1','#FFFFFF','#B0A8DB','#3B2F63']); h.imshow(M_,cmap=cm,vmin=-2,vmax=2,aspect='auto'); fmt=lambda v:f'{v:.1f}' if v>=.95 else f'{v:.2f}'
 for i in range(nr):

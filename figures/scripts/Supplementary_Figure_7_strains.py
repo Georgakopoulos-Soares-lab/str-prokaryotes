@@ -1,7 +1,7 @@
 # Supplementary Figure 7: number and length of repeats between strains of one species
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Figure_3_number_not_length')); PR=['Genome size','Toxin-antitoxin','Restriction-modification','Transposase, integrase','Phage']; PN=['Genome size','Toxin–antitoxin genes','Restriction–modification genes','Transposase, integrase genes','Phage genes']
+globals().update(load('Supplementary_Figure_7_strains')); PR=['Genome size','Toxin-antitoxin','Restriction-modification','Transposase, integrase','Phage']; PN=['Genome size','Toxin–antitoxin genes','Restriction–modification genes','Transposase, integrase genes','Phage genes']
 HH=62; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); yb=np.arange(5)[::-1]; sm_=pd.concat([DONE[c][2] for c in CASES])
 for j,(o,t) in enumerate((('Number of arrays','Number of STR loci'),('Units, 1–4 bp repeats','Units, 1–4 bp'),('Units, 5–9 bp repeats','Units, 5–9 bp'))):
     a=fig.add_axes([.19+j*.145,.23,.13,.62]); q=MT[MT.outcome==o].set_index('pred').loc[PR]

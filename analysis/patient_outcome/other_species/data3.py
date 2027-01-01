@@ -1,5 +1,6 @@
-import sys; sys.argv=['x']; exec(open('/work/outcome/other_species/near.py').read().split("r=[]")[0])
-T=pd.read_csv('/work/str-prokaryotes/figures/inputs/meningococcus_switch_tests.csv'); d['pp']=[z['project'][p] if p>=0 else '' for p in pos]; e=d[d.pp!=''].copy(); e['g']=[z['site'][p] for p in pos if p>=0]; e['grp']=[f'{c}' if c>=0 else s for c,s in zip(e.cc,e.st)]
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys; sys.argv=['x']; exec(open(STR_WORK+'/outcome/other_species/near.py').read().split("r=[]")[0])
+T=pd.read_csv(STR_WORK+'/str-prokaryotes/figures/inputs/meningococcus_switch_tests.csv'); d['pp']=[z['project'][p] if p>=0 else '' for p in pos]; e=d[d.pp!=''].copy(); e['g']=[z['site'][p] for p in pos if p>=0]; e['grp']=[f'{c}' if c>=0 else s for c,s in zip(e.cc,e.st)]
 key={('NMB2032' if k['k']=='NMB_RS11835' else k['k']):i for i,k in enumerate(K) if k['open']>=300}; r=[]
 for g,l,pr_ in zip(T.gene,T.locus,T['product']):
     i=4 if l=='NMB0067' else key[l]; c=f'on{i}'; a=test(e,c,['invasive'],['carriage'],['pp']); b=test(e,c,['invasive'],['carriage'],['pp','grp']); x=test(e,c,['invasive'],['carriage'],['country','grp']); r.append([g if g!=l else '',l,pr_,K[i]['tract'][:12],*a,*b[4:],*x[4:7],x[8]])

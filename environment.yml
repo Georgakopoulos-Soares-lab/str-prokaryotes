@@ -1,0 +1,28 @@
+# External programs of the analyses that start from genomes and sequencing reads (Linux, x86-64):
+#     conda env create -f environment.yml
+# Nothing here is needed for the tests, the example, the figures or the analyses of the deposited data, which use requirements.txt alone.
+name: str-prokaryotes-tools
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # versions recorded when the analysis was run
+  - blast=2.17.0
+  - bowtie2=2.5.5
+  - cutadapt=5.2
+  - fastp=1.4.0
+  - mash=2.3
+  - minimap2=2.31
+  - samtools=1.25
+  - spades=4.0.0
+  - sra-tools=3.4.1
+  # the version was not recorded during the analysis; these were current when version 1.0.0 of this code was released
+  - diamond=2.2.9
+  - fasttree=2.2.0
+  - foldseek=11.b853a93
+  - hmmer=3.4
+  - mafft=7.526
+  - mmseqs2=20.ae60e
+  - trimal=1.5.1
+  - usalign=20241201
+  - viennarna=2.8.0

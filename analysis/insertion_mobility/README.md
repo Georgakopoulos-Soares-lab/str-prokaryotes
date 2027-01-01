@@ -1,6 +1,6 @@
 # Movement of the insertions between hosts
 
-These are the analysis steps behind Supplementary Figs. 32 to 34 and Supplementary Data 22, as they were run. The figures are redrawn from tables in `figures/inputs` and need none of these files. `/work/mobility` stands for the work folder of the original machine; the scripts expect to lie in its folder `s`. They have not been rerun from the start in this form. To run one elsewhere, make a copy with your own folder: `python src/set_work_folder.py <work folder> <new folder for the scripts>`.
+These are the analysis steps behind Supplementary Figs. 32 to 34 and Supplementary Data 22, as they were run. The figures are redrawn from tables in `figures/inputs` and need none of these files. The work folder is `$STR_WORK/mobility`; copy the scripts to its subfolder `s` before running them. The steps document the analysis as it was carried out; the complete sequence has not been repeated from the start. The input of each step is described in [docs/WORKING_FILES.md](../../docs/WORKING_FILES.md).
 
 | File | What it does |
 | --- | --- |

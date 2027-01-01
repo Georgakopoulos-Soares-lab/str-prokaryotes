@@ -1,11 +1,11 @@
 # Figure 6: bedaquiline resistance
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/amr/figdata.pkl'
-# main figure: a six-base repeat in Rv0678 and bedaquiline resistance (reads figdata.pkl made by analysis/31)
-import pickle,numpy as np,pandas as pd,sys
+N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/amr/figdata.npz'
+# main figure: a six-base repeat in Rv0678 and bedaquiline resistance (reads figdata.npz made by analysis/31)
+import numpy as np,pandas as pd,sys
 sys.path.insert(0,SRC); import natfig as nf; nf.style(); plt=nf.plt; mpl=nf.mpl
-F=pickle.load(open(DATA,'rb')); MM=nf.MM; WW,HH=180,166; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; LGR='#CFCFCF'
+F=npz(DATA); MM=nf.MM; WW,HH=180,166; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; LGR='#CFCFCF'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH])
 # a schematic
 a=ax_(4,7,98,38); a.set_xlim(0,98); a.set_ylim(38,0); a.axis('off')

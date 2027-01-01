@@ -2,12 +2,12 @@
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
-import pickle,numpy as np,matplotlib.pyplot as plt,matplotlib as mpl
+import numpy as np,matplotlib.pyplot as plt,matplotlib as mpl
 from matplotlib.patches import Rectangle,FancyBboxPatch,FancyArrowPatch,Wedge,Circle
 from matplotlib.collections import LineCollection
 from matplotlib.colors import LinearSegmentedColormap,TwoSlopeNorm
 import natfig as nf
-nf.style(); MM=nf.MM; H=178; INK=nf.INK; ORD,TREES=pickle.load(open(N+'/scr/tree.pkl','rb'))
+nf.style(); MM=nf.MM; H=178; INK=nf.INK; ORD,TREES=npz(N+'/scr/tree.npz')
 fig=plt.figure(figsize=(180*MM,H*MM)); bg=fig.add_axes([0,0,1,1]); bg.set_xlim(0,180); bg.set_ylim(H,0); bg.axis('off')
 def T(x,y,s,**k): k={**dict(fontsize=6,va='center',ha='left'),**k}; return bg.text(x,y,s,**k)
 def L(l,x,y): bg.text(x,y,l,fontsize=8,fontweight='bold',va='center',ha='left')
@@ -97,7 +97,7 @@ for x,(l,c) in zip((127,143,156.5),(('Complete',nf.FIN),('Drafts',nf.ISO),('MAGs
 
 # c, d: genome size and growth temperature
 def axm(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
-d_=load('Figure_2_size_temperature'); AL,S=d_['AL'],d_['S']; LSH={'Finished':('Complete genomes',nf.FIN,'o'),'Isolate draft':('Draft genomes',nf.ISO,'s'),'MAG':('Metagenome-assembled',nf.MAG,'^')}; PE=load('pooled_effects')
+d_=load('size_temperature_traits'); AL,S=d_['AL'],d_['S']; LSH={'Finished':('Complete genomes',nf.FIN,'o'),'Isolate draft':('Draft genomes',nf.ISO,'s'),'MAG':('Metagenome-assembled',nf.MAG,'^')}; PE=load('pooled_effects')
 L('c',1.5,62); a=axm(14,66,50,47)
 hb=a.hexbin(AL.bp/1e6,np.where(AL.arr==0,.4,AL.arr),xscale='log',yscale='log',gridsize=(40,26),mincnt=1,bins='log',cmap='Greys',linewidths=0,extent=(np.log10(.4),np.log10(16),np.log10(.3),np.log10(5000)),vmin=.35,rasterized=True)
 for l in LSH:

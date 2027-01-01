@@ -1,3 +1,4 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import gzip,re,numpy as np,collections
 rc=lambda s:s[::-1].translate(str.maketrans('ACGTN','TGCAN'))
 def fna(p):
@@ -27,7 +28,7 @@ def ends(L,R,mt=8,kt=5):
     return list(b.values())
 def job(a):
     acc,genes=a   # genes: replicon index,start,end,strand,product
-    g=list(fna(f'/work/mobility/fna/{acc}.fna.gz').values()); out=[]
+    g=list(fna(f'{STR_WORK}/mobility/fna/{acc}.fna.gz').values()); out=[]
     for k,s,e,st,p in genes:
         if k>=len(g): continue
         q=g[k]; L=q[max(0,s-500):s+20]; R=q[e-20:e+500]

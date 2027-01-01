@@ -1,9 +1,10 @@
 """across species: are the copies transcribed, joined to both neighbours, and do coverage or read ends break at the junctions more than in matched ordinary genes?"""
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import sys,os; sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import rnalib as R,numpy as np,pandas as pd
 rng=np.random.default_rng(1)
 I=pd.read_csv(R.C+'/runinfo.csv'); f=pd.read_pickle(R.C+'/fam.pkl');c=pd.read_pickle(R.C+'/ctl.pkl')
-cp=pd.read_csv('/work/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
+cp=pd.read_csv(STR_WORK+'/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
 MINCDS=float(os.environ.get('MINCDS',5e4)); ok=I[I.pe&(I.n_cds>=MINCDS)&(I.overall>=50)&(I.sf>=.9)]
 print('runs',len(I),'PE',int(I.pe.sum()),'pass',len(ok),'species',ok.asm.nunique()); K=set(zip(ok.asm,ok.run))
 def pick(d): d=d[[x in K for x in zip(d.asm,d.run)]].copy(); d['genus']=d.asm.map(cp.genus); d['phylum']=d.asm.map(cp.phylum); return d

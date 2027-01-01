@@ -4,7 +4,7 @@ from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
 nf.style(); HH=212; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); FIN,NEW,OR,GY='#3B2F63','#8F86C9','#E35D6A','#8A8A8A'
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/HH,w/180,h/HH])
-A=pickle.load(open(SCR+'/acc_final.pkl','rb')); S=A['spr']; ab=lambda c:'$\\it{'+c.replace(' group','').split()[0][0]+'.\\ '+c.replace(' group','').split()[1]+'}$'
+A=npz(SCR+'/acc_final.npz'); S=A['spr']; ab=lambda c:'$\\it{'+c.replace(' group','').split()[0][0]+'.\\ '+c.replace(' group','').split()[1]+'}$'
 SP=[c for c in S[(S.rep=='Array')&(S.clus=='50')].sort_values('ratio').case]
 def one(a): a.axvline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); a.tick_params(axis='y',length=0)
 a=ax_(31,11,50,56)

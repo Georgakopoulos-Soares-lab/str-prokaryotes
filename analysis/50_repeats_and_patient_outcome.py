@@ -1,12 +1,12 @@
 """Repeats and patient outcome: recomputes the published numbers from Supplementary Data 21
 
-A complete program: python 50_repeats_and_patient_outcome.py [folder of the package]
+A complete program: python 50_repeats_and_patient_outcome.py [data folder]
 Prints the odds ratios for oipA, sabA and sabB in H. pylori by diagnosis, the outcome of bedaquiline treatment by mutation in Rv0678, and the state of four switching genes
 in N. meningitidis from invasive disease and from carriers, compared within study. Needs openpyxl. Half a minute. The steps from public genomes to the workbook are in patient_outcome/.
 """
 import sys,os,glob,numpy as np,pandas as pd
 from scipy import stats
-A=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..')
+A=sys.argv[1] if len(sys.argv)>1 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data')
 X=pd.ExcelFile(glob.glob(A+'/3_Supplementary_Data/Supplementary_Data_21_*.xlsx')[0]); sheet=lambda n,**k:X.parse(n,keep_default_na=False,**k)
 def test(y,x,strata):
     "Mantel-Haenszel odds ratio with the Robins-Breslow-Greenland interval, and the p-value of the score test within strata"

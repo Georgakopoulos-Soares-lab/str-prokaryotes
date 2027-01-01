@@ -1,5 +1,6 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import warnings; warnings.filterwarnings("ignore")
-import sys; sys.path.insert(0,'/work/outcome/isolates'); import pickle,glob,collections,re,pandas as pd,numpy as np; from lib import mh; from scan2 import cmh; from scipy.stats import norm
+import sys; sys.path.insert(0,STR_WORK+'/outcome/isolates'); import pickle,glob,collections,re,pandas as pd,numpy as np; from lib import mh; from scan2 import cmh; from scipy.stats import norm
 def load(sel,ref,out):
     d=pd.read_pickle(sel).set_index('acc'); K,ML=pickle.load(open(ref,'rb')); R={}
     for t in K: t['open']=max(next((q-f for q in range(f,len(t['body'])-2,3) if t['body'][q:q+3] in('TAA','TAG','TGA')),600) for f in range(3))

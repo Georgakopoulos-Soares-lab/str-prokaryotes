@@ -4,7 +4,7 @@ from figkit import *
 
 import matplotlib as mpl,ribbon
 from matplotlib.patches import Rectangle
-globals().update(load('Figure_8_switching')); N=INP+'/ncbi'; PROT=pickle.load(open(INP+'/example_proteins.pkl','rb')); getp=lambda k,acc: PROT[k,acc]; X6,RA,E1,E2=pickle.load(open(N+'/scr/fig5in.pkl','rb')); REP='#E35D6A'; INK=nf.INK
+globals().update(load('repeat_switches')); N=INP+'/ncbi'; PROT=npz(INP+'/example_proteins.npz'); getp=lambda k,acc: PROT[k,acc]; X6,RA,E1,E2=npz(N+'/scr/fig5in.npz'); REP='#E35D6A'; INK=nf.INK
 H=196; fig=plt.figure(figsize=(180*nf.MM,H*nf.MM))
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
 # a: does the reading frame decide whether the gene is intact

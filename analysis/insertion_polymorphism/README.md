@@ -1,6 +1,6 @@
 # Presence and absence of TIGR02436 insertions within species
 
-These are the analysis steps behind Supplementary Fig. 36 and Supplementary Data 24, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. The first argument of most scripts is the work folder; `tables.py` reads it from the variable `WORKDIR`. They have not been rerun from the start in this form.
+These are the analysis steps behind Supplementary Fig. 36 and Supplementary Data 24, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. The first argument of most scripts is the work folder; `tables.py` reads it from the variable `WORKDIR`. The steps document the analysis as it was carried out; the complete sequence has not been repeated from the start.
 
 | File | What it does |
 | --- | --- |

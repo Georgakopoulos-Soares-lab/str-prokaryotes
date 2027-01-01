@@ -1,5 +1,6 @@
 # Steps of the analysis of RNA at TIGR02436 insertions, in the order they were run. See README.md.
-# Steps that failed, ran in the shell or drew the figure are left out, so the numbers have gaps. /work/rna stands for the work folder of the original machine.
+# Steps that failed, ran in the shell or drew the figure are left out, so the numbers have gaps. The work folder is $STR_WORK/rna.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- step 1
 import os, re, io, time, requests, pandas as pd, numpy as np, pyarrow.parquet as pq, pyarrow.compute as pc, pyarrow as pa
@@ -25,7 +26,7 @@ class HF(io.RawIOBase):
                 time.sleep(2)
         s.p+=len(b);return b
 f=pq.ParquetFile(HF(B+keys[0][0],keys[0][1])); print(f.metadata.num_rows,f.metadata.num_row_groups); print(f.schema_arrow.names)
-cp=pd.read_csv('/work/results/TIGR02436_copies.csv')
+cp=pd.read_csv(STR_WORK+'/results/TIGR02436_copies.csv')
 genera=sorted(cp.genus.dropna().unique()); print(len(genera),cp.assembly.nunique())
 
 # ---- step 2
@@ -365,11 +366,11 @@ for run in mn+pl:
 pd.to_pickle((g,T,mn,pl,out),R.C+'/tex.pkl')
 '''
 import os; os.chdir(W) if 'W' in globals() and isinstance(W,str) and os.path.isdir(str(W)) else None
-open('/work/rna/code/tex.py','w').write(src)
+open(STR_WORK+'/rna/code/tex.py','w').write(src)
 import subprocess
-r=subprocess.run(['python','code/tex.py'],cwd='/work/rna',capture_output=True,text=True);print(r.stdout,r.stderr[-800:])
+r=subprocess.run(['python','code/tex.py'],cwd=STR_WORK+'/rna',capture_output=True,text=True);print(r.stdout,r.stderr[-800:])
 import pandas as pd,numpy as np
-g,Tt,mn,pl,o=pd.read_pickle('/work/rna/.cache/tex.pkl')
+g,Tt,mn,pl,o=pd.read_pickle(STR_WORK+'/rna/.cache/tex.pkl')
 S=lambda rs,c:sum(o[r][c] for r in rs)
 d=pd.DataFrame({'sm':S(mn,'stop'),'sp':S(pl,'stop'),'cm':S(mn,'cod'),'cp':S(pl,'cod')}).join(g[['tag','kind','product','start','end']])
 N=d.cm[d.kind=='CDS'].sum()/d.cp[d.kind=='CDS'].sum(); print('coding ratio',N)
@@ -390,7 +391,7 @@ print('g' in globals(), 'R0' in globals())
 # ---- step 44
 # exact place of the 5' ends at BT_0352 and BT_1206, percentile against ordinary genes, per-library exact test
 import pandas as pd,numpy as np,sys,os
-WD='/work/rna'; os.chdir(WD); sys.path.insert(0,WD+'/code')
+WD=STR_WORK+'/rna'; os.chdir(WD); sys.path.insert(0,WD+'/code')
 import rnalib as R,feat as F
 g,Tt,mn,pl,o=pd.read_pickle('.cache/tex.pkl'); a='GCF_000011065.1'
 S=lambda rs,c:sum(o[r][c] for r in rs)
@@ -515,7 +516,7 @@ print('strand libs',len(ok),'read pairs total',ok.reads.sum(),'coding frags medi
 T_.sort_values('diff')[['asm','genus','U','D','tagU','tagD','nU','nD','du','ref','nref','diff','score']].to_csv('.cache/t_pairs.csv',index=False)
 
 # ---- step 59
-cp=pd.read_csv('/work/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
+cp=pd.read_csv(STR_WORK+'/results/TIGR02436_copies.csv').drop_duplicates('assembly').set_index('assembly')
 x=T_[T_.genus.isna()|T_.phylum.isna()][['asm','phylum','genus','U','D','diff']]; print(x.to_string()); aa=set(I.asm); print([(k,cp.organism.get(k),cp.phylum.get(k),cp.genus.get(k)) for k in aa if pd.isna(cp.genus.get(k)) or pd.isna(cp.phylum.get(k))])
 
 # ---- step 60

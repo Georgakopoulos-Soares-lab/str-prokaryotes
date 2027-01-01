@@ -1,8 +1,9 @@
-import sys; sys.path[:0]=['/work/outcome/other_species','/work/outcome/isolates']; from nman import *; import glob
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys; sys.path[:0]=[STR_WORK+'/outcome/other_species',STR_WORK+'/outcome/isolates']; from nman import *; import glob
 from scipy import stats,sparse; from scipy.sparse.csgraph import connected_components
-src=open('/work/str-prokaryotes/analysis/35_further_pathogens_results.py').read(); a=src.index('def lineages'); b=src.index('def signflip'); exec(src[a:b])
-z=np.load(glob.glob('/work/STR_prokaryotes_data/7_*/clinical/repeat_lengths_N_meningitidis.npz')[0]); acc=z['assembly'].astype(str); ix={x.split('.')[0][4:]:i for i,x in enumerate(acc)}; NB=z['neighbors']; site=z['site']; pr=pd.factorize(z['project'])[0]
-d,K,X=load('/work/outcome/other_species/nmsel.pkl','/work/outcome/other_species/nmref.pkl','/work/outcome/other_species/nm_res.pkl'); pos=[ix.get(x.split('.')[0][4:],-1) for x in d.index]; print(sum(p>=0 for p in pos)); cty=np.full(len(acc),'?',dtype=object); 
+src=open(STR_WORK+'/str-prokaryotes/analysis/35_further_pathogens_results.py').read(); a=src.index('def lineages'); b=src.index('def signflip'); exec(src[a:b])
+z=np.load(glob.glob(STR_WORK+'/STR_prokaryotes_data/7_*/clinical/repeat_lengths_N_meningitidis.npz')[0]); acc=z['assembly'].astype(str); ix={x.split('.')[0][4:]:i for i,x in enumerate(acc)}; NB=z['neighbors']; site=z['site']; pr=pd.factorize(z['project'])[0]
+d,K,X=load(STR_WORK+'/outcome/other_species/nmsel.pkl',STR_WORK+'/outcome/other_species/nmref.pkl',STR_WORK+'/outcome/other_species/nm_res.pkl'); pos=[ix.get(x.split('.')[0][4:],-1) for x in d.index]; print(sum(p>=0 for p in pos)); cty=np.full(len(acc),'?',dtype=object); 
 for p,c in zip(pos,d.country):
     if p>=0: cty[p]=c
 cs=pd.factorize(cty)[0]; case=(site=='invasive'); use=np.isin(site,['invasive','carriage']); r=[]
@@ -15,7 +16,7 @@ for i,k in enumerate(K):
         f=pairs(ch,np.isfinite(v)&~ch,case.astype(float),use,NB,cs); e=f.y-f.c
         if len(f)>=15: r.append((k['k'],k['gene'] or k['prod'][:25],nm,len(f),f.y.mean(),f.c.mean(),stats.ttest_1samp(e,0).pvalue,stats.wilcoxon(e[e!=0]).pvalue if (e!=0).sum()>5 else np.nan))
 r=pd.DataFrame(r,columns='locus gene change lineages inv_changed inv_relatives p_t p_w'.split()).sort_values('p_t'); print(r.round(4).to_string())
-r.to_csv('/work/outcome/other_species/near.csv',index=False)
+r.to_csv(STR_WORK+'/outcome/other_species/near.csv',index=False)
 i=4; v=np.full(len(acc),np.nan)
 for p,x in zip(pos,d['on4']):
     if p>=0: v[p]=x

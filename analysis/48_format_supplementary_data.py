@@ -1,11 +1,11 @@
 """Gives all Supplementary Data workbooks the same layout and explains every column
 
-A complete program: python 48_format_supplementary_data.py [folder of the package]
+A complete program: python 48_format_supplementary_data.py [data folder]
 Each workbook starts with the sheet Contents (title, description, sheets, rows) and the sheet Columns (meaning of every column, from src/supplementary_data_columns.tsv). Values are not changed;
 only the display is rounded. It can be run again on its own output. Needs xlsxwriter. A few minutes.
 """
 import os,sys,re,glob,math,openpyxl,xlsxwriter
-A=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); D=A+'/3_Supplementary_Data/'; HERE=os.path.dirname(os.path.abspath(__file__))
+A=sys.argv[1] if len(sys.argv)>1 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); D=A+'/3_Supplementary_Data/'; HERE=os.path.dirname(os.path.abspath(__file__))
 M=dict(l.rstrip('\n').split('\t') for l in open(HERE+'/../src/supplementary_data_columns.tsv',encoding='utf-8'))
 SI=A+'/1_Manuscript/source_text/sidata.md'   # descriptions; without this file, the workbooks keep theirs
 DESC=dict(re.findall(r'\*\*Supplementary Data (\d+)\.\*\* (.*)',open(SI,encoding='utf-8').read() if os.path.exists(SI) else ''))

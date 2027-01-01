@@ -1,5 +1,6 @@
-import sys; sys.path[:0]=['/work/outcome/h_pylori','/work/outcome/isolates']
-import os; os.chdir('/work/outcome/h_pylori')
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys; sys.path[:0]=[STR_WORK+'/outcome/h_pylori',STR_WORK+'/outcome/isolates']
+import os; os.chdir(STR_WORK+'/outcome/h_pylori')
 import re,mappy,pickle,pandas as pd,numpy as np,collections; from sw import S,G,rc,COD; from concurrent.futures import ProcessPoolExecutor
 F={'HP0722':S[774451-1600:774451-60],'HP0725':rc(S[780924+60:780924+1600])}
 RP=re.compile(r'(?:CT){3,}'); ST=re.compile(r'ATGAA[AG]AA[AG]')
@@ -22,7 +23,7 @@ def one(a):
 if __name__=='__main__':
     D=pd.read_pickle('D2.pkl')
     with ProcessPoolExecutor(3) as e: R=dict(e.map(one,D.index,chunksize=20))
-    pickle.dump(R,open('/work/outcome/other_species/syn.pkl','wb')); old=pickle.load(open('/work/outcome/other_species/sab.pkl','rb'))
+    pickle.dump(R,open(STR_WORK+'/outcome/other_species/syn.pkl','wb')); old=pickle.load(open(STR_WORK+'/outcome/other_species/sab.pkl','rb'))
     for k in F:
         X=[r.get(k) for r in R.values()]; print(k,'no flank',sum(x is None for x in X),'nostart',sum(bool(x) and x[0]=='nostart' for x in X)); X=[x for x in X if x and x[0]=='ok']
         print(' n',len(X),'reps',sorted(collections.Counter(x[2] for x in X).items())); print(' by rep: open share',{r:(round(np.mean([x[3]>=100 or (x[4] and x[3]>=60) for x in X if x[2]==r]),2)) for r in range(0,15) if any(x[2]==r for x in X)}, 'short seg',sum(x[5]<250 for x in X))

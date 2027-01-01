@@ -1,3 +1,4 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import mappy,pickle,pandas as pd,numpy as np,os,re,collections,sys; from concurrent.futures import ProcessPoolExecutor
 from sw import Q,COD,S,rc,G
 O,_=pickle.load(open('O.pkl','rb')); q0=Q['HP0638'][0]; U=120
@@ -15,7 +16,7 @@ def one(acc):
     for l in open(f'g/{acc}.fna'):
         if l[0]=='>': C.append([])
         else: C[-1].append(l.strip().upper())
-    C=[''.join(x) for x in C]; fa=f'/work/outcome/tmp/o_{acc}.fa'; open(fa,'w').write(''.join(f'>{i}\n{x}\n' for i,x in enumerate(C))); al=mappy.Aligner(fa,preset='asm20',best_n=5,k=13,w=5); os.remove(fa)
+    C=[''.join(x) for x in C]; fa=f'{STR_WORK}/outcome/tmp/o_{acc}.fa'; open(fa,'w').write(''.join(f'>{i}\n{x}\n' for i,x in enumerate(C))); al=mappy.Aligner(fa,preset='asm20',best_n=5,k=13,w=5); os.remove(fa)
     # body of the gene (from codon 40 on) anchors it; then look upstream for the start
     b=q0[U+120:U+918]; H=[h for h in al.map(b) if h.mlen>350]
     if not H: return acc,('nobody',)

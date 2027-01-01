@@ -2,12 +2,12 @@
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
-import pickle,numpy as np,matplotlib.pyplot as plt,matplotlib as mpl
+import numpy as np,matplotlib.pyplot as plt,matplotlib as mpl
 from matplotlib.patches import Rectangle,FancyBboxPatch,FancyArrowPatch,Wedge,Circle
 from matplotlib.collections import LineCollection
 from matplotlib.colors import LinearSegmentedColormap,TwoSlopeNorm
 import natfig as nf
-nf.style(); MM=nf.MM; H=68; INK=nf.INK; ORD,TREES=pickle.load(open(N+'/scr/tree.pkl','rb'))
+nf.style(); MM=nf.MM; H=68; INK=nf.INK; ORD,TREES=npz(N+'/scr/tree.npz')
 fig=plt.figure(figsize=(82*MM,H*MM)); bg=fig.add_axes([0,0,1,1]); bg.set_xlim(0,82); bg.set_ylim(57.5+H,57.5); bg.axis('off')
 def T(x,y,s,**k): k={**dict(fontsize=6,va='center',ha='left'),**k}; return bg.text(x,y,s,**k)
 def L(l,x,y): bg.text(x,y,l,fontsize=8,fontweight='bold',va='center',ha='left')

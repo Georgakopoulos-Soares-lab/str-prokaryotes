@@ -1,6 +1,6 @@
 # RNA at TIGR02436 insertions
 
-These are the analysis steps behind Supplementary Fig. 35 and Supplementary Data 23, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. `/work/rna` stands for the work folder of the original machine; the scripts expect to lie in its folder `code`. They have not been rerun from the start in this form.
+These are the analysis steps behind Supplementary Fig. 35 and Supplementary Data 23, as they were run. The figure is redrawn from tables in `figures/inputs` and needs none of these files. The work folder is `$STR_WORK/rna`; copy the scripts to its subfolder `code` before running them. The steps document the analysis as it was carried out; the complete sequence has not been repeated from the start.
 
 | File | What it does |
 | --- | --- |

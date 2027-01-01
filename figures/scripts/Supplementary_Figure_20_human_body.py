@@ -5,7 +5,7 @@ from figkit import *
 import os,sys,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 N=INP+'/ncbi'
 HB=N+'/hb'; FH=N+'/fhb'; nf.style(); MM=nf.MM; FAM='#3B2F63'; HUM='#8F86C9'; CT='#8A8A8A'
-G=pd.read_pickle(HB+'/G.pkl'); Me=pd.read_pickle(HB+'/Me.pkl'); sm=pd.read_pickle(HB+'/sm.pkl'); S=pd.read_pickle(HB+'/S.pkl'); T=pd.read_pickle(HB+'/T.pkl'); F=pd.read_pickle(FH+'/F.pkl'); C=pd.read_pickle(FH+'/C.pkl')
+G=npz(HB+'/G.npz'); Me=npz(HB+'/Me.npz'); sm=npz(HB+'/sm.npz'); S=npz(HB+'/S.npz'); T=npz(HB+'/T.npz'); F=npz(FH+'/F.npz'); C=npz(FH+'/C.npz')
 fig=plt.figure(figsize=(180*MM,178*MM)); H=178
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
 def wil(k,n): p=k/n; z=1.96; d=1+z*z/n; m=(p+z*z/(2*n))/d; r=z*np.sqrt(p*(1-p)/n+z*z/(4*n*n))/d; return m-r,m+r
@@ -30,7 +30,7 @@ for v,cl,ls,l in ((F.irs,FAM,'-','Family, complete genomes'),(T[(T.kind=='fam')&
 e.axvline(30,color='#BBBBBB',lw=.6,ls=':'); e.set_xlabel('Pairing score of the two sides'); e.set_ylabel('Copies at or above score (%)'); e.set_ylim(0,101); e.set_xlim(5,100); e.legend(loc='upper right')
 
 # reads against assembly
-f=ax_(16,126,42,38); RD=pd.read_pickle(HB+'/readcheck.pkl'); KN=[('arm','Arm after or before the gene','#E35D6A','o'),('filled','Edge of the insertion',FAM,'s'),('empty','Site without it',CT,'D')]
+f=ax_(16,126,42,38); RD=npz(HB+'/readcheck.npz'); KN=[('arm','Arm after or before the gene','#E35D6A','o'),('filled','Edge of the insertion',FAM,'s'),('empty','Site without it',CT,'D')]
 f.plot([10,95],[10,95],color='#BBBBBB',lw=.6,ls=(0,(4,3)),zorder=0)
 for k,l,c_,m in KN:
     d=RD[(RD.kind==k)&(RD.reads>0)]; f.scatter(d.d,d.common,s=8+9*np.sqrt(d.reads),marker=m,facecolor='none' if k!='arm' else c_,edgecolor=c_,lw=.8,alpha=.75,label=l)

@@ -1,7 +1,7 @@
 # Supplementary Figure 24: gene families and growth
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_17_families_and_growth'))
+globals().update(load('Supplementary_Figure_24_families_and_growth'))
 fig=plt.figure(figsize=(nf.W,88*nf.MM)); a=fig.add_axes([.235,.13,.27,.80]); n_=len(F5c); y=np.r_[np.arange(9)+7,np.arange(n_-9)][::-1] if n_==15 else np.arange(n_)[::-1]; y=[]; k=n_; 
 for i in range(n_): y.append(k-i-(0.7 if F5c.kind[i]=='p' else 0))
 nf.forest(a,F5c.ratio,np.maximum(F5c.ratio-1.96*F5c.se,.15),F5c.ratio+1.96*F5c.se,y,nf.GCc,fill=(F5c.q<.05).values); nf.logt(a,'x',[.25,.5,1,2,4],['0.25','0.5','1','2','4']); a.set_xlim(.18,7); a.axvline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); a.set_yticks(y,[f'{n} ({o})' for n,o in zip(F5c.name,F5c.obs)]); a.tick_params(axis='y',length=0); a.set_xlabel('G/C tracts, observed / expected'); a.text(-.02,(y[8]+y[9])/2 if n_==15 else 0,'',transform=a.get_yaxis_transform())

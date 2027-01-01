@@ -1,5 +1,6 @@
-# TIGR02436 in the human microbiome (Fig. 5e,h-j and Supplementary Fig. 8); needs src/hbmod.py
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# TIGR02436 in the human microbiome (Fig. 3, Supplementary Fig. 20); needs src/hbmod.py
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Choose assembled metagenomes
 
@@ -25,7 +26,7 @@ Me=pd.DataFrame(r,columns='acc site study nf na mkmed mk bp tot ncon ncds'.split
 
 import os,sys,time,pandas as pd,multiprocessing as mp
 from concurrent.futures import ProcessPoolExecutor
-HB=os.environ['CS_WORKDIR']+'/.cache/ncbi/hb'; sys.path.insert(0,HB); import hbmod
+HB=STR_WORK+'/.cache/ncbi/hb'; sys.path.insert(0,HB); import hbmod
 M=[]
 for s in ('vaginal','oral','skin','gut'):
     d=pd.read_csv(f'{HB}/{s}_meta.tsv',sep='\t',low_memory=False); d['site']=s; r=d[d.Genome==d.Species_rep]; print(s,len(d),'species',len(r),'samples',d.Sample_accession.nunique(),r.Genome_type.value_counts().to_dict(),'phyla',r.Lineage.str.extract('p__([^;]*)')[0].value_counts().head(6).to_dict(),r.FTP_download.iloc[0][-110:]); M.append(d)
@@ -47,7 +48,7 @@ print(sum(r==1 for r in r2),len(r2),[r for r in r2 if r!=1][:5])
 
 import os,sys,time,pickle,pandas as pd
 from concurrent.futures import ThreadPoolExecutor
-HB=os.environ['CS_WORKDIR']+'/.cache/ncbi/hb'; sys.path.insert(0,HB); import hbmod
+HB=STR_WORK+'/.cache/ncbi/hb'; sys.path.insert(0,HB); import hbmod
 M=pd.read_pickle(HB+'/meta.pkl'); G=M[M.site=='gut']; n=G.Species_rep.value_counts(); sp=n[n>=30].index.tolist(); print('species',len(sp),'genomes',n[sp].sum(),'of',len(G),flush=True)
 FT='https://ftp.ebi.ac.uk/pub/databases/metagenomics/mgnify_genomes/human-gut/v2.0.2/species_catalogue/'; os.makedirs(HB+'/p',exist_ok=True)
 def one(s):
@@ -76,7 +77,7 @@ print(sum(r==1 for r in res),len(res),[r for r in res if r!=1][:5])
 # ---- Counts, hairpins and arrays
 
 import os,glob,gzip,pickle,ctypes,re,collections,time,numpy as np,pandas as pd
-HB=os.environ['CS_WORKDIR']+'/.cache/ncbi/hb'; FH=os.environ['CS_WORKDIR']+'/.cache/ncbi/fhb'
+HB=STR_WORK+'/.cache/ncbi/hb'; FH=STR_WORK+'/.cache/ncbi/fhb'
 while len(glob.glob(HB+'/g/*.pkz'))<6050 and time.time()%1e9>0:
     n0=len(glob.glob(HB+'/g/*.pkz')); time.sleep(15)
     if len(glob.glob(HB+'/g/*.pkz'))==n0: break

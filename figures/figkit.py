@@ -1,11 +1,11 @@
 # shared by all figure scripts: style, small helpers, inputs and saving
-import os,sys,re,glob,json,pickle,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg')
+import os,sys,re,glob,json,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg')
 import matplotlib as mpl, matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib.colors import LinearSegmentedColormap
 from scipy import stats
 HERE=os.path.dirname(os.path.abspath(__file__)); INP=os.path.join(HERE,'inputs'); SRC=os.path.join(HERE,'src'); sys.path.insert(0,SRC)
-import natfig as nf; nf.style()
+import natfig as nf; nf.style(); sys.path.insert(0,HERE); from inputio import load as npz
 OUTDIR=os.environ.get('FIGURE_OUT',os.path.join(HERE,'redrawn'))
 class Saved:   # stored results of regressions that need the full tree; the calls are in analysis/27 and src/strlib.py
     def __init__(s,calls): s.c={k:list(v) for k,v in calls.items()}
@@ -17,7 +17,7 @@ def recolour(o):
     if isinstance(o,dict): return {k:recolour(v) for k,v in o.items()}
     return type(o)(recolour(v) for v in o) if isinstance(o,(list,tuple)) else o
 def load(name):
-    d=pickle.load(open(os.path.join(INP,name+'.pkl'),'rb'))
+    d=npz(os.path.join(INP,name+'.npz'))
     if 'S_calls' in d: d['S']=Saved(d.pop('S_calls'))
     return {k:(recolour(v) if k in ('LSH','cl_','UC') else v) for k,v in d.items()}
 def bands(ax,n): [ax.axhspan(i-.5,i+.5,color=nf.ROWB,lw=0,zorder=-1) for i in range(1,n,2)]

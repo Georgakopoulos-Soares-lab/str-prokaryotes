@@ -1,15 +1,15 @@
-"""Repeat contractions in N. gonorrhoeae and P. aeruginosa (Fig. 10, Supplementary Fig. 21, Supplementary Data 16); needs src/clinscan.py and clinscan.c, and no earlier script
+"""Repeat contractions in N. gonorrhoeae and P. aeruginosa (Fig. 7, Supplementary Figs. 27 and 28, Supplementary Data 16); needs src/clinscan.py and clinscan.c, and no earlier script
 
-Original analysis cells in the order they were run. Early cells look at a part of the genomes; the groups of P. aeruginosa isolates
+Analysis steps in the order they were run. Early cells look at a part of the genomes; the groups of P. aeruginosa isolates
 are final only after 'Correct the source groups'. Drawing code is in figures/figure_10.py and figures/supplementary_figure_21.py.
 """
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Check which clinical genome collections are reachable
 import os,sys,re,json,time,glob,pickle,shutil,subprocess,collections,urllib.request,gzip,io
 import numpy as np,pandas as pd
 from scipy import stats
-W0=os.environ['CS_WORKDIR']; N=W0+'/.cache/ncbi'; MS=W0+'/.cache/ms'; CL=W0+'/.cache/clin'; os.makedirs(CL,exist_ok=True); OUT='/work/results/ncomms'
-print(os.getcwd(),shutil.disk_usage('/').free/1e9,os.path.isdir('/tmp/all'),os.path.isdir('/tmp/repo'))
+W0=STR_WORK; N=W0+'/.cache/ncbi'; MS=W0+'/.cache/ms'; CL=W0+'/.cache/clin'; os.makedirs(CL,exist_ok=True); OUT=STR_WORK+'/results/ncomms'
 def get(u,p=None,t=60,k=2,n=None):
     for i in range(k):
         try:

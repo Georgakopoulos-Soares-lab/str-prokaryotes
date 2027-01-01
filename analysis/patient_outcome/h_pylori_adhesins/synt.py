@@ -1,5 +1,6 @@
-import sys; sys.path.insert(0,'/work/outcome/isolates'); import pickle,pandas as pd,numpy as np; from lib import mh; from scan2 import cmh; from scipy.stats import norm,fisher_exact
-R=pickle.load(open('/work/outcome/other_species/syn.pkl','rb')); U=pd.read_pickle('/work/outcome/other_species/U.pkl'); U.index=U.index if U.index[0] in R else U.acc
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys; sys.path.insert(0,STR_WORK+'/outcome/isolates'); import pickle,pandas as pd,numpy as np; from lib import mh; from scan2 import cmh; from scipy.stats import norm,fisher_exact
+R=pickle.load(open(STR_WORK+'/outcome/other_species/syn.pkl','rb')); U=pd.read_pickle(STR_WORK+'/outcome/other_species/U.pkl'); U.index=U.index if U.index[0] in R else U.acc
 def v(a,k,i): 
     x=R[a].get(k); return x[i] if x and x[0]=='ok' and x[2]>=3 and x[5]>=180 else np.nan
 for k,nm in(('HP0725','A'),('HP0722','B')):
@@ -14,4 +15,4 @@ if __name__=='__main__':
     print(k,U.groupby('g')[k].agg(['sum','count']).T.to_string())
     for nm,c in(('cancer',['cancer']),('ulcer',['ulcer']),('meta',['metaplasia'])): print('  ',nm,test(U,k,c,['gastritis','control']))
   z=U[U.Bon.notna()&U.g.isin(['cancer','gastritis','control'])]; z=z.assign(c=z.g=='cancer'); print(z.groupby(['proj','country','c']).Bon.agg(['sum','count']).unstack().dropna().to_string()); print(z.groupby('c').Brep.value_counts().unstack(0).to_string()); print(pd.crosstab(z.c,z.clone.nunique()), z.clone.nunique(),len(z))
-  U.to_pickle('/work/outcome/other_species/U2.pkl')
+  U.to_pickle(STR_WORK+'/outcome/other_species/U2.pkl')

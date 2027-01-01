@@ -1,6 +1,6 @@
-"""Presence of 74 repair, recombination, uptake and exchange genes against STR measures, with tests in subsets of species (Fig. 4, Supplementary Fig. 9, Supplementary Data 9)
+"""Presence of 74 repair, recombination, uptake and exchange genes against STR measures, with tests in subsets of species (Supplementary Data 9)
 
-Original analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 """
 
 # ---- Load libraries and look at the case-study data

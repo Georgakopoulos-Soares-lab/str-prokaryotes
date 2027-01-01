@@ -1,10 +1,11 @@
-# All gene families: insertion between operon genes, hairpin arms, arrays, and association with array number (Fig. 4h, Supplementary Fig. 10a,b,d); needs src/famloci.py, hypscreen.py, hpscreen.py and pfamscan.py
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# All gene families: insertion between operon genes, hairpin arms, STR loci, and association with their number (Fig. 3, Supplementary Fig. 19); needs src/famloci.py, hypscreen.py, hpscreen.py and pfamscan.py
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Screen every gene family for insertion between genes that are neighbors in relatives
 
 import os,re,pickle,glob,collections,numpy as np,pandas as pd,time
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; OUT=N+'/scr'; os.makedirs(OUT,exist_ok=True); t0=time.time()
+N=STR_WORK+'/.cache/ncbi'; OUT=N+'/scr'; os.makedirs(OUT,exist_ok=True); t0=time.time()
 Q=pickle.load(open(N+'/final2.pkl','rb'))['Q']
 famc=[c for c in Q.columns if c in('family','genus','order','phylum','class','domain')]; print(famc,Q.index[:2].tolist(),[c for c in Q.columns if 'asm' in c or 'acc' in c])
 key='assembly_accession' if 'assembly_accession' in Q.columns else None
@@ -57,7 +58,7 @@ SCR=N+'/scr'; A_,pl,meta=pickle.load(open(SCR+'/names.pkl','rb')); T3=np.load(SC
 gen=pd.factorize(meta.loc[A_,'genus'].astype(str))[0]; M_=len(pl)
 q=T3[T3[:,6]>0]; d=pd.DataFrame(dict(p=q[:,2],ctx=q[:,3].astype(np.int64)*M_+q[:,4],gen=gen[q[:,0]])); cx=d.groupby('p').ctx.nunique(); gg_=d.groupby('p').gen.nunique(); d['n']=1; top=d.groupby(['p','ctx']).n.sum().groupby('p').max()/d.groupby('p').size()
 ins['contexts']=cx.reindex(ins.index).fillna(0); ins['top_ctx']=top.reindex(ins.index); ins=ins.set_index('name')
-sd='/work/results/ncomms/supplementary_data/'
+sd=STR_WORK+'/results/ncomms/supplementary_data/'
 BE=pd.read_excel(sd+'Supplementary_Data_8_genes_beside_arrays.xlsx',sheet_name='Families').set_index('name'); PN=pd.read_excel(sd+'Supplementary_Data_12_presence_absence.xlsx',sheet_name='Families_number').set_index('family'); S7=pd.read_excel(sd+'Supplementary_Data_7_gene_families.xlsx',sheet_name='Arrays').set_index('name')
 F4=xl.parse('Fig4ab').set_index('name'); SW=pd.read_excel(sd+'Supplementary_Data_11_case_studies.xlsx',sheet_name='Variable_loci'); S9=xl.parse('SFig9a')
 C1=ins[['copies','genera','share','share_genus_mean','bp','contexts','top_ctx']].join(BE[['obs','exp','ratio','z','orders','up','q']].add_prefix('be_'),how='outer').join(PN[['species_with_finished','effect_finished','effect_new','p_new','q','passes']].add_prefix('pn_'),how='outer').join(F4[['beta','q_gc','beta_new','p_new']].add_prefix('cn_'),how='outer')
@@ -407,7 +408,7 @@ print(sh(f'cat {HB}/reads.log {HB}/reads2.log | wc -l; tail -1 {SCR}/ing.log'))
 
 # ---- Search Pfam domains in the uncharacterized proteins
 import subprocess,sys,os,time
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'
+N=STR_WORK+'/.cache/ncbi'
 for _ in range(100):
     if os.path.exists(N+'/scr/annot_in.pkl'): break
     time.sleep(1)

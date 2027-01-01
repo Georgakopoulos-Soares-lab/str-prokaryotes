@@ -1,10 +1,10 @@
 # Supplementary Figure 27: controls for the contraction in mtrC
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/clin/figdata.pkl'
-import pickle,numpy as np,pandas as pd,sys
+N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'; DATA=INP+'/clin/figdata.npz'
+import numpy as np,pandas as pd,sys
 sys.path.insert(0,SRC); import natfig as nf; nf.style(); plt=nf.plt; mpl=nf.mpl
-F=pickle.load(open(DATA,'rb')); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
+F=npz(DATA); MM=nf.MM; WW,HH=180,122; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR=nf.FIN,nf.ISO,nf.MAG,nf.GREY; DOR='#B3364A'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH])
 a=ax_(24,8,42,40); nf.letter(a,'a',dx=-48); L=F['fs']; dr=['Azithromycin','Ceftriaxone','Ciprofloxacin']
 for g,col,mk,off,lab in (('mtrC 5 copies',OR,'o',-.16,'$\\it{mtrC}$, 5 copies'),('farA 7 copies',FIN,'s',.16,'$\\it{farA}$, 7 copies')):

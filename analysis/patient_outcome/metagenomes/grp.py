@@ -1,10 +1,11 @@
 "group comparison of dominant repeat length in mNGS samples: python grp.py inf|gut meta.pkl col good bad"
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import sys,os,numpy as np,pandas as pd; from scipy.stats import fisher_exact,mannwhitneyu
 g=sys.argv[1]; L=pd.read_csv(g+'.csv')
 def go(d,runcol,pid,good):
-    d=d[[os.path.exists(f'/work/outcome/metagenomes/out/{r}.npz') for r in d[runcol]]].copy(); y=d[good].values.astype(bool); A=np.full((len(d),len(L)),-1,np.int8); div=[]; C5=np.zeros((len(d),len(L)),bool); M=np.zeros((len(d),len(L)),bool)
+    d=d[[os.path.exists(f'{STR_WORK}/outcome/metagenomes/out/{r}.npz') for r in d[runcol]]].copy(); y=d[good].values.astype(bool); A=np.full((len(d),len(L)),-1,np.int8); div=[]; C5=np.zeros((len(d),len(L)),bool); M=np.zeros((len(d),len(L)),bool)
     for q,r in enumerate(d[runcol]):
-        z=np.load(f'/work/outcome/metagenomes/out/{r}.npz'); i,k,c=z['i'],z['k'],z['c'].astype(int); t=np.bincount(i,c,minlength=len(L)); mx=np.zeros(len(L)); np.maximum.at(mx,i,c); o=np.lexsort((c,i)); top=np.zeros(len(L),int); top[i[o]]=k[o]; ok=(t>=4)&(mx>=.75*t); A[q,ok]=top[ok]; C5[q]=t>=10; M[q]=(t>=10)&(t-mx>=.2*t)&(t-mx>=3)
+        z=np.load(f'{STR_WORK}/outcome/metagenomes/out/{r}.npz'); i,k,c=z['i'],z['k'],z['c'].astype(int); t=np.bincount(i,c,minlength=len(L)); mx=np.zeros(len(L)); np.maximum.at(mx,i,c); o=np.lexsort((c,i)); top=np.zeros(len(L),int); top[i[o]]=k[o]; ok=(t>=4)&(mx>=.75*t); A[q,ok]=top[ok]; C5[q]=t>=10; M[q]=(t>=10)&(t-mx>=.2*t)&(t-mx>=3)
     print('samples',len(d),'good',y.sum(),'bad',(~y).sum()); sp=L.species.values; R=[]; T=[]
     for s in pd.unique(sp):
         J=np.nonzero(sp==s)[0]; n=(A[:,J]>=0).sum(1); cov=n>=100; T.append((s,int(cov.sum()),int((cov&y).sum()),int((cov&~y).sum()),int(np.median(n[cov])) if cov.any() else 0,))
@@ -23,4 +24,4 @@ def go(d,runcol,pid,good):
 if __name__=='__main__':
     if g=='inf':
         m=pd.read_pickle('mali.pkl'); m=m[(m.study_group=='Very severe case')&(m.mb>=100)].copy(); m['good']=m.death.eq('No'); m=m.sort_values('mb',ascending=False).drop_duplicates('host_subject_id'); T,R=go(m,'run','host_subject_id','good')
-    else: print(pd.read_pickle('/work/outcome/isolates/mg.pkl').query("bioproject=='PRJNA685168'").iloc[0])
+    else: print(pd.read_pickle(STR_WORK+'/outcome/isolates/mg.pkl').query("bioproject=='PRJNA685168'").iloc[0])

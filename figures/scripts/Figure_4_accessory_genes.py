@@ -4,7 +4,7 @@ from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
 nf.style(); HH=120; fig=plt.figure(figsize=(nf.W,HH*nf.MM)); FIN,NEW,OR,GY='#3B2F63','#8F86C9','#E35D6A','#8A8A8A'
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/HH,w/180,h/HH])
-A=pickle.load(open(SCR+'/acc_final.pkl','rb')); G=A['genus']; C=A['comp']; S=A['spr'][A['spr'].clus=='50']; RL=[('Array','STR loci (5–9 bp)'),('G/C tract','G/C tracts'),('A/T tract','A/T tracts'),('6 or 9 bp unit','6 or 9 bp units'),('5, 7 or 8 bp unit','5, 7 or 8 bp units'),('2 or 4 bp unit','2 or 4 bp units'),('3 bp unit','3 bp units')]
+A=npz(SCR+'/acc_final.npz'); G=A['genus']; C=A['comp']; S=A['spr'][A['spr'].clus=='50']; RL=[('Array','STR loci (5–9 bp)'),('G/C tract','G/C tracts'),('A/T tract','A/T tracts'),('6 or 9 bp unit','6 or 9 bp units'),('5, 7 or 8 bp unit','5, 7 or 8 bp units'),('2 or 4 bp unit','2 or 4 bp units'),('3 bp unit','3 bp units')]
 def one(a): a.axvline(1,color=nf.GREY,lw=.6,ls=(0,(4,3)),zorder=0); a.tick_params(axis='y',length=0)
 a=ax_(31,11,54,40)
 for i,(k,l) in enumerate(RL):
@@ -18,7 +18,7 @@ for i,s_ in enumerate(SP):
         z=S[(S.case==s_)&(S.rep==k)].iloc[0]; c.plot([z.ratio],[i+(.16 if k=='Array' else -.16)],m,ms=3.2,color=cc,mew=0,label={'Array':'STR loci','G/C tract':'G/C tracts'}[k] if i==0 else None,zorder=3)
 c.set_yticks(range(12),[ab(x) for x in SP]); c.set_ylim(-.7,11.7); nf.logt(c,'x',[1,3,10,30]); c.set_xlim(.6,34); one(c); c.set_xlabel('Repeats per base,\naccessory / core genes'); c.legend(loc='lower center',bbox_to_anchor=(.4,1.0),ncol=2); c.yaxis.grid(True,lw=.3,color='#EAEAEA'); c.set_axisbelow(True)
 # d share of loci that vary
-V=pd.read_pickle(SCR+'/species_var.pkl'); V['var']=V.alleles>1; t=V.groupby(['case','core50'])['var'].mean().unstack(); d=ax_(116,67,60,41)
+V=npz(SCR+'/species_var.npz'); V['var']=V.alleles>1; t=V.groupby(['case','core50'])['var'].mean().unstack(); d=ax_(116,67,60,41)
 for i,s_ in enumerate(SP): d.plot([100*t.loc[s_,True],100*t.loc[s_,False]],[i,i],color='#CFCFCF',lw=.9,zorder=1); d.plot(100*t.loc[s_,True],i,'o',ms=3.2,mfc='white',mec=FIN,mew=.9,label='core' if i==0 else None,zorder=3); d.plot(100*t.loc[s_,False],i,'o',ms=3.2,color=OR,mew=0,label='accessory' if i==0 else None,zorder=3)
 d.set_yticks(range(12),[ab(x) for x in SP]); d.tick_params(axis='y',length=0); d.yaxis.grid(True,lw=.3,color='#EAEAEA'); d.set_axisbelow(True); d.set_ylim(-.7,11.7); d.set_xlim(0,45); d.set_xticks([0,10,20,30,40]); d.set_xlabel('Repeat loci that vary\nbetween strains (%)'); d.legend(loc='lower center',bbox_to_anchor=(.5,1.0),ncol=2)
 # e share of the accessory genome

@@ -1,4 +1,5 @@
-import sys,numpy as np,pandas as pd,pickle; sys.path.insert(0,'/work/outcome/isolates'); from lib import mh; from scan2 import cmh; from scipy.stats import norm; from scipy.cluster.hierarchy import linkage,fcluster; from scipy.spatial.distance import squareform
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys,numpy as np,pandas as pd,pickle; sys.path.insert(0,STR_WORK+'/outcome/isolates'); from lib import mh; from scan2 import cmh; from scipy.stats import norm; from scipy.cluster.hierarchy import linkage,fcluster; from scipy.spatial.distance import squareform
 U=pd.read_pickle('U.pkl'); D=pd.read_pickle('D2.pkl'); D['on']=D.on; U=D.sort_values('n').drop_duplicates(['proj','clone','g']).copy(); U['cag']=U.cagA>.5; R,I=pickle.load(open('phase2.pkl','rb')); out=[]
 for k in I:
     U['x']=pd.Series({a:o[k][0] for a,o in R.items() if k in o}); 

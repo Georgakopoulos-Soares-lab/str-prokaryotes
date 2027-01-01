@@ -1,10 +1,11 @@
-# Gene classes and genome size against number and length of arrays between species (Fig. 8a)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Gene classes and genome size against number and length of STR loci between species (Supplementary Fig. 7)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Count genes per functional class in the 15,973 annotated new species
 
 import os,sys,glob,pickle,numpy as np
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; sys.path.insert(0,N+'/src'); import genecls
+N=STR_WORK+'/.cache/ncbi'; sys.path.insert(0,N+'/src'); import genecls
 names=[n for n,_ in genecls.RULES]+['Other named']; ix={n:i for i,n in enumerate(names)}; memo={}; A=[];M=[]
 for p in sorted(glob.glob(N+'/gpd/*.pk')):
     v=np.zeros(len(names),np.int32)

@@ -16,6 +16,6 @@ Run them in this order, each with the same two folders:
 python 1_place_loci.py TABLES WORK
 ```
 
-`TABLES` holds `panelgenes.npz` (genes and repeats of each genome, written by `analysis/10_gene_classes.py`) and `final2.pkl` (the table of the 11,900 genomes that `analysis/00_setup.py` loads; these steps use its assembly accession, `gtdb_taxonomy`, `organism_name` and `ftp_path`). Neither file is in this package; the gene table archive at Zenodo holds the contents of `panelgenes.npz` in a compact form (`panelgenes_compact.npz.xz`). `WORK` receives the results. Steps 1 and 4 take less than a minute each. Random numbers have fixed seeds, so results are the same on each run. Intervals come from 300 samples of genomes (distance) or 1,000 samples of genera.
+`TABLES` holds `panelgenes.npz` (genes and repeats of each genome, written by `analysis/10_gene_classes.py`) and `final2.pkl` (the table of the 11,900 genomes that `analysis/00_setup.py` loads; these steps use its assembly accession, `gtdb_taxonomy`, `organism_name` and `ftp_path`). Neither file is in this repository or in the Zenodo data, because of their size. `WORK` receives the results. Steps 1 and 4 take less than a minute each. Random numbers have fixed seeds, so results are the same on each run. Intervals come from 300 samples of genomes (distance) or 1,000 samples of genera.
 
 Software: Python 3 with NumPy and pandas.

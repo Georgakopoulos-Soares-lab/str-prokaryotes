@@ -1,15 +1,16 @@
 """Six further pathogens: choice and reading of genomes, tests against invasive disease and susceptibility, ompK36, adeN and acrR (Fig. 8, Supplementary Fig. 29)
 
-Original analysis cells in the order they were run. Early cells look at a part of the genomes, and some led nowhere (B. pertussis, S. aureus against susceptibility).
-The final numbers come from 35_further_pathogens_results.py, a complete program that runs on the packaged files.
+Analysis steps in the order they were run. Early cells look at a part of the genomes, and some led nowhere (B. pertussis, S. aureus against susceptibility).
+The final numbers come from 35_further_pathogens_results.py, a complete program that runs on the deposited tables and 7_Intermediate_files/clinical.
 """
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- List species with clinical metadata at NCBI Pathogen Detection
 
 import os,sys,re,json,time,glob,pickle,shutil,subprocess,collections,urllib.request,gzip,io
 import numpy as np,pandas as pd
 from scipy import stats
-W0=os.environ['CS_WORKDIR']; N=W0+'/.cache/ncbi'; CL=W0+'/.cache/clin'; HH=W0+'/.cache/health'; os.makedirs(HH,exist_ok=True)
+W0=STR_WORK; N=W0+'/.cache/ncbi'; CL=W0+'/.cache/clin'; HH=W0+'/.cache/health'; os.makedirs(HH,exist_ok=True)
 def get(u,t=90,k=3):
     for i in range(k):
         try: return urllib.request.urlopen(u,timeout=t).read()
@@ -56,8 +57,6 @@ for o,d in M.items():
 
 # ---- Fetch six reference genomes and list their repeats
 
-for p in ('/tmp/sm','/tmp/pkg','/tmp/sub','/tmp/gs',W0+'/.cache/kit3/redrawn',W0+'/.cache/kit3/scripts_old',W0+'/.cache/look'): shutil.rmtree(p,ignore_errors=True)
-print(shutil.disk_usage('/').free/1e9)
 CFG={'nm':('Neisseria_meningitidis','GCF/000/008/805/GCF_000008805.1_ASM880v1',.0008),'hi':('Haemophilus_influenzae','GCF/000/027/305/GCF_000027305.1_ASM2730v1',.0009),
 'ab':('Acinetobacter_baumannii','GCF/000/018/445/GCF_000018445.1_ASM1844v1',.0004),'kp':('Klebsiella_pneumoniae','GCF/000/240/185/GCF_000240185.1_ASM24018v2',.0003),
 'sa':('Staphylococcus_aureus','GCF/000/013/425/GCF_000013425.1_ASM1342v1',.0006),'sp':('Streptococcus_pneumoniae','GCF/000/006/885/GCF_000006885.1_ASM688v1',.0008)}
@@ -98,7 +97,7 @@ for a in CFG:
 
 # ---- Adapt the reader and group isolates by site of isolation
 
-s=open('/work/str-prokaryotes/src/clinscan.py').read()
+s=open(STR_WORK+'/str-prokaryotes/src/clinscan.py').read()
 s=s.replace("# stream assemblies from the European Nucleotide Archive or NCBI, read the length of every reference repeat and keep a k-mer sketch","# as clinscan.py, but each genome is appended to the result file in compressed form, so that a run can stop and go on")
 i=s.index("f=f'{CL}/{tag}_scan.pkl'"); s=s[:i]+"f=f'{CL}/{tag}_scan.bin'\n"+s[s.index("bad=[]; t0"):]
 s=s.replace("bad=[]; t0","""def records(f):
@@ -456,14 +455,12 @@ for s0,x in i:
 
 f=N+'/src/healthscan.py'; s=open(f).read(); s=s.replace("return [(n,m[0].decode()) for n,x in GRAB for t in (q,r) for m in x.finditer(t)]","return [(n,t[max(0,m.start()-45):m.end()+75].decode()) for n,x in GRAB for t in (q,r) for m in x.finditer(t)]"); open(f,'w').write(s)
 for a in ('kp','kq'): open(f'{HH}/{a}_grab.txt','w').write('ompK\tCC[ACGT]GA[AG]TT[CT]GG[ACGT]GG[ACGT]GA[CT]\n')
-subprocess.run(['pkill','-f',f'healthscan.py {HH} kp ']); time.sleep(1)
 print(subprocess.run('ps aux | grep -E "healthscan|pgrep" | grep -v grep | cut -c1-200',shell=True,capture_output=True,text=True).stdout)
 b=get('https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Acinetobacter/latest_snps/Clusters/').decode(); print(re.findall(r'href="(PDG[^"]*)"',b))
 
 # ---- Restart the queue and work out what the extra T does to AdeN
 
-subprocess.run("pkill -f 'while pgrep -f'",shell=True); time.sleep(.5); subprocess.run(['pkill','-f','src/healthscan.py']); time.sleep(1)
-v=re.findall(r'(PDG\d+\.\d+)\.reference_target\.cluster_list',b)[0]; r=urllib.request.urlopen(f'https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Acinetobacter/latest_snps/Clusters/{v}.reference_target.cluster_list.tsv',timeout=200); next(r); PDa={}
+subprocess.run("pkill -f 'while pgrep -f'",shell=True); time.sleep(.5); v=re.findall(r'(PDG\d+\.\d+)\.reference_target\.cluster_list',b)[0]; r=urllib.request.urlopen(f'https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Acinetobacter/latest_snps/Clusters/{v}.reference_target.cluster_list.tsv',timeout=200); next(r); PDa={}
 for l in r: c=l.decode().rstrip('\n').split('\t'); PDa[c[3]]=c[0]
 d=META['ab']; d['PDS']=d.asm_acc.map(PDa); e=d[d.scientific_name.fillna('').str.startswith('Acinetobacter baumannii')&~d.ast].sample(frac=1,random_state=5); one=e[e.PDS.notna()].drop_duplicates('PDS'); sing=e[e.PDS.isna()]; print(len(e),len(one),len(sing)); pick=pd.concat([one.sample(min(3200,len(one)),random_state=1),sing.sample(min(1300,len(sing)),random_state=1)]).asm_acc
 CFG['aq']=CFG['ab']; REFS['aq']=REFS['ab']; ANN['aq']=ANN['ab']; META['aq']=META['ab']; META['kq']=META['kp']
@@ -630,7 +627,6 @@ print(mb.country.fillna('').str.split(':').str[0][ok&(lev=='complete')].value_co
 
 # ---- Identify the receptor and finalise the A. baumannii ranking
 
-subprocess.run(['pkill','-f',f'healthscan.py {HH} bp ']); sys.path.insert(0,'/tmp/bp')
 from Bio import Align
 from Bio.Align import substitution_matrices
 al_=Align.PairwiseAligner(); al_.substitution_matrix=substitution_matrices.load('BLOSUM62'); al_.open_gap_score=-11; al_.extend_gap_score=-1; al_.mode='global'; al_.end_gap_score=0 if hasattr(al_,'end_gap_score') else 0
@@ -745,7 +741,7 @@ for d in ('ciprofloxacin','levofloxacin','tigecycline','tetracycline','cefoxitin
 
 # ---- Look at pump repressors in Pseudomonas and gonorrhoea
 
-z=np.load('/work/STR_prokaryotes_data/7_Intermediate_files/clinical/repeat_lengths_P_aeruginosa.npz',allow_pickle=True); OP,NP_=z['lengths'],z['neighbors']; Lp=pd.read_pickle(CL+'/pa_L.pkl').reset_index(drop=True); print(OP.shape,len(Lp))
+z=np.load(STR_WORK+'/STR_prokaryotes_data/7_Intermediate_files/clinical/repeat_lengths_P_aeruginosa.npz',allow_pickle=True); OP,NP_=z['lengths'],z['neighbors']; Lp=pd.read_pickle(CL+'/pa_L.pkl').reset_index(drop=True); print(OP.shape,len(Lp))
 SG,GG=None,pd.read_pickle(CL+'/ng_G.pkl')
 def rank_known(O,NB,L,G,names,extra=None):
     u,sh,ok=usual(O); st=G.s.values; rows=[]

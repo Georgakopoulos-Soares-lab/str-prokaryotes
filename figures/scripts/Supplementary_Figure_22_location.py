@@ -2,11 +2,11 @@
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
 N=INP+'/ncbi'; SCR=N+'/scr'; FH=N+'/fhb'; HB=N+'/hb'
-import pickle,glob,numpy as np,pandas as pd,matplotlib as mpl,matplotlib.pyplot as plt
+import glob,numpy as np,pandas as pd,matplotlib as mpl,matplotlib.pyplot as plt
 from matplotlib.colors import LinearSegmentedColormap,Normalize
 from matplotlib.patches import Rectangle
 import natfig as nf,ribbon
-nf.style(); MM=nf.MM; H=164; INK=nf.INK; X6,RA,E1,E2=pickle.load(open(N+'/scr/fig5in.pkl','rb')); REP='#E35D6A'
+nf.style(); MM=nf.MM; H=164; INK=nf.INK; X6,RA,E1,E2=npz(N+'/scr/fig5in.npz'); REP='#E35D6A'
 fig=plt.figure(figsize=(180*MM,H*MM))
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
 def lab(l,x,y): fig.text(x/180,1-y/H,l,fontsize=8,fontweight='bold',va='center')

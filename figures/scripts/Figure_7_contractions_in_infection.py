@@ -1,7 +1,7 @@
 # Figure 7: repeats in drug transport genes contract again and again in two infections
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-F=pickle.load(open(INP+'/clin/figdata.pkl','rb')); Z=pickle.load(open(INP+'/clin/pa_sites.pkl','rb')); MM=nf.MM; WW,HH=180,198; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR,TX=nf.FIN,nf.ISO,nf.MAG,'#9A97A6',nf.ACC; ST=INP+'/struct/'
+F=npz(INP+'/clin/figdata.npz'); Z=npz(INP+'/clin/pa_sites.npz'); MM=nf.MM; WW,HH=180,198; fig=plt.figure(figsize=(WW*MM,HH*MM)); FIN,ISO,OR,GR,TX=nf.FIN,nf.ISO,nf.MAG,'#9A97A6',nf.ACC; ST=INP+'/struct/'
 ax_=lambda x,y,w,h: fig.add_axes([x/WW,1-(y+h)/HH,w/WW,h/HH]); pic=lambda x,y,w,h,f: nf.picture(fig,[x/WW,1-(y+h)/HH,w/WW,h/HH],ST+f+'.png'); let=lambda s,x,y: fig.text(x/WW,1-y/HH,s,fontsize=8,fontweight='bold',va='center')
 # a the four proteins, with the part made before the frameshift, and the repeats
 let('a',2,3); a=ax_(0,0,WW,88); a.set_xlim(0,WW); a.set_ylim(88,0); a.axis('off'); T=lambda x,y,s,**k: a.text(x,y,s,**{**dict(fontsize=6.5,va='center'),**k}); BW=35

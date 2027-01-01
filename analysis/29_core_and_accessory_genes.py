@@ -1,6 +1,6 @@
-"""Repeats in core and accessory genes of twelve species and in conserved and accessory families of 227 genera (Fig. 7, Supplementary Fig. 18, Supplementary Data 10); needs src/accessory.py and accessory2.py
+"""Repeats in core and accessory genes of twelve species and in conserved and accessory families of 227 genera (Fig. 4, Supplementary Fig. 21, Supplementary Data 10); needs src/accessory.py and accessory2.py
 
-Original analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 """
 
 # ---- Start placing repeats in core and accessory genes of twelve species

@@ -1,7 +1,7 @@
 # Supplementary Figure 9: arrays between strains, from isolate drafts
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_7_strain_variation'))
+globals().update(load('Supplementary_Figure_9_strain_variation'))
 # S6 strain variation in drafts
 fig=plt.figure(figsize=(nf.W,62*nf.MM)); g_=fig.add_gridspec(1,3,left=.075,right=.985,top=.86,bottom=.18,wspace=.45); a,b,c_=[fig.add_subplot(g_[i]) for i in range(3)]
 for k_ in (6,7,8,9): t_=DVt[(DVt.k==k_)&(DVt['size']>=30)]; ci=np.array([stats.binomtest(int(s_),int(n_)).proportion_ci(method='wilson') for s_,n_ in zip(t_['sum'],t_['size'])]); p_=t_['sum']/t_['size']; a.errorbar(t_.c,100*p_,yerr=[100*(p_-ci[:,0]),100*(ci[:,1]-p_)],fmt=UM[k_]+'-',color=UC[k_],ms=3,lw=.7,elinewidth=.6,label=f'{k_} bp')

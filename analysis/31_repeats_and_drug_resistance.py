@@ -1,12 +1,13 @@
-"""Repeat length and drug resistance in M. tuberculosis (Fig. 9, Supplementary Fig. 20, Supplementary Data 15); needs src/cryptic.py, whocat.py and kin.py, and no earlier script
+"""Repeat length and drug resistance in M. tuberculosis (Fig. 6, Supplementary Fig. 26, Supplementary Data 15); needs src/cryptic.py, whocat.py and kin.py, and no earlier script
 
-Original analysis cells in the order they were run.
+Analysis steps in the order they were run.
 """
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Check which phenotype datasets are reachable
 import os,sys,re,json,time,glob,pickle,shutil,subprocess,collections,urllib.request
 import numpy as np,pandas as pd
-W0=os.environ['CS_WORKDIR']; N=W0+'/.cache/ncbi'; MS=W0+'/.cache/ms'; AM=W0+'/.cache/amr'; os.makedirs(AM,exist_ok=True)
+W0=STR_WORK; N=W0+'/.cache/ncbi'; MS=W0+'/.cache/ms'; AM=W0+'/.cache/amr'; os.makedirs(AM,exist_ok=True)
 print(os.getcwd(),shutil.disk_usage('/').free/1e9,os.cpu_count())
 def head(u,n=1500,t=25):
     try:
@@ -529,7 +530,7 @@ for f_,q in (('f9',code9),('s20',sup)): fig,ns_=drawfig(q); fig.savefig(W0+f'/.c
 # ---- Write source data, the new supplementary table and the letters
 from openpyxl.styles import Font
 FG=OUT+'/figures/'; sd=OUT+'/supplementary_data/'
-exec(re.search(r'def write\(path.*?(?=\nT=)',open('/tmp/repo/STR_prokaryotes_code/analysis/27_final_figures_and_tables.py').read(),re.S)[0])
+exec(re.search(r'def write\(path.*?(?=\nT=)',open(STR_WORK+'/str-prokaryotes/analysis/27_final_figures_and_tables.py').read(),re.S)[0])
 def loadb(p):
     X=pd.read_excel(p,sheet_name=None,keep_default_na=False,na_values=['']); c=X['Contents']; return [(a,X[a],b) for a,b in zip(c.iloc[:,0],c.iloc[:,1]) if a in X and a!='Contents']
 Q_=loadb(SDX); assert len(Q_)==98; shutil.copy(SDX,W0+'/.cache/Source_Data_prev3.xlsx')

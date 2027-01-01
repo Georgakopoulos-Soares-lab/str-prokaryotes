@@ -1,6 +1,7 @@
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 import gzip,glob,collections,re,numpy as np,pandas as pd,pickle,os,sys,subprocess,time,ctypes,itertools
 from Bio.Seq import Seq
-W='/work/mobility/mob/'
+W=STR_WORK+'/mobility/mob/'
 rc=lambda s:s[::-1].translate(str.maketrans('ACGTN','TGCAN'))
 sh=lambda c:subprocess.run(c,shell=True,capture_output=True,text=True)
 def fna(p):
@@ -38,4 +39,4 @@ def scan(a,b,top=8):
     return [(round(x,1),n,IS[n][:20],rc(IS[n][-20:]),IC.DR.get(n.split('_')[0]),IC.Origin.get(n.split('_')[0])) for x,n in res[:top]]
 def tsdlen(s,x,y,lo=4,hi=13): return max((n for n in range(lo,hi+1) if x>=n and s[x-n:x]==s[y:y+n]),default=0)
 def genesof(acc):
-    z=np.load('/work/mobility/work/.cache/ncbi/genes.npz',allow_pickle=True); return z
+    z=np.load(STR_WORK+'/mobility/work/.cache/ncbi/genes.npz',allow_pickle=True); return z

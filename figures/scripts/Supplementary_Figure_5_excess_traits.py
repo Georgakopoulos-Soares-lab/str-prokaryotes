@@ -1,7 +1,7 @@
 # Supplementary Figure 5: traits and the STR excess
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_3_excess_traits'))
+globals().update(load('Supplementary_Figure_5_excess_traits'))
 # S2 trait effects on STR excess
 fig=plt.figure(figsize=(nf.W*.72,105*nf.MM)); c_=fig.add_axes([.27,.1,.7,.81]); order=['Genome size']+list(TRT.values()); sdA=EV2[(EV2.layer=='All')].drop_duplicates('trait').set_index('trait').sd; y0=len(order)-1-np.arange(len(order)); off={'Finished':.27,'Isolate draft':.09,'MAG':-.09,'All':-.27}
 for l in off:

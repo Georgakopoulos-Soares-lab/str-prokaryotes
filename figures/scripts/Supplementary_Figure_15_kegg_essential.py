@@ -1,7 +1,7 @@
 # Supplementary Figure 15: KEGG pathways, essential genes and curated origins
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_10_kegg_essential'))
+globals().update(load('Supplementary_Figure_15_kegg_essential'))
 fig=plt.figure(figsize=(nf.W,154*nf.MM)); rng=np.random.default_rng(2); a=fig.add_axes([.085,.60,.40,.335]); order_=['A/T tract','G/C tract','2 or 4 bp unit','5, 7 or 8 bp unit','3 bp unit','6 or 9 bp unit','array']; lab_=['A/T\ntracts','G/C\ntracts','2 or 4','5, 7, 8','3','6 or 9','STR\nloci']; q=EK[EK.exp>=10]
 for i,l in enumerate(order_):
     for d,mt_,c_,mk_ in ((-.19,True,nf.MAG,'^'),(.19,False,nf.FIN,'o')):

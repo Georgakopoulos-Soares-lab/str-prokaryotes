@@ -1,5 +1,5 @@
-# Repeats on predicted protein structures, and arrays inside genes (Fig. 5f,g, Supplementary Fig. 10c,e); needs src/afdb.py, afrep.py, ribbon.py and ingene.py
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# Repeats on predicted protein structures, and STR loci inside genes (Fig. 5d,e); needs src/afdb.py, afrep.py, ribbon.py and ingene.py
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
 
 # ---- Start downloading predicted structures of 15 prokaryotic proteomes
 AF=N+'/af'; os.makedirs(AF,exist_ok=True)

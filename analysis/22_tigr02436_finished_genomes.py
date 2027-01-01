@@ -1,5 +1,6 @@
-# TIGR02436 in finished genomes: structures, neighbors, insertions, hairpins and arrays (Fig. 5a-g)
-# These are the analysis cells in the order they were run. Paths start at the work folder named in CS_WORKDIR.
+# TIGR02436 in complete genomes: structures, neighbors, insertions, hairpins and STR loci (Fig. 3, Supplementary Figs. 18 to 20)
+# Analysis steps in the order they were run. Paths start at the work folder named in STR_WORK.
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
 
 # ---- Enumerate helical superfamilies
 
@@ -78,7 +79,7 @@ print(sum(ok),'of',len(ok),round(time.time()-t0),'s')
 import os,subprocess,re,json,itertools,numpy as np,pickle
 from Bio.PDB import MMCIFParser,PDBIO,Select,NeighborSearch
 from Bio.PDB.Polypeptide import protein_letters_3to1 as T1
-FH=os.environ['CS_WORKDIR']+'/.cache/ncbi/fhb'; P=FH+'/pdb'
+FH=STR_WORK+'/.cache/ncbi/fhb'; P=FH+'/pdb'
 AVC={'2gsc':'ABCDE','2rld':'ABCDE','4dwl':None,'8ub7':'BCDEF'}
 S={}
 for a in AVC:
@@ -152,7 +153,7 @@ for f,r in X.assign(s=X[['m','mt']].min(axis=1)).sort_values('s',ascending=False
 # ---- Read all loci and controls from the genomes (needs src/loci_mod.py)
 
 import os,sys
-W=os.environ['CS_WORKDIR']; N=W+'/.cache/ncbi'
+W=STR_WORK; N=W+'/.cache/ncbi'
 open(N+'/fhb/loci_mod.py','w').write(r'''
 import os,re,gzip,time,pickle,random,urllib.request
 FL=700
@@ -208,7 +209,7 @@ print(sum(r==1 for r in res),len(res),[r for r in res if r!=1][:5],round(time.ti
 # ---- Insertion test on named neighbors
 
 import os,re,collections,pickle,numpy as np,pandas as pd
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'
+N=STR_WORK+'/.cache/ncbi'
 z=np.load(N+'/panelgenes.npz'); pl=z['pl']; GT=z['GT']; panel=z['panel']
 Q=pickle.load(open(N+'/final2.pkl','rb'))['Q'].reindex(panel); 
 fam=Q['family'].values if 'family' in Q else None; order=Q['order'].values; genus=Q['genus'].values
@@ -253,7 +254,7 @@ pickle.dump(dict(r=r,b=b,g_r=g[r[5]],g_b=g[b[5]]),open(N+'/fhb/insert.pkl','wb')
 # ---- Helpers for hairpins and arrays
 
 import os,re,glob,pickle,subprocess,ctypes,collections,numpy as np,pandas as pd
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; FH=N+'/fhb'
+N=STR_WORK+'/.cache/ncbi'; FH=N+'/fhb'
 open(FH+'/ir.c','w').write(r'''
 #include <string.h>
 // local alignment of U (5'->3') with reverse of V: base pairing. returns score; out: ui,uj (start,end in U), vi,vj (in V), pairs, len
@@ -398,7 +399,7 @@ F.to_pickle(FH+'/F.pkl'); C.to_pickle(FH+'/C.pkl'); d.to_pickle(FH+'/arr.pkl'); 
 
 import os,sys,re,pickle,collections,time,numpy as np,pandas as pd
 from concurrent.futures import ThreadPoolExecutor
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; FH=N+'/fhb'; sys.path.insert(0,FH)
+N=STR_WORK+'/.cache/ncbi'; FH=N+'/fhb'; sys.path.insert(0,FH)
 z=np.load(N+'/panelgenes.npz'); pl=z['pl']; GT=z['GT']; panel=z['panel']; Q=pickle.load(open(N+'/final2.pkl','rb'))['Q'].reindex(panel); genus=Q.genus.values
 og=pd.factorize(genus)[0]
 GT=GT[np.lexsort((GT[:,2],GT[:,1],GT[:,0]))]; g=GT[:,0]
@@ -478,7 +479,7 @@ print('direct repeat at ends',pd.Series(w).value_counts().sort_index().head(12).
 # ---- Fold elements and add intervals
 
 import os,pickle,subprocess,numpy as np,pandas as pd
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; FH=N+'/fhb'
+N=STR_WORK+'/.cache/ncbi'; FH=N+'/fhb'
 F=pd.read_pickle(FH+'/F.pkl'); C=pd.read_pickle(FH+'/C.pkl')
 def fold(t,seed,n=250):
     t=t[(t.gu.between(20,150))&(t.gd.between(20,150))]; t=t.groupby('gen').sample(1,random_state=seed); t=t.sample(min(n,len(t)),random_state=seed)
@@ -506,7 +507,7 @@ print('Mesorhizobium');
 # ---- Share of arrays beside the gene
 
 import os,numpy as np,pandas as pd,pickle,re,collections
-N=os.environ['CS_WORKDIR']+'/.cache/ncbi'; z=np.load(N+'/panelgenes.npz'); pl=z['pl']; GT=z['GT']; HT=z['HT']; panel=z['panel']
+N=STR_WORK+'/.cache/ncbi'; z=np.load(N+'/panelgenes.npz'); pl=z['pl']; GT=z['GT']; HT=z['HT']; panel=z['panel']
 Q=pickle.load(open(N+'/final2.pkl','rb'))['Q'].reindex(panel); print([c for c in Q.columns if re.search('gc|^bp|arr',c)][:20])
 cols=['gi','ri','st','ln','k','cp','c','where','fam','gs','ge','gstr','ufam','ustr','udist','dfam','dstr','ddist','base']; ix={c:i for i,c in enumerate(cols)}
 H=HT[(HT[:,ix['k']]>=5)&(HT[:,ix['cp']]>=4)]; print('arrays',len(H),'where',collections.Counter(H[:,ix['where']]))
@@ -537,7 +538,7 @@ from Bio.PDB import MMCIFParser,PDBParser,NeighborSearch
 from Bio.PDB.SASA import ShrakeRupley
 from Bio.PDB.Polypeptide import protein_letters_3to1 as T1
 from Bio.SeqUtils.ProtParam import ProteinAnalysis as PA
-FH=os.environ['CS_WORKDIR']+'/.cache/ncbi/fhb'; P=FH+'/pdb'; TMP=FH+'/msa'; os.makedirs(TMP,exist_ok=True)
+FH=STR_WORK+'/.cache/ncbi/fhb'; P=FH+'/pdb'; TMP=FH+'/msa'; os.makedirs(TMP,exist_ok=True)
 fam={};ctl=[]
 for f in glob.glob(FH+'/loci/*.pkl'):
     d=pickle.load(open(f,'rb'))

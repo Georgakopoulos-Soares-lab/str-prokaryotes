@@ -1,5 +1,5 @@
-# Origin, terminus and position of repeats (Fig. 6d,e)
-# These are the analysis cells in the order they were run. Run 00_setup.py first, in the same Python session.
+# Origin, terminus and position of repeats (Supplementary Figs. 22 to 24)
+# Analysis steps in the order they were run. Run 00_setup.py first, in the same Python session.
 
 # ---- Start fetching genome sequences for the origin–terminus analysis, one genus at a time
 

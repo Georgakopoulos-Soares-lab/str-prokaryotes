@@ -1,13 +1,13 @@
 """Duplication in ompK36, repeats in the pump repressors adeN and acrR, and the test against invasive disease (Fig. 8, Supplementary Fig. 29, Supplementary Data 17).
 
-A complete program: python 35_further_pathogens_results.py [folder of the package]. It needs folder 3_Supplementary_Data and 7_Intermediate_files/clinical.
+A complete program: python 35_further_pathogens_results.py [data folder]. It needs folder 3_Supplementary_Data and 7_Intermediate_files/clinical.
 Its comparison of ompK36 with susceptibility does not account for OmpK35; the paper uses script 43 for that.
-Script 34 holds the original cells that chose the genomes, read them and drew up the tables.
+Script 34 holds the steps that chose the genomes, read them and drew up the tables.
 """
 import os,sys,collections,numpy as np,pandas as pd
 from scipy import stats,sparse
 from scipy.sparse.csgraph import connected_components
-A=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); C=A+'/7_Intermediate_files/clinical/repeat_lengths_%s.npz'; X=A+'/3_Supplementary_Data/Supplementary_Data_17_further_pathogens.xlsx'
+A=sys.argv[1] if len(sys.argv)>1 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); C=A+'/7_Intermediate_files/clinical/repeat_lengths_%s.npz'; X=A+'/3_Supplementary_Data/Supplementary_Data_17_further_pathogens.xlsx'
 def lineages(ch,NB,k=5):   # changed genomes share a lineage if one is among the five closest genomes of the other
     I=np.where(ch)[0]
     if not len(I): return I,np.zeros(0,int)

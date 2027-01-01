@@ -1,12 +1,12 @@
 """Does the ompK36 duplication go with resistance once loss of OmpK35 is accounted for? (Fig. 8b,c, Supplementary Table 5, Supplementary Data 19)
 
-A complete program: python 43_ompk35_and_resistance.py [folder of the package] [output folder]
+A complete program: python 43_ompk35_and_resistance.py [data folder] [output folder]
 It reads data/ompk35/isolates.csv.gz and distances.npz, which script 42 makes from the public assemblies. Half a minute.
 Without an output folder it writes to new_results/ompk35.
 """
 import os,sys,numpy as np,pandas as pd
 from scipy import stats
-A=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); OUT=sys.argv[2] if len(sys.argv)>2 else 'new_results/ompk35'; os.makedirs(OUT,exist_ok=True); IN=A+'/7_Intermediate_files/ompk35/'
+A=sys.argv[1] if len(sys.argv)>1 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); OUT=sys.argv[2] if len(sys.argv)>2 else 'new_results/ompk35'; os.makedirs(OUT,exist_ok=True); IN=A+'/7_Intermediate_files/ompk35/'
 if len(sys.argv)<2: IN=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','data','ompk35','')   # copy in this repository
 d=pd.read_csv(IN+'isolates.csv.gz').set_index('assembly'); z=np.load(IN+'distances.npz'); assert list(z['assembly'])==list(d.index)
 n=len(d); D=np.zeros((n,n),np.float32); D[np.triu_indices(n,1)]=z['upper']; D+=D.T; np.fill_diagonal(D,9)

@@ -451,7 +451,8 @@ lost_max	Highest rate, repair lost
 intact_median	Median rate, repair intact
 intact_min	Lowest rate, repair intact
 intact_max	Highest rate, repair intact
-exact_permutation_p	Exact permutation p-value
+exact_permutation_p	Two-sided exact permutation p-value for the difference in means. Ara-3 has a phase with intact repair and one without it, which were exchanged only with each other (240 arrangements)
+p_only_lost_phase_of_Ara_3	The same with only the phase without repair of Ara-3 (330 arrangements)
 label	Name
 s	Start of the repeat in the reference genome, bp
 len	Length of the repeat, bp

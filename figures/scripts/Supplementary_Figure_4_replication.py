@@ -1,7 +1,7 @@
 # Supplementary Figure 4: agreement between complete and draft genomes
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_2_replication')); K=load('gene_screen_details')['families']; HH=78
+globals().update(load('Supplementary_Figure_4_replication')); K=load('gene_screen_details')['families']; HH=78
 fig=plt.figure(figsize=(nf.W,HH*nf.MM)); a=fig.add_axes([.075,.16,.35,.72]); b=fig.add_axes([.665,.16,.32,.72])
 for k,l,c,m in (('y_arrays','STR loci',nf.FIN,'o'),('y_gc','G/C tracts',nf.GCc,'s'),('y_at','A/T tracts',nf.ATc,'^'),('y_24','2–4 bp units',nf.MAG,'D')):
     t=K[k]; x,y_=t.effect_complete,t.effect_draft; a.errorbar(x,y_,xerr=1.96*t.se_complete,yerr=1.96*t.se_draft,fmt='none',ecolor=c,elinewidth=.4,alpha=.5,zorder=1); a.plot(x,y_,m,ms=3.4,color=c,mew=0,label=l,zorder=2)

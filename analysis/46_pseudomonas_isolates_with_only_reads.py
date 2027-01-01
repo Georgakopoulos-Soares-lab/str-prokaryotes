@@ -1,6 +1,6 @@
 """Do the same repeats contract in P. aeruginosa isolates that were not used before because they exist only as raw reads? (Supplementary Fig. 30e-g, Supplementary Data 20)
 
-A complete program: python 46_pseudomonas_isolates_with_only_reads.py select|scan WORK_FOLDER [folder of the package] [number of isolates, for a trial]
+A complete program: python 46_pseudomonas_isolates_with_only_reads.py select|scan WORK_FOLDER [data folder] [number of isolates, for a trial]
 select  downloads the metadata tables of the Sequence Read Archive (SRA, Open Data at Amazon, 14 GB, not kept) and lists Illumina genome runs of P. aeruginosa whose BioSample has no
         assembly in NCBI Pathogen Detection and was not among the genomes of script 32, from chronic lung infection and from other infections or the environment. Laboratory
         experiments are left out. At most 400 isolates per project are drawn for the comparison group. Writes selected.csv.gz.
@@ -9,7 +9,7 @@ scan    reads each run until 110 million bases are read (about 17-fold) and coun
 """
 import sys,os,re,json,subprocess,time,numpy as np,pandas as pd
 from concurrent.futures import ThreadPoolExecutor
-MODE,W=sys.argv[1:3]; A=sys.argv[3] if len(sys.argv)>3 else os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'); os.makedirs(W+'/scan',exist_ok=True)
+MODE,W=sys.argv[1:3]; A=sys.argv[3] if len(sys.argv)>3 else os.environ.get('STR_DATA') or os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','STR_prokaryotes_data'); os.makedirs(W+'/scan',exist_ok=True)
 S16=A+'/3_Supplementary_Data/Supplementary_Data_16_clinical_contractions.xlsx'; FD,RL=os.environ.get('FASTQ_DUMP','fastq-dump'),os.environ.get('READLOCI','readloci')
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','src')); import sra
 M='https://sra-pub-metadata-us-east-1.s3.amazonaws.com/'; PD='https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Pseudomonas_aeruginosa/PDG000000036.1875/AMR/PDG000000036.1875.amr.metadata.tsv'

@@ -1,9 +1,9 @@
 # Supplementary Figure 25: variable repeats of twelve species and raw reads
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-globals().update(load('Supplementary_Figure_19_raw_reads'))
+globals().update(load('Supplementary_Figure_25_raw_reads'))
 TC=['#C08A1E','#1F8A7D','#EE9CA1','#A9A6B4','#8F86C9','#3B2F63']; TL=['A/T tract','G/C tract','2 or 4 bp unit','3 bp unit','5, 7 or 8 bp unit','6 or 9 bp unit']
-d8=load('Figure_8_switching'); VT,SH=d8['VT'],d8['SH']
+d8=load('repeat_switches'); VT,SH=d8['VT'],d8['SH']
 HH=136; fig=plt.figure(figsize=(nf.W,HH*nf.MM))
 # a: repeat types among variable loci
 a=fig.add_axes([.17,.585,.68,.35]); y=np.arange(12)[::-1]; left=np.zeros(12); tot=VT['var'].values

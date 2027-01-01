@@ -1,12 +1,12 @@
 # Figure 3: gene families that mark insertions between operon genes
 import os,sys; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
 from figkit import *
-import os,sys,re,pickle,subprocess,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+import os,sys,re,subprocess,collections,numpy as np,pandas as pd,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 from matplotlib.patches import Rectangle,Polygon
 N=INP+'/ncbi'
 HT={'ins': ((0.9273, 0.8727, 0.9552), (0.1706, 0.121, 0.2045)), 'hp': ((0.519, 0.4425, 0.5687), (0.0148, 0.0098, 0.0201)), 'ar': ((0.0537, 0.0343, 0.0674), (0.0015, 0.0004, 0.0029)), 'ph': {'Bacteroidota': 52.18093699515347, 'Verrucomicrobiota': 34.84848484848485, 'Desulfobacterota': 0.0, 'Campylobacterota': 0.0, 'Pseudomonadota': 1.9830028328611897, 'Bacillota': 9.254992319508448, 'Cyanobacteriota': 25.806451612903224}}  # human-body values, see analysis/23
 FH=N+'/fhb'; HB=N+'/hb'; P=FH+'/pdb'; nf.style(); MM=nf.MM; INK=nf.INK; FAM='#3B2F63'; HUM='#8F86C9'; CT='#8A8A8A'; ARM='#E35D6A'; ARM2='#F2B3B7'; H=160
-F=pd.read_pickle(FH+'/F.pkl'); fig=plt.figure(figsize=(180*MM,H*MM))
+F=npz(FH+'/F.npz'); fig=plt.figure(figsize=(180*MM,H*MM))
 def ax_(x,y,w,h): return fig.add_axes([x/180,1-(y+h)/H,w/180,h/H])
 def lab(l,x,y): fig.text(x/180,1-y/H,l,fontsize=8,fontweight='bold',va='center')
 TX=nf.ACC; GEN='#D3CFE0'
@@ -45,7 +45,7 @@ for i,(l,u,v) in enumerate(Mz):
         for q in range(int(np.ceil(n_))): wd=min(1,n_-q); x0=sg*(.55+q); h.add_patch(Rectangle((x0 if sg>0 else x0-wd,i-.32),wd-.08,.64,fc=c1 if q%2==0 else c2,ec='none'))
 h.spines['left'].set_visible(False); h.tick_params(axis='y',length=0); h.set_yticks(range(8)); h.set_yticklabels(['$\\it{M.}$ '+r[0] if r[0][:2]=='sp' else it(r[0]) for r in Mz]); h.set_xlim(-14.6,14.6); h.set_xticks([-10.55,-5.55,0,5.55,10.55]); h.set_xticklabels([10,5,0,5,10]); h.set_xlabel('Copies of the 7 bp unit'); h.set_ylim(7.5,-.5); h.text(-7.4,-1.0,'arm before',ha='center',fontsize=6,color=TX); h.text(7.4,-1.0,'arm after',ha='center',fontsize=6,color=TX)
 # e all families: insertion between neighbors against hairpin arms
-q=ax_(137,Y2,39,34); PT=pd.read_pickle(N+'/scr/layout.pkl'); NM4={'four helix bundle protein':('TIGR02436',FAM),'GxxExxY protein':('GxxExxY','#6A5FB0'),'endonuclease domain-containing protein':('DUF559',ARM),'DUF559 domain-containing protein':(None,ARM)}
+q=ax_(137,Y2,39,34); PT=npz(N+'/scr/layout.npz'); NM4={'four helix bundle protein':('TIGR02436',FAM),'GxxExxY protein':('GxxExxY','#6A5FB0'),'endonuclease domain-containing protein':('DUF559',ARM),'DUF559 domain-containing protein':(None,ARM)}
 o_=PT[~PT.mobile&~PT.index.isin(NM4)]; mo=PT[PT.mobile]; cm=LinearSegmentedColormap.from_list('l',['#ECEAF3','#A9A3C9','#5E5780']); hb=q.hexbin(100*o_.i_share_genus_mean,100*o_.hpg,gridsize=(38,27),extent=(-3,113,-2,82),bins='log',mincnt=1,cmap=cm,lw=0.15,edgecolors='white',zorder=1); q.scatter(100*mo.i_share_genus_mean,100*mo.hpg,s=9,marker='^',color=nf.GCc,lw=.25,edgecolor='white',zorder=3)
 q.add_patch(Rectangle((75,20),36,59,fc=ARM,alpha=.09,ec='none',zorder=0))
 for f_,(l,cl) in NM4.items():
@@ -54,7 +54,7 @@ for f_,(l,cl) in NM4.items():
 q.set_xlim(-3,113); q.set_ylim(-2,82); q.set_xticks([0,25,50,75,100]); q.set_yticks([0,20,40,60,80]); q.set_xlabel('Copies between genes that are\nneighbors in a relative (%)'); q.set_ylabel('Hairpin arms (%)'); q.scatter([0],[77],s=9,marker='^',color=nf.GCc,lw=0); q.text(3.2,79,'transposase,\nintegrase',fontsize=5.6,va='top',linespacing=1.2)
 ca=ax_(163,Y2-4.1,12,1.6); cb=fig.colorbar(hb,cax=ca,orientation='horizontal'); cb.outline.set_visible(False); cb.set_ticks([1,10,100,1000]); cb.set_ticklabels(['1','10','','1,000']); ca.xaxis.set_ticks_position('top'); ca.tick_params(length=1.2,width=.4,labelsize=5.2,pad=.8); ca.minorticks_off(); ca.text(-.08,.4,'other families',transform=ca.transAxes,ha='right',va='center',fontsize=6)
 # f arm length between people
-Y3=119; w=ax_(37,Y3,56,30); O=pd.read_pickle(HB+'/O.pkl'); V=pd.read_pickle(HB+'/V.pkl'); A4=pd.read_pickle(HB+'/arms_target.pkl'); pk=[('Odoribacter splanchnicus','O. splanchnicus'),('CAG-110 sp900540635','CAG-110 sp900540635'),('Prevotella sp900557255','Prevotella sp900557255'),('Bacteroides stercoris','B. stercoris'),('Akkermansia muciniphila_B','A. muciniphila B')]; A5=A4[(A4.side=='dn')&A4.full].copy(); A5['units']=(A5.ln//A5.unit.str.len()).astype(int)
+Y3=119; w=ax_(37,Y3,56,30); O=npz(HB+'/O.npz'); V=npz(HB+'/V.npz'); A4=npz(HB+'/arms_target.npz'); pk=[('Odoribacter splanchnicus','O. splanchnicus'),('CAG-110 sp900540635','CAG-110 sp900540635'),('Prevotella sp900557255','Prevotella sp900557255'),('Bacteroides stercoris','B. stercoris'),('Akkermansia muciniphila_B','A. muciniphila B')]; A5=A4[(A4.side=='dn')&A4.full].copy(); A5['units']=(A5.ln//A5.unit.str.len()).astype(int)
 nf.rowbands(w,5); sz=lambda s: 6+110*s
 for i,(s,l) in enumerate(pk):
     v=A5[A5.sp==s].units.value_counts().sort_index(); n=v.sum(); w.plot([v.index.min(),v.index.max()],[i,i],color='#D5D1E0',lw=1.2,zorder=1); w.scatter(v.index,[i]*len(v),s=sz(v/n),color=ARM,lw=.5,edgecolor='white',zorder=3); w.text(14.9,i,f'n = {n}',va='center',fontsize=5.8,color='#5F5C6B')

@@ -1,5 +1,6 @@
-import sys; sys.path[:0]=['/work/outcome/h_pylori','/work/outcome/isolates']
-import os; os.chdir('/work/outcome/h_pylori')
+import os; STR_WORK=os.environ.get('STR_WORK') or os.path.abspath('work')  # work folder, see docs/WORKING_FILES.md
+import sys; sys.path[:0]=[STR_WORK+'/outcome/h_pylori',STR_WORK+'/outcome/isolates']
+import os; os.chdir(STR_WORK+'/outcome/h_pylori')
 import re,mappy,pickle,pandas as pd,numpy as np; from sw import S,G,rc,COD; from concurrent.futures import ProcessPoolExecutor
 RP=re.compile(r'(?:CT){3,}|(?:TC){3,}|(?:AG){3,}')
 B={}
@@ -44,7 +45,7 @@ def one(a):
 if __name__=='__main__':
     D=pd.read_pickle('D2.pkl'); I=list(D.index)[:int(sys.argv[1])] if len(sys.argv)>1 else list(D.index)
     with ProcessPoolExecutor(3) as e: R=dict(e.map(one,I,chunksize=20))
-    pickle.dump(R,open('/work/outcome/other_species/sab.pkl','wb')); import collections
+    pickle.dump(R,open(STR_WORK+'/outcome/other_species/sab.pkl','wb')); import collections
     for k in('HP0725','HP0722'):
         L=[x for r in R.values() for x in r.get(k,[])]; print(k,'copies',collections.Counter(len(r.get(k,[])) for r in R.values()),'on',np.mean([x['on'] for x in L]),'rep',sorted(collections.Counter(x['rep'] for x in L).items()),'atg',collections.Counter(x['atg'] for x in L if x['on']).most_common(8),'d',np.percentile([x['d'] for x in L if x['rep']],[5,50,95]))
         for x in L[:8]: print(x)

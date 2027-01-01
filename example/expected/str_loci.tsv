@@ -1,0 +1,94 @@
+assembly	sequence	start	end	unit	unit_bp	copies	location	nearest_gene	product	distance_bp	change_shifts_reading_frame
+GCF_000008805.1	NC_003112.2	285932	285971	TGCCAAAGT	9	4	gene	NMB_RS01480	peptidylprolyl isomerase	0	no
+GCF_000008805.1	NC_003112.2	386441	386477	GATTCA	6	6	between genes	rmpM	peptidoglycan-binding outer membrane protein RmpM	184	no
+GCF_000008805.1	NC_003112.2	455614	455667	GAAGA	5	10	edge of a gene	NMB_RS02300	opacity family porin	0	no
+GCF_000008805.1	NC_003112.2	657247	657490	CAAACAA	7	34	gene	NMB_RS03210	glycosyltransferase	0	yes
+GCF_000008805.1	NC_003112.2	773274	773304	CATTTCT	7	4	between genes	recN	DNA repair protein RecN	308	no
+GCF_000008805.1	NC_003112.2	863517	863548	TCTTCA	6	5	gene	clpA	ATP-dependent Clp protease ATP-binding subunit ClpA	0	no
+GCF_000008805.1	NC_003112.2	940269	940352	GAAGA	5	16	edge of a gene	NMB_RS04800	opacity family porin	0	no
+GCF_000008805.1	NC_003112.2	1273610	1273693	TTGGG	5	16	between genes	NMB_RS06555	site-specific DNA-methyltransferase	99	no
+GCF_000008805.1	NC_003112.2	1437011	1437042	ATAACAAA	8	4	edge of a gene	NMB_RS07295	hypothetical protein	0	no
+GCF_000008805.1	NC_003112.2	1515257	1515325	GAAGA	5	13	edge of a gene	NMB_RS07625	opacity family porin	0	no
+GCF_000008805.1	NC_003112.2	1700291	1700349	CTTCT	5	11	gene	NMB_RS08525	opacity family porin	0	yes
+GCF_000027325.1	NC_000908.2	384462	384489	TACTAT	6	4	gene	MG_RS01850	DUF3713 domain-containing protein	0	no
+GCF_000186245.1	NC_014935.1	70338	70376	GGGCATT	7	5	between genes	NITSA_RS00345	RluA family pseudouridine synthase	49	no
+GCF_000186245.1	NC_014935.1	99209	99359	ATTCCTC	7	21	edge of a gene	NITSA_RS00515	ATP-binding protein	0	no
+GCF_000186245.1	NC_014935.1	130223	130264	AGTAACCG	8	5	between genes	NITSA_RS00745	ABC transporter permease	12	no
+GCF_000186245.1	NC_014935.1	132219	132255	TGAGGAA	7	5	between genes	NITSA_RS00755	YihY family inner membrane protein	15	no
+GCF_000186245.1	NC_014935.1	214078	214106	AGTGAGG	7	4	between genes	NITSA_RS01185	RBBP9/YdeN family alpha/beta hydrolase	19	no
+GCF_000186245.1	NC_014935.1	215314	215346	AGAATTG	7	4	between genes	dxr	1-deoxy-D-xylulose-5-phosphate reductoisomerase	28	no
+GCF_000186245.1	NC_014935.1	215379	215408	ATTCTCC	7	4	between genes	NITSA_RS01195	phosphatidate cytidylyltransferase	6	no
+GCF_000186245.1	NC_014935.1	223009	223038	AGCGTTG	7	4	gene	NITSA_RS01230	succinate dehydrogenase/fumarate reductase iron-sulfur subunit	0	yes
+GCF_000186245.1	NC_014935.1	223598	223628	AATGAGG	7	4	between genes	NITSA_RS01230	succinate dehydrogenase/fumarate reductase iron-sulfur subunit	21	no
+GCF_000186245.1	NC_014935.1	224985	225016	GAGTGAG	7	4	gene	NITSA_RS01235	L-aspartate oxidase	0	yes
+GCF_000186245.1	NC_014935.1	225377	225408	GAATGAG	7	4	between genes	NITSA_RS01235	L-aspartate oxidase	24	no
+GCF_000186245.1	NC_014935.1	234360	234391	ATTCCTC	7	4	between genes	ruvB	Holliday junction branch migration DNA helicase RuvB	12	no
+GCF_000186245.1	NC_014935.1	246883	246921	ATTGGGC	7	5	between genes	NITSA_RS01345	hypothetical protein	62	no
+GCF_000186245.1	NC_014935.1	265358	265391	TTCCTCA	7	4	between genes	NITSA_RS01405	DUF58 domain-containing protein	19	no
+GCF_000186245.1	NC_014935.1	386578	386609	GAATGAG	7	4	between genes	holA	DNA polymerase III subunit delta	60	no
+GCF_000186245.1	NC_014935.1	388772	388800	CCAATGA	7	4	between genes	htpX	zinc metalloprotease HtpX	13	no
+GCF_000186245.1	NC_014935.1	415557	415587	ATTCCTC	7	4	between genes	NITSA_RS02070	symmetrical bis(5'-nucleosyl)-tetraphosphatase	19	no
+GCF_000186245.1	NC_014935.1	448660	448739	ACTACCC	7	11	between genes	NITSA_RS02205	hypothetical protein	48	no
+GCF_000186245.1	NC_014935.1	485838	485869	ACTCCTC	7	4	gene	NITSA_RS02425	Ppx/GppA phosphatase family protein	0	yes
+GCF_000186245.1	NC_014935.1	528079	528107	GGCATTG	7	4	gene	NITSA_RS02645	hypothetical protein	0	yes
+GCF_000186245.1	NC_014935.1	528928	528956	GTCGTTG	7	4	between genes	NITSA_RS02650	ABC transporter ATP-binding protein	19	no
+GCF_000186245.1	NC_014935.1	529078	529109	ATTCCTC	7	4	between genes	NITSA_RS02655	hypothetical protein	19	no
+GCF_000186245.1	NC_014935.1	534140	534170	ATTCCTC	7	4	between genes	NITSA_RS02685	DedA family protein	7	no
+GCF_000186245.1	NC_014935.1	535523	535554	ATTCCTC	7	4	between genes	hisG	ATP phosphoribosyltransferase	21	no
+GCF_000186245.1	NC_014935.1	563695	563728	ATTTTGG	7	4	gene	NITSA_RS02865	thioredoxin domain-containing protein	0	yes
+GCF_000186245.1	NC_014935.1	568138	568167	AATGAGT	7	4	between genes	NITSA_RS02875	efflux RND transporter periplasmic adaptor subunit	20	no
+GCF_000186245.1	NC_014935.1	586081	586114	TTGAGAA	7	4	between genes	NITSA_RS02955	MFS transporter	66	no
+GCF_000186245.1	NC_014935.1	589535	589563	AAGTGCT	7	4	between genes	hisIE	bifunctional phosphoribosyl-AMP cyclohydrolase/phosphoribosyl-ATP diphosphatase HisIE	17	no
+GCF_000186245.1	NC_014935.1	661178	661208	ATTTCTC	7	4	between genes	NITSA_RS03325	dehypoxanthine futalosine cyclase	24	no
+GCF_000186245.1	NC_014935.1	662274	662305	GAATGAG	7	4	edge of a gene	NITSA_RS03325	dehypoxanthine futalosine cyclase	0	no
+GCF_000186245.1	NC_014935.1	670361	670402	GATGGAA	7	6	edge of a gene	NITSA_RS03355	molybdopterin oxidoreductase family protein	0	no
+GCF_000186245.1	NC_014935.1	861676	861709	GAGAATG	7	4	between genes	NITSA_RS04370	murein hydrolase activator EnvC family protein	14	no
+GCF_000186245.1	NC_014935.1	876061	876128	GTTGGTC	7	9	between genes	NITSA_RS04420	dienelactone hydrolase family protein	59	no
+GCF_000186245.1	NC_014935.1	883827	883857	GATTTTG	7	4	gene	dsbD	protein-disulfide reductase DsbD	0	yes
+GCF_000186245.1	NC_014935.1	883891	883922	TGAGCGT	7	4	gene	dsbD	protein-disulfide reductase DsbD	0	yes
+GCF_000186245.1	NC_014935.1	883935	883972	TCGGTTGC	8	4	gene	dsbD	protein-disulfide reductase DsbD	0	yes
+GCF_000186245.1	NC_014935.1	893922	893953	AATCCAA	7	4	gene	truD	tRNA pseudouridine(13) synthase TruD	0	yes
+GCF_000186245.1	NC_014935.1	922989	923019	AATGAGG	7	4	between genes	pgsA	CDP-diacylglycerol--glycerol-3-phosphate 3-phosphatidyltransferase	30	no
+GCF_000186245.1	NC_014935.1	1007778	1007810	GAGCAACC	8	4	gene	NITSA_RS05080	2-oxo acid dehydrogenase subunit E2	0	yes
+GCF_000186245.1	NC_014935.1	1008001	1008030	CCAACGA	7	4	gene	NITSA_RS05080	2-oxo acid dehydrogenase subunit E2	0	yes
+GCF_000186245.1	NC_014935.1	1008102	1008130	CCTCACT	7	4	gene	NITSA_RS05080	2-oxo acid dehydrogenase subunit E2	0	yes
+GCF_000186245.1	NC_014935.1	1026412	1026439	GGCATTG	7	4	between genes	NITSA_RS05160	tRNA threonylcarbamoyladenosine dehydratase	22	no
+GCF_000186245.1	NC_014935.1	1030441	1030472	ACCAACG	7	4	gene	NITSA_RS05185	UDP-2,3-diacylglucosamine diphosphatase	0	yes
+GCF_000186245.1	NC_014935.1	1151775	1151802	TTCCTCA	7	4	between genes	pdxA	4-hydroxythreonine-4-phosphate dehydrogenase	26	no
+GCF_000186245.1	NC_014935.1	1152464	1152494	ATCCAAA	7	4	gene	pdxA	4-hydroxythreonine-4-phosphate dehydrogenase	0	yes
+GCF_000186245.1	NC_014935.1	1212058	1212090	ATTCCTC	7	4	between genes	NITSA_RS06165	epoxyqueuosine reductase QueH	26	no
+GCF_000186245.1	NC_014935.1	1313307	1313412	AACGACC	7	15	between genes	NITSA_RS06645	helix-turn-helix domain-containing protein	59	no
+GCF_000186245.1	NC_014935.1	1374994	1375024	ATTACTC	7	4	between genes	truB	tRNA pseudouridine(55) synthase TruB	23	no
+GCF_000186245.1	NC_014935.1	1382410	1382443	TTACTCGG	8	4	between genes	NITSA_RS07020	cytochrome c biogenesis protein	10	no
+GCF_000186245.1	NC_014935.1	1389933	1389963	GAATGAG	7	4	between genes	NITSA_RS07040	PhnA domain-containing protein	18	no
+GCF_000186245.1	NC_014935.1	1390096	1390126	ACTCCTC	7	4	between genes	waaC	lipopolysaccharide heptosyltransferase I	26	no
+GCF_000186245.1	NC_014935.1	1459260	1459289	ACCATTC	7	4	between genes	recO	recombination protein RecO	121	no
+GCF_000186245.1	NC_014935.1	1462118	1462149	GAATGAG	7	4	between genes	NITSA_RS07370	Mur ligase family protein	33	no
+GCF_000186245.1	NC_014935.1	1504158	1504186	ACTAGTA	7	4	between genes	NITSA_RS07590	heme-binding domain-containing protein	48	no
+GCF_000186245.1	NC_014935.1	1504201	1504393	CTCAACT	7	27	between genes	NITSA_RS07595	class II SORL domain-containing protein	82	no
+GCF_000186245.1	NC_014935.1	1605474	1605510	AGTAACT	7	5	between genes	cobA	uroporphyrinogen-III C-methyltransferase	18	no
+GCF_000186245.1	NC_014935.1	1621322	1621353	GATTTTG	7	4	gene	NITSA_RS08225	SAM-dependent methyltransferase	0	yes
+GCF_000186245.1	NC_014935.1	1621363	1621391	GTCGTTG	7	4	gene	NITSA_RS08225	SAM-dependent methyltransferase	0	yes
+GCF_000186245.1	NC_014935.1	1621436	1621464	TCCTCAC	7	4	edge of a gene	NITSA_RS08225	SAM-dependent methyltransferase	0	no
+GCF_000186245.1	NC_014935.1	1643326	1643357	ATTTTGG	7	4	gene	murI	glutamate racemase	0	yes
+GCF_000186245.1	NC_014935.1	1643751	1643782	AATCCAA	7	4	gene	NITSA_RS08320	four helix bundle protein	0	yes
+GCF_000186245.1	NC_014935.1	1674780	1674810	AATGAGG	7	4	edge of a gene	NITSA_RS08490	heavy metal translocating P-type ATPase	0	no
+GCF_000186245.1	NC_014935.1	1694838	1694868	AATCCAA	7	4	between genes	NITSA_RS08600	DUF72 domain-containing protein	10	no
+GCF_000186245.1	NC_014935.1	1709260	1709289	AAAATCC	7	4	between genes	NITSA_RS08670	nucleotidyltransferase domain-containing protein	4	no
+GCF_000186245.1	NC_014935.1	1804315	1804346	GAATGAG	7	4	gene	NITSA_RS11455	hypothetical protein	0	yes
+GCF_000186245.1	NC_014935.1	1804415	1804445	ATCCAAA	7	4	gene	NITSA_RS11455	hypothetical protein	0	yes
+GCF_000186245.1	NC_014935.1	1832415	1832445	AATGAGG	7	4	between genes	NITSA_RS09375	7-carboxy-7-deazaguanine synthase QueE	21	no
+GCF_000186245.1	NC_014935.1	1849962	1849993	TTGGTCG	7	4	gene	tsaE	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE	0	yes
+GCF_000186245.1	NC_014935.1	1850080	1850109	TCCTCAC	7	4	edge of a gene	tsaE	tRNA (adenosine(37)-N6)-threonylcarbamoyltransferase complex ATPase subunit type 1 TsaE	0	no
+GCF_000186245.1	NC_014935.1	1878340	1878433	CCTCATT	7	13	between genes	NITSA_RS09610	MFS transporter	21	no
+GCF_000186245.1	NC_014935.1	1954721	1954752	ACTCCTC	7	4	between genes	NITSA_RS10000	MoaD/ThiS family protein	11	no
+GCF_000186245.1	NC_014935.1	1955054	1955092	GAATGAG	7	5	between genes	NITSA_RS10000	MoaD/ThiS family protein	70	no
+GCF_000186245.1	NC_014935.1	1979850	1979879	AATGAGG	7	4	between genes	NITSA_RS10105	endonuclease MutS2	23	no
+GCF_000186245.1	NC_014935.1	1981413	1981441	GGCATTG	7	4	between genes	murC	UDP-N-acetylmuramate--L-alanine ligase	34	no
+GCF_000186245.1	NC_014935.1	1983372	1983405	GGAATTA	7	4	between genes	NITSA_RS10120	succinyldiaminopimelate transaminase	21	no
+GCF_000186245.1	NC_014935.1	1989359	1989391	AATTCTC	7	4	gene	lnt	apolipoprotein N-acyltransferase	0	yes
+GCF_000186245.1	NC_014935.1	2002328	2002358	AATGAGG	7	4	between genes	ispG	flavodoxin-dependent (E)-4-hydroxy-3-methylbut-2-enyl-diphosphate synthase	22	no
+GCF_000186245.1	NC_014935.1	2030680	2030713	TCGGTTAC	8	4	gene	tilS	tRNA lysidine(34) synthetase TilS	0	yes
+GCF_000186245.1	NC_014935.1	2032887	2032918	ATTTTGG	7	4	gene	asnB	asparagine synthase (glutamine-hydrolyzing)	0	yes
+GCF_000186245.1	NC_014935.1	2048608	2048667	CCAACGA	7	8	between genes	dnaG	DNA primase	41	no
+GCF_000186245.1	NC_014935.1	2068144	2068173	CCCAATG	7	4	between genes	NITSA_RS10555	DHA2 family efflux MFS transporter permease subunit	8	no
